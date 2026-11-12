@@ -1,0 +1,16 @@
+{
+  "signupGrant": 0,
+  "usage": {
+    "outputMultiplier": 4,
+    "divisor": 1000,
+    "minimum": 1
+  },
+  "fallback": {
+    "toc": 20,
+    "extractPages": 4,
+    "extractPoints": 10,
+    "lecture": 5,
+    "practice": 8,
+    "styleRewrite": 5
+  }
+}

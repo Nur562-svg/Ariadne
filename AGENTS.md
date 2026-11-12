@@ -52,7 +52,7 @@ pnpm --filter web build                 # 交付前跑一次
 这两个文件**零触碰**；不许「修」这两处；不许 `eslint-disable` / 关规则 / 删 effect 装绿。若任务书声明了新的基线，以任务书为准。
 其它必守：保留 `export const dynamic = "force-dynamic"`；不复活 `generateStaticParams`；服务端组件不新增 `"use client"`；公共 default export / 路由路径不改。
 
-**OUT forever（做了即偏题/拒收）**：Clew 真写 · `verified:true` · seed-apply 可写（`--write`/`--apply`） · 带 key 的 bulk · key 入仓或 `NEXT_PUBLIC_*` · Next 升级 / `pnpm up` / 新依赖 · empty-CTA / sticky / return densify · LiteLLM / Auto 路由 / BYOK / 云额度墙 · 编造原子 · Register 硬门禁改动 · mastery% / 健康圆环 · 重做已关闭任务 · 客户端 `pages[]` 作业 · gut 冻结点 · TTL-only 缓存 · `matchAll` 重写 audit extract · 改 OCR 阈值 · 孪生 cite-ocr `.mjs` · `clew-pane-helpers` 再拆（T75 BAN）· `routes/suggest`。
+**OUT forever（做了即偏题/拒收）**：Clew 真写 · `verified:true` · seed-apply 可写（`--write`/`--apply`） · 带 key 的 bulk · key 入仓或 `NEXT_PUBLIC_*` · Next 升级 / `pnpm up` / 新依赖 · empty-CTA / sticky / return densify · LiteLLM / Auto 路由 / BYOK · 允许按 config/credits.json 与 data/credits/<userId>.jsonl 流水扣点（钥匙、价目、NEXT_PUBLIC_* 仍禁止进入客户端；会员价格和档位仍不做） · 编造原子 · Register 硬门禁改动 · mastery% / 健康圆环 · 重做已关闭任务 · 客户端 `pages[]` 作业 · gut 冻结点 · TTL-only 缓存 · `matchAll` 重写 audit extract · 改 OCR 阈值 · 孪生 cite-ocr `.mjs` · `clew-pane-helpers` 再拆（T75 BAN）· `routes/suggest`。
 
 **DEFER（本阶段不碰）**：`EntityCardDetail` · `DocumentPane` 第三刀 · `ClewPane` further · `ingest`。
 
