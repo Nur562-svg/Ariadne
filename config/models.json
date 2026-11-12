@@ -1,0 +1,33 @@
+{
+  "models": [
+    {
+      "id": "deepseek-v4.1",
+      "label": "DeepSeek v4.1",
+      "env": "DEEPSEEK_API_KEY",
+      "requestId": "deepseek-flash",
+      "verified": true,
+      "baseURL": "https://api.deepseek.com"
+    },
+    {
+      "id": "glm-5.3-flash",
+      "label": "GLM 5.3 Flash",
+      "env": "ZHIPU_API_KEY",
+      "requestId": "glm-5.3-flash",
+      "verified": true,
+      "baseURL": "https://open.bigmodel.cn/api/paas/v4"
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "label": "MiniMax 3.1 Flash",
+      "env": "MINIMAX_API_KEY",
+      "requestId": "MiniMax-M3.1-Flash",
+      "verified": true,
+      "baseURL": "https://api.minimaxi.com/v1"
+    }
+  ],
+  "styles": [
+    { "id": "default", "label": "默认" },
+    { "id": "adapt", "label": "语言适应" },
+    { "id": "en", "label": "全英文" }
+  ]
+}
