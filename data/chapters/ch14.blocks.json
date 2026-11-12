@@ -1,0 +1,4714 @@
+{
+ "source": "data/raw/immunology-3rd.pdf",
+ "book": "免疫学基础与病原生物学（第3版）",
+ "chapter": {
+  "id": "ch14",
+  "title": "第十四章医学真菌",
+  "pages": {
+   "book": [
+    218,
+    226
+   ],
+   "physical": [
+    234,
+    242
+   ]
+  }
+ },
+ "ocr": {
+  "engine": "apple-vision",
+  "dpi": 200,
+  "language": "zh-Hans"
+ },
+ "pageOffset": 16,
+ "blocks": [
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.0592,
+    0.9026,
+    0.0444,
+    0.0176
+   ],
+   "text": "笔记栏",
+   "conf": 0.3
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.4562,
+    0.8766,
+    0.1997,
+    0.0375
+   ],
+   "text": "第十四章",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.427,
+    0.8196,
+    0.2559,
+    0.0338
+   ],
+   "text": "医学真菌",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.0592,
+    0.7965,
+    0.0634,
+    0.0117
+   ],
+   "text": "PPT 课件",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.731,
+    0.0804,
+    0.0148
+   ],
+   "text": "学习目标",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.6931,
+    0.6934,
+    0.0177
+   ],
+   "text": "通过本章的学习，掌握真菌的形态与结构、增殖与人工培养，熟悉真菌的感染与免",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.1903,
+    0.6729,
+    0.7336,
+    0.0175
+   ],
+   "text": "疫，了解真菌的检查与防治原则，为从事临床医疗、药物生产与食品加工储存等工作奠",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.1903,
+    0.6526,
+    0.0719,
+    0.0176
+   ],
+   "text": "定基础。",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.593,
+    0.7357,
+    0.0176
+   ],
+   "text": "真菌（fungus）属于一个独立的生物类群—真菌界，种类繁多，在自然界分布广泛，目",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.1691,
+    0.5726,
+    0.7759,
+    0.0175
+   ],
+   "text": "前已发现1万余属、10万余种。近年来，随着基因组学研究的深人，真菌的分类系统逐渐明",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.5523,
+    0.778,
+    0.0176
+   ],
+   "text": "确，主体可归为8个门及一些待定组群。绝大多数种类的真菌对人类无害，少数可直接或间",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.5305,
+    0.7801,
+    0.019
+   ],
+   "text": "接引起人类疾病，常将此类真菌归为医学真菌。目前，已知与医学关系较密切的真菌超过",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.5102,
+    0.7801,
+    0.0189
+   ],
+   "text": "400种，涉及4个门的种类（表14-1），其中多为子囊菌；许多是人体正常微生物群的成员，为",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.169,
+    0.4908,
+    0.1123,
+    0.0183
+   ],
+   "text": "机会致病菌。",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.4567,
+    0.4651,
+    0.203,
+    0.0131
+   ],
+   "text": "表14-1 我国主要医学真菌",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.389,
+    0.4431,
+    0.0782,
+    0.0134
+   ],
+   "text": "纲（class）",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.6004,
+    0.4431,
+    0.1311,
+    0.0134
+   ],
+   "text": "常见致病种属举例",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.1901,
+    0.4427,
+    0.0934,
+    0.0158
+   ],
+   "text": "门（phylum）",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5603,
+    0.4229,
+    0.1078,
+    0.0146
+   ],
+   "text": "毛霉菌 Mucor",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.4215,
+    0.0677,
+    0.0131
+   ],
+   "text": "接合菌门",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.3129,
+    0.4215,
+    0.1903,
+    0.0131
+   ],
+   "text": "毛霉菌纲 Mucormycotina",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.1796,
+    0.4065,
+    0.0954,
+    0.0125
+   ],
+   "text": "Zygomycota",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5603,
+    0.4026,
+    0.0507,
+    0.0118
+   ],
+   "text": "根霉菌",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.6152,
+    0.4026,
+    0.074,
+    0.0132
+   ],
+   "text": "Rhizopus*",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.611,
+    0.3835,
+    0.1649,
+    0.0104
+   ],
+   "text": "Basidiobolus ranarum",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5603,
+    0.3822,
+    0.0507,
+    0.0117
+   ],
+   "text": "蛙粪霉",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.3108,
+    0.3808,
+    0.1776,
+    0.0131
+   ],
+   "text": "接合菌纲 Zygomycetes",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.6278,
+    0.3632,
+    0.072,
+    0.0135
+   ],
+   "text": "Candida*",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.315,
+    0.3619,
+    0.1945,
+    0.0117
+   ],
+   "text": "酵母纲 Saccharomycetes",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5601,
+    0.3602,
+    0.0679,
+    0.0137
+   ],
+   "text": "假丝酵母",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.1774,
+    0.3601,
+    0.0659,
+    0.0139
+   ],
+   "text": "子囊菌门",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.1754,
+    0.3428,
+    0.1016,
+    0.0136
+   ],
+   "text": "Ascomycota",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.3108,
+    0.3401,
+    0.1987,
+    0.0131
+   ],
+   "text": "粪壳菌纲 Sordarimycetes",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5581,
+    0.3401,
+    0.1501,
+    0.0131
+   ],
+   "text": "孢子丝菌 Sporothrix",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.3129,
+    0.3198,
+    0.1966,
+    0.0131
+   ],
+   "text": "刺盾炱纲 Chaetothyriales",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5603,
+    0.3198,
+    0.129,
+    0.0131
+   ],
+   "text": "外瓶霉 Exophiala",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.3129,
+    0.2993,
+    0.1966,
+    0.0132
+   ],
+   "text": "散囊菌纲 Eurotiomycetes",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5603,
+    0.2993,
+    0.1797,
+    0.0132
+   ],
+   "text": "组织胞浆菌 Histoplasma",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5624,
+    0.2805,
+    0.2135,
+    0.0117
+   ],
+   "text": "副球孢子菌 Paracoccidioides",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5645,
+    0.2602,
+    0.1903,
+    0.0118
+   ],
+   "text": "表皮癣菌 Epidermophyton",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5624,
+    0.2384,
+    0.1818,
+    0.0131
+   ],
+   "text": "小孢子癣菌 Microsporum",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5624,
+    0.218,
+    0.1501,
+    0.0132
+   ],
+   "text": "毛癣菌 Trichophyton",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5624,
+    0.1962,
+    0.1416,
+    0.0161
+   ],
+   "text": "曲霉菌 Aspergillus®",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5624,
+    0.1773,
+    0.1332,
+    0.0131
+   ],
+   "text": "青霉菌 Penicilium",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5645,
+    0.1584,
+    0.1395,
+    0.0118
+   ],
+   "text": "瓶霉菌 Phialophora",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5645,
+    0.138,
+    0.1332,
+    0.0117
+   ],
+   "text": "着色霉 Fonsecaea",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.315,
+    0.1147,
+    0.2051,
+    0.0132
+   ],
+   "text": "座囊菌纲 Dothideomycetes",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5624,
+    0.1147,
+    0.1586,
+    0.0132
+   ],
+   "text": "枝孢霉 Cladosporium",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "main",
+   "bbox": [
+    0.5624,
+    0.0959,
+    0.1332,
+    0.0117
+   ],
+   "text": "毛结节菌 Piedraia",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.8139,
+    0.4445,
+    0.0974,
+    0.0136
+   ],
+   "text": "所致主要病症",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7907,
+    0.4215,
+    0.0655,
+    0.0131
+   ],
+   "text": "毛莓菌病",
+   "conf": 0.3
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7906,
+    0.4023,
+    0.0658,
+    0.0138
+   ],
+   "text": "毛霉菌病",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7886,
+    0.3822,
+    0.1332,
+    0.0132
+   ],
+   "text": "蛙粪霉菌病（皮下）",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7907,
+    0.3618,
+    0.0973,
+    0.0132
+   ],
+   "text": "假丝酵母菌病",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7886,
+    0.3401,
+    0.1332,
+    0.0131
+   ],
+   "text": "孢子丝菌病（皮下）",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7907,
+    0.3198,
+    0.1311,
+    0.0145
+   ],
+   "text": "着色霉菌病（皮下）",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7886,
+    0.2993,
+    0.1015,
+    0.0133
+   ],
+   "text": "组织胞浆菌病",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7906,
+    0.2789,
+    0.0826,
+    0.0134
+   ],
+   "text": "球孢子菌病",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7907,
+    0.2585,
+    0.0677,
+    0.0134
+   ],
+   "text": "癣（浅表）",
+   "conf": 0.3
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7906,
+    0.238,
+    0.0679,
+    0.0137
+   ],
+   "text": "癣（浅表）",
+   "conf": 0.3
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7907,
+    0.218,
+    0.0677,
+    0.0132
+   ],
+   "text": "癣（浅表）",
+   "conf": 0.3
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7906,
+    0.1975,
+    0.0678,
+    0.0133
+   ],
+   "text": "曲霉菌病",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7907,
+    0.1772,
+    0.0677,
+    0.0133
+   ],
+   "text": "青霉菌病",
+   "conf": 1.0
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7907,
+    0.1568,
+    0.1332,
+    0.0134
+   ],
+   "text": "着色霉菌病（皮下）",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7907,
+    0.1366,
+    0.1332,
+    0.0131
+   ],
+   "text": "着色霉菌病（皮下）",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7907,
+    0.1163,
+    0.1332,
+    0.0132
+   ],
+   "text": "着色霉菌病（皮下）",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "sidebar",
+   "bbox": [
+    0.7907,
+    0.0959,
+    0.148,
+    0.0131
+   ],
+   "text": "毛发黑结节病（浅表）",
+   "conf": 0.5
+  },
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "region": "footer",
+   "bbox": [
+    0.0761,
+    0.0291,
+    0.0359,
+    0.0117
+   ],
+   "text": "218",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.26,
+    0.8792,
+    0.0783,
+    0.0134
+   ],
+   "text": "纲（class）",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.4693,
+    0.8791,
+    0.1353,
+    0.0134
+   ],
+   "text": "常见致病种属举例",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.6596,
+    0.8791,
+    0.1247,
+    0.0134
+   ],
+   "text": "所致主要病症",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0592,
+    0.8778,
+    0.0931,
+    0.0134
+   ],
+   "text": "门（phylum）",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.8576,
+    0.0655,
+    0.0117
+   ],
+   "text": "子囊菌门",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.6596,
+    0.8576,
+    0.0338,
+    0.0117
+   ],
+   "text": "肺炎",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.8561,
+    0.4292,
+    0.016
+   ],
+   "text": "肺孢子囊菌纲 Pneumocystid- 肺孢子菌 Pneumocystis\"",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.8415,
+    0.0951,
+    0.0103
+   ],
+   "text": "Ascomycota",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.1818,
+    0.8415,
+    0.1247,
+    0.0117
+   ],
+   "text": "omycetes（未定）",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.4313,
+    0.8343,
+    0.148,
+    0.0131
+   ],
+   "text": "芽生菌 Blastomyces",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.6596,
+    0.8343,
+    0.1311,
+    0.0131
+   ],
+   "text": "芽生菌病（肉芽肿）",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.8124,
+    0.1903,
+    0.0117
+   ],
+   "text": "银耳纲 Tremellomycetes",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.811,
+    0.0677,
+    0.0132
+   ],
+   "text": "担子菌门",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.4292,
+    0.811,
+    0.1628,
+    0.0145
+   ],
+   "text": "隐球菌 Cryptococcus”",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.6596,
+    0.811,
+    0.0655,
+    0.0131
+   ],
+   "text": "隐球菌病",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.795,
+    0.1142,
+    0.0117
+   ],
+   "text": "Basidiomycota",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.4313,
+    0.7892,
+    0.1522,
+    0.0132
+   ],
+   "text": "马拉色菌 Malassezia",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.6596,
+    0.7891,
+    0.0994,
+    0.0133
+   ],
+   "text": "花斑癣（浅表）",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.7878,
+    0.2283,
+    0.0131
+   ],
+   "text": "外担子菌纲 Exbasidiomycetes",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.1818,
+    0.7672,
+    0.167,
+    0.0104
+   ],
+   "text": "微孢子纲 Microsporea",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.7659,
+    0.0677,
+    0.0117
+   ],
+   "text": "微孢子门",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.4292,
+    0.7659,
+    0.2072,
+    0.0148
+   ],
+   "text": "肠微孢子虫 Enterocytozooni",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.6575,
+    0.7659,
+    0.1015,
+    0.0132
+   ],
+   "text": "肠微孢子虫病",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.7498,
+    0.1037,
+    0.0121
+   ],
+   "text": "Microsporidia",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.061,
+    0.7237,
+    0.1508,
+    0.0163
+   ],
+   "text": "“机会或条件致病真菌。",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.2516,
+    0.654,
+    0.3552,
+    0.0206
+   ],
+   "text": "第一节 真菌的形态与结构",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0761,
+    0.609,
+    0.7421,
+    0.0174
+   ],
+   "text": "真菌是通过吸收式获取营养的真核生物。营养体有2种形态，一种为单细胞酵母菌",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0317,
+    0.5886,
+    0.7865,
+    0.0175
+   ],
+   "text": "（yeast）；另一种多细胞无根、茎、叶分化的菌丝体（mycelium）。人体寄生的医学真菌均需",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.5683,
+    0.4017,
+    0.0176
+   ],
+   "text": "在显微镜下才可见到，习惯上也称真核微生物。",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.5363,
+    0.1607,
+    0.0175
+   ],
+   "text": "一、真闲的形态",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.5072,
+    0.7421,
+    0.0175
+   ],
+   "text": "真菌的形态依其种类及生长发育阶段的不同而各异，大小不一。医学真菌常见的营养",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.4869,
+    0.6448,
+    0.0176
+   ],
+   "text": "体形态分为酵母菌和菌丝体；繁殖体（孢子）主要分为无性孢子和有性孢子。",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.468,
+    0.1078,
+    0.016
+   ],
+   "text": "（一）营养体",
+   "conf": 0.3
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.4462,
+    0.7421,
+    0.0175
+   ],
+   "text": "1.酵母菌 酵母菌为单细胞真菌，菌体多呈球形，直径多力3~5um。有的种类在宿主",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.4257,
+    0.7822,
+    0.0176
+   ],
+   "text": "体内或特殊培养基中体外可生成较厚的多糖荚膜（如新生隐球菌）。酵母菌为无性增殖，典",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.4055,
+    0.7844,
+    0.0175
+   ],
+   "text": "型的增殖方式是出芽生殖，母细胞出芽，核分裂，缢断形成孢子。有时芽生孢子（blastospore）",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.385,
+    0.7822,
+    0.0192
+   ],
+   "text": "不脱离母体，又出新芽，反复增殖，形成“丝状”结构，称假菌丝（pseudohypha）。能产生假菌",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.3648,
+    0.7844,
+    0.0175
+   ],
+   "text": "丝的单细胞真菌通常也叫类酵母菌。常见营养体为单细胞的医学真菌种类有新生隐球菌、",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0401,
+    0.3443,
+    0.1502,
+    0.0179
+   ],
+   "text": "白假丝酵母菌等。",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0761,
+    0.3241,
+    0.7442,
+    0.0175
+   ],
+   "text": "2. 菌丝体 菌丝体是多细胞真菌的营养体，有关真菌也常称为霉菌。通常由成熟孢",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.3052,
+    0.7844,
+    0.0162
+   ],
+   "text": "子长出芽管，芽管进一步延长呈丝状，称菌丝（hypha）。菌丝继续生长并分枝，交织成团，",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.2833,
+    0.7844,
+    0.0175
+   ],
+   "text": "逐渐形成菌丝体。多数真菌的菌丝在一定的间距形成隔膜（septum），称为有隔菌丝（septate",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.2631,
+    0.7844,
+    0.0176
+   ],
+   "text": "hypha），隔膜把菌丝分成一连串若干个细胞；结合菌的菌丝多为合胞体的无隔膜菌丝，称",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.2426,
+    0.4165,
+    0.0176
+   ],
+   "text": "无隔菌丝（aseptate hypha），有鉴别意义（图14-1）。",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.2224,
+    0.7421,
+    0.0175
+   ],
+   "text": "菌丝按其功能可分：①营养菌丝，深入被寄生物体内或培养基中吸取和合成营养物",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.2019,
+    0.7801,
+    0.0176
+   ],
+   "text": "质的菌丝；②气中（生）菌丝，向上生长暴露于培养基表面的菌丝；③生殖菌丝，可以产生孢",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.1817,
+    0.7801,
+    0.0175
+   ],
+   "text": "子的部分气中菌丝。显微镜下菌丝可有多种形态，如螺旋状、球拍状、结节状、鹿角状、梳状",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.1611,
+    0.5983,
+    0.0176
+   ],
+   "text": "等（图14-2）。不同种类的真菌菌丝形态有差异，可用于真菌种类鉴别。",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0803,
+    0.141,
+    0.74,
+    0.0175
+   ],
+   "text": "真菌容易发生变异，在人工培养基中多次传代或孵育过久，可出现形态、结构、菌落、色",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.1206,
+    0.7801,
+    0.0174
+   ],
+   "text": "素以及各种生理性状（包括毒力）的改变。某些真菌在不同环境条件（如营养成分、温度）下",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.1003,
+    0.7801,
+    0.0175
+   ],
+   "text": "可产生不同的形态学特征，如在人体内部寄生或在37°C条件下呈酵母型，而在室温条件下",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.0799,
+    0.7801,
+    0.0176
+   ],
+   "text": "则呈菌丝型，称为双态真菌（dimorphic fungi）。几乎所有在人体内为酵母菌的寄生性子囊菌",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.0595,
+    0.5645,
+    0.0175
+   ],
+   "text": "均为此类，如孢子丝菌、组织胞浆菌、球孢子菌、青霉菌、芽生菌等。",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "sidebar",
+   "bbox": [
+    0.8816,
+    0.9041,
+    0.074,
+    0.016
+   ],
+   "text": "笔记栏（",
+   "conf": 0.3
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "sidebar",
+   "bbox": [
+    0.7463,
+    0.8997,
+    0.0359,
+    0.0131
+   ],
+   "text": "续表",
+   "conf": 1.0
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "header",
+   "bbox": [
+    0.6364,
+    0.952,
+    0.1818,
+    0.0145
+   ],
+   "text": "第十四章 医学真菌",
+   "conf": 0.5
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "region": "footer",
+   "bbox": [
+    0.8816,
+    0.0246,
+    0.0338,
+    0.0132
+   ],
+   "text": "219",
+   "conf": 1.0
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.0664,
+    0.9084,
+    0.0456,
+    0.0132
+   ],
+   "text": "笔记栏",
+   "conf": 0.3
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.3911,
+    0.6541,
+    0.3488,
+    0.0233
+   ],
+   "text": "图14-1 真菌的有隔菌丝（A）和无隔菌丝（B）",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.5053,
+    0.4172,
+    0.0148,
+    0.0102
+   ],
+   "text": "E",
+   "conf": 1.0
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.4482,
+    0.391,
+    0.2304,
+    0.016
+   ],
+   "text": "图 14-2 真菌各种菌丝的形态",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.334,
+    0.3735,
+    0.2326,
+    0.016
+   ],
+   "text": "A.结节状菌丝 B.球拍状菌丝",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.5687,
+    0.3735,
+    0.2241,
+    0.0145
+   ],
+   "text": "C.梳状菌丝 D.鹿角状菌丝",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.4482,
+    0.3488,
+    0.2304,
+    0.0248
+   ],
+   "text": "E.螺旋状菌丝 E.关节状菌丝",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.3226,
+    0.1099,
+    0.0161
+   ],
+   "text": "（二）繁殖体",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.2993,
+    0.74,
+    0.0176
+   ],
+   "text": "孢子（spore）是真菌的生殖结构，分为无性孢子与有性孢子，也是真菌鉴定和分类的主",
+   "conf": 1.0
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.2805,
+    0.074,
+    0.0161
+   ],
+   "text": "要依据。",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.2602,
+    0.74,
+    0.016
+   ],
+   "text": "1. 无性孢子 指不经两性细胞的配合而产生的孢子。根据其来源及形态，可分为3种",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.2397,
+    0.3869,
+    0.0161
+   ],
+   "text": "（图 14-3），即分生孢子、体生孢子和孢囊孢子。",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.2114,
+    0.2195,
+    0.74,
+    0.0175
+   ],
+   "text": "（1）分生孢子（conidium）：是真菌常见的一种无性孢子。由生殖菌丝顶部或侧面分化出",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.1989,
+    0.7801,
+    0.0176
+   ],
+   "text": "产孢结构（分生孢子梗），末端细胞发育/分裂形成的孢子。按其形态和结构又可分为2种：",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.1788,
+    0.778,
+    0.0175
+   ],
+   "text": "①大分生孢子（macroconidium）：体积较大，内分隔成多个细胞，呈梭状、棒状或梨状；②小分",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.1584,
+    0.778,
+    0.016
+   ],
+   "text": "生孢子（microconidium）：体积较小，1个孢子为1个细胞，壁薄，呈球形、卵圆形、梨形以及棍",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.138,
+    0.1501,
+    0.0161
+   ],
+   "text": "棒状等不同形状。",
+   "conf": 1.0
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.2114,
+    0.1177,
+    0.7421,
+    0.016
+   ],
+   "text": "（2）体生孢子（thallospore）：又称无梗孢子，由菌丝任意细胞直接形成的生殖孢子。可分",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.0972,
+    0.778,
+    0.0176
+   ],
+   "text": "为3种类型：①芽生孢子（blastospore）：由菌丝体细胞出芽生成，芽生孢子成熟即与母细胞",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.077,
+    0.7759,
+    0.0175
+   ],
+   "text": "脱离，若不脱离可连成链状（假菌丝）；②厚垣孢子（chlamydospore）：又称厚壁孢子，由菌丝内",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "header",
+   "bbox": [
+    0.1734,
+    0.9534,
+    0.1543,
+    0.0132
+   ],
+   "text": "第二篇 病原生物学",
+   "conf": 0.5
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "region": "footer",
+   "bbox": [
+    0.0803,
+    0.0318,
+    0.0338,
+    0.0118
+   ],
+   "text": "220",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.4905,
+    0.8503,
+    0.0275,
+    0.0422
+   ],
+   "text": "泓",
+   "conf": 0.3
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.241,
+    0.6497,
+    0.0233,
+    0.016
+   ],
+   "text": "③",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.4144,
+    0.6294,
+    0.0106,
+    0.0087
+   ],
+   "text": "B",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.3362,
+    0.6016,
+    0.1966,
+    0.0148
+   ],
+   "text": "图 14-3 真菌的无性孢子",
+   "conf": 0.5
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.2516,
+    0.5828,
+    0.3256,
+    0.0148
+   ],
+   "text": "A. 分生孢子 ①大分生孢子；②小分生孢子",
+   "conf": 0.5
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.2516,
+    0.564,
+    0.37,
+    0.0162
+   ],
+   "text": "B.体生孢子 ③芽生孢子；④节孢子；⑤厚垣孢子",
+   "conf": 0.5
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.2515,
+    0.5478,
+    0.091,
+    0.0134
+   ],
+   "text": "C.孢囊孢子",
+   "conf": 0.3
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.5116,
+    0.7801,
+    0.0175
+   ],
+   "text": "胞浆浓缩和胞壁增厚而形成，是真菌的一种休眠状态（彩图 11）；③节孢子（arthrospore）：在",
+   "conf": 0.5
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.4913,
+    0.7505,
+    0.0174
+   ],
+   "text": "陈旧培养物中菌丝停止生长，由隔膜处断裂形成节段性近长方形的孢子，胞壁也稍增厚。",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.4709,
+    0.7463,
+    0.0175
+   ],
+   "text": "（3） 孢囊孢子（sporangiospore）：由菌丝末端形成特殊产孢结构，顶端膨大形成囊状结构",
+   "conf": 0.5
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.4506,
+    0.4884,
+    0.0176
+   ],
+   "text": "（称孢子囊），其内形成孢囊孢子，孢子成熟后则破囊散出。",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.4302,
+    0.7421,
+    0.0175
+   ],
+   "text": "2. 有性孢子 由同一菌体或不同菌体上的细胞间配合（质配和核配）后，经减数分裂形",
+   "conf": 0.5
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.4099,
+    0.7611,
+    0.0176
+   ],
+   "text": "成的孢子，包括接合孢子、子囊孢子、担孢子等。医学真菌寄生阶段不涉及有性生殖阶段。",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0909,
+    0.3777,
+    0.1544,
+    0.0193
+   ],
+   "text": "、真菌的结构",
+   "conf": 0.3
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0846,
+    0.3487,
+    0.74,
+    0.0176
+   ],
+   "text": "真菌细胞外有一层坚硬的细胞壁，细胞内微细结构与动物细胞基本相同，有典型的核结",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.3285,
+    0.1712,
+    0.0175
+   ],
+   "text": "构和较多的细胞器。",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.308,
+    0.7442,
+    0.0176
+   ],
+   "text": "1.细胞壁 位于细胞外层，真菌细胞壁的主要成分为多糖，占细胞干重的80%~90%，",
+   "conf": 0.5
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.2878,
+    0.7844,
+    0.0175
+   ],
+   "text": "此外还有蛋白质、脂质及无机盐等。多糖以2种形式存在，一种是组成细胞壁骨架的微细纤",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.2672,
+    0.7822,
+    0.0177
+   ],
+   "text": "维，另一种是填入骨架缝隙的基质。真菌细胞壁参与营养物质及气体交换以及对抗细胞外",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.2471,
+    0.5011,
+    0.0175
+   ],
+   "text": "高渗的作用，同时也是其不同于动物细胞形态特征的基础。",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0846,
+    0.2267,
+    0.7421,
+    0.0177
+   ],
+   "text": "真菌细胞壁由骨架和基质构成。骨架是以几丁质和葡聚糖主要成分构成的微细纤维",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.2064,
+    0.7822,
+    0.0175
+   ],
+   "text": "骨架，是区别植物细胞壁的特征之一。丝状真菌骨架富含几丁质，其作用与菌丝生长和芽管",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.186,
+    0.7822,
+    0.0176
+   ],
+   "text": "形成有关，而酵母菌骨架则以葡聚糖含量较高，是维持真菌细胞坚固外形的分子基础。基质",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.1656,
+    0.7822,
+    0.0175
+   ],
+   "text": "由多糖、蛋白、脂质和无机盐等多种成分组成。多糖主要有葡聚糖、葡糖胺、葡萄糖、儿丁质",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.1453,
+    0.7801,
+    0.0176
+   ],
+   "text": "和半乳糖等，其含量在真菌细胞壁发育过程中呈动态变化。蛋白可单独存在，也可与多糖组",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.1249,
+    0.7822,
+    0.0176
+   ],
+   "text": "成蛋白多糖。蛋白多糖具有水解酶活性，可分解基质，便于生长及营养物质进入，同时蛋白",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.1047,
+    0.7822,
+    0.0176
+   ],
+   "text": "多糖也是细胞壁抗原的分子基础。脂质以磷脂为主，无机盐以磷主，另含有少量钙和镁元",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.0842,
+    0.0529,
+    0.0176
+   ],
+   "text": "素等。",
+   "conf": 1.0
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "main",
+   "bbox": [
+    0.0846,
+    0.064,
+    0.7421,
+    0.0175
+   ],
+   "text": "2. 细胞膜 同其他真核生物的细胞膜相似，双层磷脂膜镶嵌的蛋白质结构。真菌有",
+   "conf": 0.5
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "sidebar",
+   "bbox": [
+    0.8858,
+    0.9041,
+    0.0761,
+    0.0176
+   ],
+   "text": "笔记栏Q",
+   "conf": 0.3
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "header",
+   "bbox": [
+    0.6427,
+    0.9534,
+    0.1797,
+    0.0131
+   ],
+   "text": "第十四章 医学真菌",
+   "conf": 0.5
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "region": "footer",
+   "bbox": [
+    0.8879,
+    0.026,
+    0.0317,
+    0.0118
+   ],
+   "text": "221",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.9041,
+    0.0761,
+    0.0189
+   ],
+   "text": "圓 笔记栏",
+   "conf": 0.3
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.1649,
+    0.8983,
+    0.7801,
+    0.0175
+   ],
+   "text": "隔菌丝细胞间隔膜通常有孔，可允许胞质成分、细胞器等交换；无隔菌丝则实际为合胞体。",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.1649,
+    0.8794,
+    0.6385,
+    0.016
+   ],
+   "text": "真菌细胞膜还参与细胞间的识别过程，并参与细胞在固体表面的黏附作用。",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.203,
+    0.8575,
+    0.7421,
+    0.0175
+   ],
+   "text": "3.细胞质 是含蛋白质、糖类及盐类等的溶胶状物质，细胞器悬浮在其中，有核糖体、",
+   "conf": 0.5
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.1649,
+    0.8372,
+    0.2918,
+    0.0176
+   ],
+   "text": "线粒体、内质网、高尔基体等结构。",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.203,
+    0.8181,
+    0.74,
+    0.0162
+   ],
+   "text": "4.细胞核 有完整的核形态和典型的核膜、核仁结构。染色体由 DNA 和组蛋白牢固",
+   "conf": 0.5
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.1649,
+    0.7965,
+    0.778,
+    0.0176
+   ],
+   "text": "结合而成，星线状，不同种属的真菌染色体数目不等。真菌细胞内常可见双核或多核，大多",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.1649,
+    0.776,
+    0.2114,
+    0.0176
+   ],
+   "text": "数真菌细胞核为单倍体。",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.351,
+    0.7195,
+    0.4123,
+    0.022
+   ],
+   "text": "第二节 真菌的增殖与人工培养",
+   "conf": 0.5
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.2072,
+    0.6759,
+    0.6089,
+    0.0174
+   ],
+   "text": "真菌具有很强的繁殖能力，对营养要求较低，故在一般环境下较易培养。",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.207,
+    0.6432,
+    0.1611,
+    0.0218
+   ],
+   "text": "一.真閑的增殖",
+   "conf": 0.3
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.2051,
+    0.6163,
+    0.74,
+    0.0174
+   ],
+   "text": "真菌的菌体细胞分化程度很低，每个细胞均有增殖潜能。典型真菌细胞均为单倍体，其",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.5959,
+    0.778,
+    0.0175
+   ],
+   "text": "不经交配而由有丝分裂形成新个体为无性繁殖，通过交配，形成合子，再经减数分裂形成有",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.5756,
+    0.1903,
+    0.016
+   ],
+   "text": "性孢子完成有性繁殖。",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.203,
+    0.5567,
+    0.186,
+    0.0146
+   ],
+   "text": "（一）真菌的增殖方式",
+   "conf": 0.5
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.2072,
+    0.5349,
+    0.7378,
+    0.0175
+   ],
+   "text": "1. 无性繁殖 真菌的无性繁殖形式多样，其菌丝断裂形成的小片段，在适宜的环境条",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.5143,
+    0.778,
+    0.0176
+   ],
+   "text": "件下就可发育成新的菌丝。较典型的无性繁殖类型大致可分3类：①芽生：即由酵母菌或",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.4942,
+    0.778,
+    0.0175
+   ],
+   "text": "菌丝出芽形成芽生孢子；②裂殖：细胞以一分为二的方式产生子代，如裂殖酵母；③隔殖：力",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.4738,
+    0.778,
+    0.0177
+   ],
+   "text": "菌丝体真菌最常见的无性繁殖模式，可由某些菌丝中细胞壁增厚或成隔，细胞质浓缩直接",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.4534,
+    0.778,
+    0.0175
+   ],
+   "text": "形成生殖孢子（厚垣孢子、节孢子），或由菌丝生出特殊结构发育形成各种分生孢子或孢囊",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.4331,
+    0.055,
+    0.016
+   ],
+   "text": "孢子。",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.2072,
+    0.4126,
+    0.74,
+    0.0176
+   ],
+   "text": "2. 有性繁殖 为2个细胞（通常有性差）融合而产生新个体的繁殖过程，可分为3个阶",
+   "conf": 0.5
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.3938,
+    0.7801,
+    0.0161
+   ],
+   "text": "段：①质配阶段：2个细胞胞质结合；②核配阶段：2个细胞核融合在一起；③子代阶段：二倍",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.3721,
+    0.7801,
+    0.0174
+   ],
+   "text": "体的核通过减数分裂成单倍体。有性繁殖主要发生在真菌生长发育后期，可由同一菌体或",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.3517,
+    0.7801,
+    0.0175
+   ],
+   "text": "不同菌体的性差细胞配合，最后生成单倍体有性孢子，包括接合孢子（接合菌）、子囊孢子（子",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.3328,
+    0.7822,
+    0.0189
+   ],
+   "text": "囊菌）及担孢子（担子菌）等类型。如单相酵母型隐球菌，在交配时也生出交配菌丝，并最终",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.3109,
+    0.3044,
+    0.019
+   ],
+   "text": "形成担孢子，但常规培养难以见到。",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.2051,
+    0.2921,
+    0.2262,
+    0.0148
+   ],
+   "text": "（二）真菌生长繁殖的条件",
+   "conf": 0.5
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.2702,
+    0.4799,
+    0.0176
+   ],
+   "text": "真菌的生长繁殖条件与细菌类似，但营养要求相对更低。",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.25,
+    0.7378,
+    0.0189
+   ],
+   "text": "1. 营养 营养是真菌生长繁殖所需要的最基本条件，包括水、碳源、氮源、无机盐及必",
+   "conf": 0.5
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.169,
+    0.2292,
+    0.1524,
+    0.0183
+   ],
+   "text": "要的生长因子等。",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.2072,
+    0.2106,
+    0.74,
+    0.0176
+   ],
+   "text": "2. 温度 不同真菌的最适生长温度范围有所差异，浅部真菌一般为22~28°C，而深部真",
+   "conf": 0.5
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.189,
+    0.7759,
+    0.0189
+   ],
+   "text": "菌为37°。温度变化可改变某些真菌的形态，如双态真菌可从酵母型（37°C）转变成菌丝型",
+   "conf": 0.5
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.1649,
+    0.1701,
+    0.0698,
+    0.016
+   ],
+   "text": "（22°C）。",
+   "conf": 0.3
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.2072,
+    0.1496,
+    0.74,
+    0.0175
+   ],
+   "text": "3. 酸碱度 相对于细菌，真菌对酸碱度的适应范围较窄，多数真菌生长的最适pH为",
+   "conf": 0.5
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.1669,
+    0.1289,
+    0.1208,
+    0.017
+   ],
+   "text": "4.0~6.0左右。",
+   "conf": 0.5
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.1075,
+    0.7378,
+    0.0189
+   ],
+   "text": "4. 气体 大多数真菌生长繁殖过程中依赖氧气，二氧化碳不利于多数真菌的生长",
+   "conf": 0.5
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.0887,
+    0.0507,
+    0.0162
+   ],
+   "text": "繁殖。",
+   "conf": 1.0
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "header",
+   "bbox": [
+    0.1649,
+    0.9534,
+    0.1564,
+    0.0132
+   ],
+   "text": "第二篇 病原生物学",
+   "conf": 0.5
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "region": "footer",
+   "bbox": [
+    0.0761,
+    0.0318,
+    0.0338,
+    0.0118
+   ],
+   "text": "222",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.885,
+    0.2072,
+    0.0192
+   ],
+   "text": "二、真菌的人工培养",
+   "conf": 0.5
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0803,
+    0.8561,
+    0.7442,
+    0.016
+   ],
+   "text": "真菌在普通细菌培养基上即能生长，在常用的沙氏培养基（Sabouraud’s medium, SDA）",
+   "conf": 0.5
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.8343,
+    0.7801,
+    0.0175
+   ],
+   "text": "中生长良好。真菌在适宜条件下生长较慢，大多需培养1~4周才能出现典型菌落。医学真",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.8154,
+    0.1903,
+    0.016
+   ],
+   "text": "菌的菌落有3种类型：",
+   "conf": 0.5
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0803,
+    0.7936,
+    0.74,
+    0.0175
+   ],
+   "text": "1. 酵母型菌落（yeast type colony）为大多数单细胞真菌的菌落形式。菌落柔软而致",
+   "conf": 0.5
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.7731,
+    0.6913,
+    0.0176
+   ],
+   "text": "密，光滑湿润，显微镜下可观察到单细胞性的芽生孢子，无菌丝，如隐球菌的菌落。",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.7529,
+    0.7442,
+    0.0175
+   ],
+   "text": "2. 类酵母型菌落（yeast like colony）菌落外观与酵母型菌落相似，但显微镜下可见假",
+   "conf": 0.5
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.7326,
+    0.7822,
+    0.0174
+   ],
+   "text": "菌丝。假菌丝是某些单细胞真菌出芽繁殖后芽管延长，但不与母细胞脱离而形成的，由菌落",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.7122,
+    0.4313,
+    0.0175
+   ],
+   "text": "向下生长伸人培养基中。如白假丝酵母菌的菌落。",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.6919,
+    0.7421,
+    0.0176
+   ],
+   "text": "3. 丝状型菌落（flamentous type colony）为多细胞真菌的菌落形式。菌丝一部分向空",
+   "conf": 0.5
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.6714,
+    0.7801,
+    0.0175
+   ],
+   "text": "中生长，形成孢子，使菌落呈絮状、绒毛状或粉末状，菌落正反两面可呈不同的颜色。丝状",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.6526,
+    0.351,
+    0.0161
+   ],
+   "text": "落的形态和颜色可作为鉴别真菌的依据。",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0803,
+    0.6321,
+    0.7421,
+    0.0162
+   ],
+   "text": "真菌很容易发生变异。在人工培养基中多次传代或孵育过久，可出现形态、结构、菌落",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.6119,
+    0.7844,
+    0.0161
+   ],
+   "text": "性状、颜色及生理性状（包括毒力）的改变。选用不同成分的培养基和不同温度培养的真菌，",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.59,
+    0.6216,
+    0.0176
+   ],
+   "text": "其性状也有所不同，故鉴定真菌时以沙氏培养基上形成的菌落形态为准。",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.2558,
+    0.5334,
+    0.3552,
+    0.0218
+   ],
+   "text": "第三节 真菌的感染与免疫",
+   "conf": 0.5
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0803,
+    0.4897,
+    0.7421,
+    0.0161
+   ],
+   "text": "近年来，真菌感染率不断上升，主要与滥用抗生素、皮质激素和免疫抑制剂等药物和",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.4695,
+    0.7822,
+    0.0162
+   ],
+   "text": "HIV 感染等因素有关，特别是深部（主要是机会性）真菌感染的发病率与死亡率呈明显上升",
+   "conf": 0.5
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.449,
+    0.7801,
+    0.0161
+   ],
+   "text": "趋势。针对真菌感染，机体的固有免疫发挥重要作用，而适应性免疫与真菌病的恢复密切",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.4288,
+    0.0507,
+    0.0162
+   ],
+   "text": "相关。",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0803,
+    0.3966,
+    0.1607,
+    0.0176
+   ],
+   "text": "一、真菌的感染",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.3677,
+    0.74,
+    0.016
+   ],
+   "text": "由真菌引起感染并表现临床症状者称为真菌病（mycosis）。同一种疾病可由不同种类",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.3474,
+    0.3446,
+    0.0161
+   ],
+   "text": "真菌引起；一种真菌也可引起不同疾病。",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0761,
+    0.3285,
+    0.1691,
+    0.0145
+   ],
+   "text": "（一）真菌的致病性",
+   "conf": 0.5
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.3066,
+    0.74,
+    0.0175
+   ],
+   "text": "真菌侵人机体并在寄生部位大量繁殖是其致病的前提。不同真菌的致病物质不尽相",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.2847,
+    0.778,
+    0.0176
+   ],
+   "text": "同，一般认为与真菌的黏附、生物膜的形成、产生的酶类、毒素样物质，以及导致超敏反应的",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.2645,
+    0.7822,
+    0.0189
+   ],
+   "text": "菌体成分、抗宿主免疫杀伤能力等有关。例如，白假丝酵母菌具有黏附及形成生物膜的能",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.2442,
+    0.7801,
+    0.019
+   ],
+   "text": "力；新生隐球菌的荚膜有抗吞噬作用；白假丝酵母菌、烟曲霉菌、黄曲霉菌的细胞壁糖蛋白",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.2252,
+    0.4672,
+    0.0161
+   ],
+   "text": "具有内毒素样活性，能引起组织化脓性反应和休克等。",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.2049,
+    0.7421,
+    0.0162
+   ],
+   "text": "真菌感染多表现非特异性炎症病变，有时可表现急性渗出性炎症、坏死性炎症、慢性",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.1844,
+    0.2706,
+    0.0162
+   ],
+   "text": "肉芽肿性炎症以及混合病变等。",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.1656,
+    0.186,
+    0.0148
+   ],
+   "text": "（二）真菌感染的类型",
+   "conf": 0.3
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.1437,
+    0.4609,
+    0.0162
+   ],
+   "text": "根据感染部位的不同，可把真菌引起的感染分为3类：",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.1235,
+    0.7421,
+    0.0161
+   ],
+   "text": "1.浅表真菌感染 指人体皮肤组织的真菌感染，主要侵犯皮肤、毛发和指（趾）甲。多",
+   "conf": 0.5
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.1016,
+    0.7822,
+    0.0176
+   ],
+   "text": "为外源性感染。表浅真菌（如皮肤癣菌）是由于其嗜角质性，并能产生角蛋白酶水解角蛋",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.0814,
+    0.778,
+    0.0189
+   ],
+   "text": "白，在皮肤局部大量繁殖后通过机械刺激和代谢产物的作用，引起皮肤、皮下局部炎症和",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.0625,
+    0.0529,
+    0.016
+   ],
+   "text": "病变。",
+   "conf": 1.0
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "sidebar",
+   "bbox": [
+    0.8858,
+    0.9024,
+    0.0782,
+    0.0192
+   ],
+   "text": "笔记栏（）",
+   "conf": 0.3
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "header",
+   "bbox": [
+    0.6406,
+    0.952,
+    0.1818,
+    0.0131
+   ],
+   "text": "第十四章 医学真菌",
+   "conf": 0.3
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "region": "footer",
+   "bbox": [
+    0.8837,
+    0.0246,
+    0.0338,
+    0.0132
+   ],
+   "text": "223",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.9055,
+    0.0782,
+    0.0161
+   ],
+   "text": "C 笔记栏",
+   "conf": 0.3
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.8968,
+    0.7421,
+    0.0176
+   ],
+   "text": "2. 皮下组织真菌感染 指人体皮下组织的真菌感染，一般由腐生真菌引起，通常为创",
+   "conf": 0.5
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.8777,
+    0.778,
+    0.0162
+   ],
+   "text": "伤所致。腐生真菌一般不会经血液播散至重要脏器；但有些感染可以由病灶向周围组织缓",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.8561,
+    0.7801,
+    0.0176
+   ],
+   "text": "慢扩散，如足菌肿等；也有些则沿淋巴管扩散，如孢子丝菌病、着色芽生菌病。免疫受损患者",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.8372,
+    0.389,
+    0.016
+   ],
+   "text": "的皮下真菌感染具有潜在的播散全身的危险。",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.8168,
+    0.74,
+    0.0161
+   ],
+   "text": "3. 深部真菌感染 指人体组织、内脏、中枢神经系统等内脏器官的真菌感染，可以由内",
+   "conf": 0.5
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.7965,
+    0.778,
+    0.016
+   ],
+   "text": "源性或外源性真菌所引起。由内源性真菌引起的感染也称为机会性真菌感染。这些真菌的",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.7746,
+    0.7801,
+    0.0175
+   ],
+   "text": "致病性不强，只有在机体免疫力降低时发生，如假丝酵母菌、曲霉菌、毛霉菌，在肿瘤、糖尿",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.7558,
+    0.7822,
+    0.0175
+   ],
+   "text": "病、免疫缺陷，以及长期应用广谱抗生素、皮质激素、放射治疗等导致的机体抵抗力低下时，",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.7339,
+    0.3425,
+    0.0206
+   ],
+   "text": "或在应用导管、手术等过程中继发感染。",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.2197,
+    0.7043,
+    0.1589,
+    0.0202
+   ],
+   "text": "、抗真菌免疫",
+   "conf": 0.5
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.2178,
+    0.6743,
+    0.74,
+    0.0176
+   ],
+   "text": "机体对真菌感染具有较强的免疫防御功能。免疫功能正常者一般不易发生深部真菌感",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.6541,
+    0.7801,
+    0.0175
+   ],
+   "text": "染。一般而言，固有免疫在阻止真菌病的发生上起作用，而适应性免疫中的细胞免疫对真菌",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.6335,
+    0.1903,
+    0.0177
+   ],
+   "text": "病的恢复起一定作用。",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.2114,
+    0.6146,
+    0.1269,
+    0.0164
+   ],
+   "text": "（一）固有免疫",
+   "conf": 0.3
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.2178,
+    0.593,
+    0.7378,
+    0.0176
+   ],
+   "text": "1. 屏障作用 体表的组织屏障、化学屏障和微生物屏障均有防御真菌侵袭的作用。例",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.5726,
+    0.7801,
+    0.0175
+   ],
+   "text": "如，健康的皮肤黏膜能阻挡真菌对机体的侵袭，皮脂腺分泌的脂肪酸具有杀灭真菌的作用，",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.5538,
+    0.6681,
+    0.0161
+   ],
+   "text": "机体的正常微生物群能拮抗寄生于人体内的白假丝酵母菌等真菌的大量繁殖。",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.2156,
+    0.5318,
+    0.74,
+    0.0176
+   ],
+   "text": "2. 吞噬作用 巨噬细胞和中性粒细胞具有吞噬真菌的能力，被真菌激活后释放的",
+   "conf": 0.5
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.5116,
+    0.4715,
+    0.0175
+   ],
+   "text": "H,Oz、次氯酸和防御素能杀灭假丝酵母菌、烟曲霉菌等。",
+   "conf": 0.5
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.2178,
+    0.4913,
+    0.7378,
+    0.0174
+   ],
+   "text": "3. 正常体液中的抗真菌物质 除补体等免疫分子外，在体液中还存在一些抗真",
+   "conf": 0.5
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.4709,
+    0.7759,
+    0.0175
+   ],
+   "text": "菌物质。例如淋巴细胞合成的转铁蛋白可扩散至皮肤角质层，具有抑制真菌和细菌的",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.452,
+    0.0529,
+    0.0162
+   ],
+   "text": "作用。",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.4331,
+    0.1459,
+    0.0145
+   ],
+   "text": "（二） 适应性免疫",
+   "conf": 0.3
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.2178,
+    0.4113,
+    0.74,
+    0.0161
+   ],
+   "text": "1. T细胞介导的细胞免疫 在抗真菌免疫中起主要作用。Thl细胞介导的细胞免疫应",
+   "conf": 0.5
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.391,
+    0.778,
+    0.016
+   ],
+   "text": "答在抗深部真菌感染中发挥主要作用。Thl 细胞产生 IFN-Y、I-2等细胞因子激活巨噬细",
+   "conf": 0.5
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.3692,
+    0.7801,
+    0.0189
+   ],
+   "text": "胞，增强其对真菌的杀伤效应。另外，活化的CD8*细胞毒T细胞对真菌有直接杀伤作用。",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.3503,
+    0.778,
+    0.0175
+   ],
+   "text": "Th17 细胞对某些部位如口腔的真菌感染具有一定保护作用。真菌感染时，Th17细胞通过",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.3297,
+    0.7801,
+    0.0176
+   ],
+   "text": "分泌1L-17A、IL-17F 等细胞因子募集和活化中性粒细胞，促进其对白假丝酵母菌的吞噬。",
+   "conf": 0.5
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.3096,
+    0.778,
+    0.0175
+   ],
+   "text": "细胞免疫功能受损或低下，易发生严重的真菌感染。如HIV 感染后，由于 CD4'T细胞减少，",
+   "conf": 0.5
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.2892,
+    0.778,
+    0.0177
+   ],
+   "text": "导致机体免疫功能缺陷和失调，常发生致死性真菌感染；患恶性肿瘤或长期应用免疫抑制剂",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.2702,
+    0.4292,
+    0.0162
+   ],
+   "text": "导致细胞免疫功能低下的人也易并发深部真菌病。",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.2178,
+    0.25,
+    0.74,
+    0.0161
+   ],
+   "text": "2. B细胞介导的体液免疫 深部真菌感染机体能产生特异性抗体，但抗体配合补体并",
+   "conf": 0.5
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.2297,
+    0.778,
+    0.016
+   ],
+   "text": "不能溶解真菌，故抗体在抗真菌感染中的效应不明显。检测特异性抗体对某些深部真菌病",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.2092,
+    0.778,
+    0.0161
+   ],
+   "text": "具有辅助诊断价值。浅部真菌感染机体产生的抗体水平较低，且易出现交叉反应，应用价值",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.1873,
+    0.0529,
+    0.0177
+   ],
+   "text": "不大。",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.2199,
+    0.1685,
+    0.7378,
+    0.0161
+   ],
+   "text": "适应性免疫在真菌病的发病机制中有损伤作用，如癣菌的皮疹就是因某些癣菌感染导",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.1468,
+    0.778,
+    0.0176
+   ],
+   "text": "致的皮肤迟发型超敏反应所致，嗜酸性粒细胞肺炎最常见的原因则是曲霉菌等感染导致超",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.1263,
+    0.4693,
+    0.0176
+   ],
+   "text": "敏反应。真菌感染后一般不能获得牢固持久的免疫力。",
+   "conf": 1.0
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "header",
+   "bbox": [
+    0.1776,
+    0.9534,
+    0.1522,
+    0.0132
+   ],
+   "text": "第二篇 病原生物学",
+   "conf": 0.5
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "region": "footer",
+   "bbox": [
+    0.0867,
+    0.0305,
+    0.0338,
+    0.0117
+   ],
+   "text": "224",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.1522,
+    0.859,
+    0.5307,
+    0.0204
+   ],
+   "text": "第四节 真菌感染的检查方法与防治原则",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0655,
+    0.8021,
+    0.2537,
+    0.0206
+   ],
+   "text": "一、真菌感染的检查方法",
+   "conf": 0.5
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0677,
+    0.7731,
+    0.74,
+    0.0176
+   ],
+   "text": "临床真菌感染的诊断可依据体内真菌及其成分检测，抗真菌特异性抗体检测等的结果",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.7529,
+    0.0507,
+    0.0175
+   ],
+   "text": "进行。",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0571,
+    0.734,
+    0.1522,
+    0.0145
+   ],
+   "text": "（一）标本的采集",
+   "conf": 0.3
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0677,
+    0.7122,
+    0.7421,
+    0.0175
+   ],
+   "text": "浅部感染可选取病变部位的鳞屑或甲屑；深部感染选取病变部位的分泌物、排泄物、体",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.6919,
+    0.1501,
+    0.016
+   ],
+   "text": "液、痰液、血液等。",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0634,
+    0.6728,
+    0.1649,
+    0.0148
+   ],
+   "text": "（二）病原学检查法",
+   "conf": 0.3
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0655,
+    0.6512,
+    0.7442,
+    0.0176
+   ],
+   "text": "1. 直接镜检 黏稠或含角质的甲屑类标本，经10%KOH 溶液微加热处理，不染色直接",
+   "conf": 0.5
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.6307,
+    0.7822,
+    0.0175
+   ],
+   "text": "镜检，如见到孢子或菌丝，可初步诊断。取分泌物或体液标本离心沉淀物作涂片和革兰氏染",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.6105,
+    0.7822,
+    0.0176
+   ],
+   "text": "色后镜检，若发现卵圆形、大小不均、着色不匀的革兰氏阳性菌体，还有芽生孢子或假菌丝，",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.59,
+    0.7801,
+    0.0176
+   ],
+   "text": "即可初步诊断。怀疑隐球菌感染，可取脑脊液等标本做墨汁负染色观察，发现有肥厚荚膜的",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.5698,
+    0.2008,
+    0.0175
+   ],
+   "text": "酵母型菌体，即可确诊。",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0655,
+    0.5492,
+    0.7442,
+    0.0176
+   ],
+   "text": "2. 分离培养 常用于直接镜检不能确定有无真菌感染，或需要确定感染真菌的种类，",
+   "conf": 0.5
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.5291,
+    0.7822,
+    0.0161
+   ],
+   "text": "则应进行真菌培养。一般用含有抗生素和放线菌酮（抑制放线菌、细菌生长）的沙氏培养基，",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.5085,
+    0.7822,
+    0.0177
+   ],
+   "text": "培养温度以 25°C（丝状真菌）或37°C（酵母型真菌）为宜。对于丝状真菌可在培养后，用乳",
+   "conf": 0.5
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.4884,
+    0.5708,
+    0.0175
+   ],
+   "text": "酸酚棉兰染色镜下观察菌丝、孢子的特征，结合菌落特征作出鉴定。",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0677,
+    0.468,
+    0.7421,
+    0.0177
+   ],
+   "text": "3. 血清学检查 血清学检查可作为诊断真菌性疾病的辅助方法，检测真菌抗原或机体",
+   "conf": 0.5
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.4476,
+    0.7822,
+    0.0175
+   ],
+   "text": "感染后所产生的抗体。近年来，深部真菌病的血清学检查有一定进展，采用对流免疫电泳法",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.4273,
+    0.7822,
+    0.016
+   ],
+   "text": "检测内脏真菌病的沉淀素，采用 ELISA 检测血清中或脑脊液中的特异性抗体或抗原，采用",
+   "conf": 0.5
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.4069,
+    0.4799,
+    0.0161
+   ],
+   "text": "荧光抗体染色法可以对标本中的抗原进行鉴定和定位。",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0655,
+    0.3866,
+    0.7442,
+    0.016
+   ],
+   "text": "4. 核酸检测 真菌的检查除了依据真菌形态结构等表型特征外，还可以应用分子生物",
+   "conf": 0.5
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.3662,
+    0.7822,
+    0.0161
+   ],
+   "text": "学技术检测核酸，如测定核酸（G+C）百分比、18S 核糖体 RNA 基因测序等，能够对真菌快速",
+   "conf": 0.5
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0296,
+    0.3459,
+    0.091,
+    0.0161
+   ],
+   "text": "作出鉴定。",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0677,
+    0.3254,
+    0.7421,
+    0.0161
+   ],
+   "text": "5. 动物试验 某些真菌对实验动物有致病性，如皮炎芽生菌、球孢子菌可在小鼠、豚鼠",
+   "conf": 0.5
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0296,
+    0.3052,
+    0.5433,
+    0.0162
+   ],
+   "text": "体内生长；白假丝酵母菌接种家兔、小鼠，可发生肾脓肿而致死。",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0677,
+    0.2731,
+    0.2537,
+    0.0192
+   ],
+   "text": "二、真菌感染的防治原则",
+   "conf": 0.5
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0698,
+    0.2442,
+    0.74,
+    0.0174
+   ],
+   "text": "临床对真菌病目前尚无特异性预防方法。皮肤癣的预防主要是注意皮肤清洁，避免直",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.2238,
+    0.7822,
+    0.0161
+   ],
+   "text": "接或间接与患者接触。预防足癣须保持鞋袜干燥，防止真菌孳生。治疗主要是局部使用抗",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.2035,
+    0.222,
+    0.016
+   ],
+   "text": "真菌类外用药，但易复发。",
+   "conf": 0.5
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0698,
+    0.1831,
+    0.74,
+    0.0161
+   ],
+   "text": "对于深部真菌感染的预防，主要在于去除各种诱因，提高机体的免疫力，掌握好免疫抑",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0296,
+    0.1628,
+    0.7801,
+    0.016
+   ],
+   "text": "制剂、皮质激素以及广谱抗生素等药物的应用。目前已有多种治疗药物，如两性莓素 B、氟",
+   "conf": 0.5
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0296,
+    0.1423,
+    0.7822,
+    0.0161
+   ],
+   "text": "胞嘧啶、克霉唑、益康唑等，但副作用较大。在保证疗效的情况下，尽量选用毒副作用低的药",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0296,
+    0.1221,
+    0.2304,
+    0.016
+   ],
+   "text": "物，如酮康唑、伊曲康唑等。",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0698,
+    0.1016,
+    0.7421,
+    0.0161
+   ],
+   "text": "对于真菌性食物中毒的预防，应严禁销售和食用发霉的食品，注意饮食卫生，加强市场",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "main",
+   "bbox": [
+    0.0296,
+    0.0814,
+    0.1522,
+    0.0162
+   ],
+   "text": "管理和卫生宣传。",
+   "conf": 1.0
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "sidebar",
+   "bbox": [
+    0.871,
+    0.9011,
+    0.0782,
+    0.0206
+   ],
+   "text": "笔记栏⑤）",
+   "conf": 0.3
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "header",
+   "bbox": [
+    0.6279,
+    0.9506,
+    0.1797,
+    0.0145
+   ],
+   "text": "第十四章 医学真菌",
+   "conf": 0.5
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "region": "footer",
+   "bbox": [
+    0.8732,
+    0.0246,
+    0.0317,
+    0.0117
+   ],
+   "text": "225",
+   "conf": 1.0
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.0338,
+    0.9055,
+    0.0761,
+    0.019
+   ],
+   "text": "©笔记栏",
+   "conf": 0.3
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.2177,
+    0.8967,
+    0.0804,
+    0.0148
+   ],
+   "text": "学习小结",
+   "conf": 1.0
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.2347,
+    0.8589,
+    0.6934,
+    0.0176
+   ],
+   "text": "真菌种类繁多，绝大多数真菌对人类无害。直接或间接引起人类疾病的真菌归为",
+   "conf": 1.0
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.1966,
+    0.8401,
+    0.7315,
+    0.0161
+   ],
+   "text": "医学真菌。真菌属于真核细胞型微生物，具有很强的繁殖能力且对营养要求较低，繁",
+   "conf": 1.0
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.1945,
+    0.8198,
+    0.7336,
+    0.016
+   ],
+   "text": "殖方式为无性繁殖和/或有性繁殖。真菌的致病机制复杂，不仅与真菌的黏附、生物膜",
+   "conf": 1.0
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.1945,
+    0.7993,
+    0.7357,
+    0.0176
+   ],
+   "text": "形成、酶类、真菌毒素等因素相关，还与菌体成分诱导超敏反应、抵抗宿主免疫杀伤等",
+   "conf": 1.0
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.1945,
+    0.7791,
+    0.7357,
+    0.0175
+   ],
+   "text": "有关。感染类型有浅表真菌感染、皮下组织真菌感染、深部真菌感染。抗真菌免疫分",
+   "conf": 1.0
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.1966,
+    0.7585,
+    0.7336,
+    0.0177
+   ],
+   "text": "为固有免疫和适应性免疫。真菌感染采集标本后可以通过直接镜检、分离培养、血清",
+   "conf": 1.0
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.1966,
+    0.7384,
+    0.7061,
+    0.0175
+   ],
+   "text": "学检查、核酸检测、动物实验等方法来检测。临床对真菌病尚无特异性的防治方法。",
+   "conf": 1.0
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.6438,
+    0.1164,
+    0.0177
+   ],
+   "text": "复习思考题",
+   "conf": 1.0
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.6177,
+    0.3763,
+    0.016
+   ],
+   "text": "1. 试比较真菌孢子与细菌芽孢的主要区别。",
+   "conf": 0.5
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.5988,
+    0.6744,
+    0.0145
+   ],
+   "text": "2. 体外人工培养真菌常用哪种培养基？真菌生长的条件及其菌落特征有哪些？",
+   "conf": 0.5
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.5828,
+    0.0465,
+    0.0117
+   ],
+   "text": "扫一扫",
+   "conf": 1.0
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.577,
+    0.4567,
+    0.0162
+   ],
+   "text": "3. 试述医学真菌的感染类型及抗真菌感染免疫机制。",
+   "conf": 0.5
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.5668,
+    0.0465,
+    0.0117
+   ],
+   "text": "测一测",
+   "conf": 1.0
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "sidebar",
+   "bbox": [
+    0.8858,
+    0.6801,
+    0.0698,
+    0.0148
+   ],
+   "text": "（李丹）",
+   "conf": 0.3
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "header",
+   "bbox": [
+    0.1734,
+    0.9547,
+    0.1522,
+    0.0134
+   ],
+   "text": "第二篇 病原生物学",
+   "conf": 0.3
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "region": "footer",
+   "bbox": [
+    0.0846,
+    0.0334,
+    0.0317,
+    0.0132
+   ],
+   "text": "226",
+   "conf": 1.0
+  }
+ ],
+ "pages": [
+  {
+   "page": 218,
+   "physicalPage": 234,
+   "text": "笔记栏\n第十四章\n医学真菌\nPPT 课件\n学习目标\n通过本章的学习，掌握真菌的形态与结构、增殖与人工培养，熟悉真菌的感染与免\n疫，了解真菌的检查与防治原则，为从事临床医疗、药物生产与食品加工储存等工作奠\n定基础。\n真菌（fungus）属于一个独立的生物类群—真菌界，种类繁多，在自然界分布广泛，目\n前已发现1万余属、10万余种。近年来，随着基因组学研究的深人，真菌的分类系统逐渐明\n确，主体可归为8个门及一些待定组群。绝大多数种类的真菌对人类无害，少数可直接或间\n接引起人类疾病，常将此类真菌归为医学真菌。目前，已知与医学关系较密切的真菌超过\n400种，涉及4个门的种类（表14-1），其中多为子囊菌；许多是人体正常微生物群的成员，为\n机会致病菌。\n表14-1 我国主要医学真菌\n纲（class）\n常见致病种属举例\n门（phylum）\n毛霉菌 Mucor\n接合菌门\n毛霉菌纲 Mucormycotina\nZygomycota\n根霉菌\nRhizopus*\nBasidiobolus ranarum\n蛙粪霉\n接合菌纲 Zygomycetes\nCandida*\n酵母纲 Saccharomycetes\n假丝酵母\n子囊菌门\nAscomycota\n粪壳菌纲 Sordarimycetes\n孢子丝菌 Sporothrix\n刺盾炱纲 Chaetothyriales\n外瓶霉 Exophiala\n散囊菌纲 Eurotiomycetes\n组织胞浆菌 Histoplasma\n副球孢子菌 Paracoccidioides\n表皮癣菌 Epidermophyton\n小孢子癣菌 Microsporum\n毛癣菌 Trichophyton\n曲霉菌 Aspergillus®\n青霉菌 Penicilium\n瓶霉菌 Phialophora\n着色霉 Fonsecaea\n座囊菌纲 Dothideomycetes\n枝孢霉 Cladosporium\n毛结节菌 Piedraia"
+  },
+  {
+   "page": 219,
+   "physicalPage": 235,
+   "text": "纲（class）\n常见致病种属举例\n所致主要病症\n门（phylum）\n子囊菌门\n肺炎\n肺孢子囊菌纲 Pneumocystid- 肺孢子菌 Pneumocystis\"\nAscomycota\nomycetes（未定）\n芽生菌 Blastomyces\n芽生菌病（肉芽肿）\n银耳纲 Tremellomycetes\n担子菌门\n隐球菌 Cryptococcus”\n隐球菌病\nBasidiomycota\n马拉色菌 Malassezia\n花斑癣（浅表）\n外担子菌纲 Exbasidiomycetes\n微孢子纲 Microsporea\n微孢子门\n肠微孢子虫 Enterocytozooni\n肠微孢子虫病\nMicrosporidia\n“机会或条件致病真菌。\n第一节 真菌的形态与结构\n真菌是通过吸收式获取营养的真核生物。营养体有2种形态，一种为单细胞酵母菌\n（yeast）；另一种多细胞无根、茎、叶分化的菌丝体（mycelium）。人体寄生的医学真菌均需\n在显微镜下才可见到，习惯上也称真核微生物。\n一、真闲的形态\n真菌的形态依其种类及生长发育阶段的不同而各异，大小不一。医学真菌常见的营养\n体形态分为酵母菌和菌丝体；繁殖体（孢子）主要分为无性孢子和有性孢子。\n（一）营养体\n1.酵母菌 酵母菌为单细胞真菌，菌体多呈球形，直径多力3~5um。有的种类在宿主\n体内或特殊培养基中体外可生成较厚的多糖荚膜（如新生隐球菌）。酵母菌为无性增殖，典\n型的增殖方式是出芽生殖，母细胞出芽，核分裂，缢断形成孢子。有时芽生孢子（blastospore）\n不脱离母体，又出新芽，反复增殖，形成“丝状”结构，称假菌丝（pseudohypha）。能产生假菌\n丝的单细胞真菌通常也叫类酵母菌。常见营养体为单细胞的医学真菌种类有新生隐球菌、\n白假丝酵母菌等。\n2. 菌丝体 菌丝体是多细胞真菌的营养体，有关真菌也常称为霉菌。通常由成熟孢\n子长出芽管，芽管进一步延长呈丝状，称菌丝（hypha）。菌丝继续生长并分枝，交织成团，\n逐渐形成菌丝体。多数真菌的菌丝在一定的间距形成隔膜（septum），称为有隔菌丝（septate\nhypha），隔膜把菌丝分成一连串若干个细胞；结合菌的菌丝多为合胞体的无隔膜菌丝，称\n无隔菌丝（aseptate hypha），有鉴别意义（图14-1）。\n菌丝按其功能可分：①营养菌丝，深入被寄生物体内或培养基中吸取和合成营养物\n质的菌丝；②气中（生）菌丝，向上生长暴露于培养基表面的菌丝；③生殖菌丝，可以产生孢\n子的部分气中菌丝。显微镜下菌丝可有多种形态，如螺旋状、球拍状、结节状、鹿角状、梳状\n等（图14-2）。不同种类的真菌菌丝形态有差异，可用于真菌种类鉴别。\n真菌容易发生变异，在人工培养基中多次传代或孵育过久，可出现形态、结构、菌落、色\n素以及各种生理性状（包括毒力）的改变。某些真菌在不同环境条件（如营养成分、温度）下\n可产生不同的形态学特征，如在人体内部寄生或在37°C条件下呈酵母型，而在室温条件下\n则呈菌丝型，称为双态真菌（dimorphic fungi）。几乎所有在人体内为酵母菌的寄生性子囊菌\n均为此类，如孢子丝菌、组织胞浆菌、球孢子菌、青霉菌、芽生菌等。"
+  },
+  {
+   "page": 220,
+   "physicalPage": 236,
+   "text": "笔记栏\n图14-1 真菌的有隔菌丝（A）和无隔菌丝（B）\nE\n图 14-2 真菌各种菌丝的形态\nA.结节状菌丝 B.球拍状菌丝\nC.梳状菌丝 D.鹿角状菌丝\nE.螺旋状菌丝 E.关节状菌丝\n（二）繁殖体\n孢子（spore）是真菌的生殖结构，分为无性孢子与有性孢子，也是真菌鉴定和分类的主\n要依据。\n1. 无性孢子 指不经两性细胞的配合而产生的孢子。根据其来源及形态，可分为3种\n（图 14-3），即分生孢子、体生孢子和孢囊孢子。\n（1）分生孢子（conidium）：是真菌常见的一种无性孢子。由生殖菌丝顶部或侧面分化出\n产孢结构（分生孢子梗），末端细胞发育/分裂形成的孢子。按其形态和结构又可分为2种：\n①大分生孢子（macroconidium）：体积较大，内分隔成多个细胞，呈梭状、棒状或梨状；②小分\n生孢子（microconidium）：体积较小，1个孢子为1个细胞，壁薄，呈球形、卵圆形、梨形以及棍\n棒状等不同形状。\n（2）体生孢子（thallospore）：又称无梗孢子，由菌丝任意细胞直接形成的生殖孢子。可分\n为3种类型：①芽生孢子（blastospore）：由菌丝体细胞出芽生成，芽生孢子成熟即与母细胞\n脱离，若不脱离可连成链状（假菌丝）；②厚垣孢子（chlamydospore）：又称厚壁孢子，由菌丝内"
+  },
+  {
+   "page": 221,
+   "physicalPage": 237,
+   "text": "泓\n③\nB\n图 14-3 真菌的无性孢子\nA. 分生孢子 ①大分生孢子；②小分生孢子\nB.体生孢子 ③芽生孢子；④节孢子；⑤厚垣孢子\nC.孢囊孢子\n胞浆浓缩和胞壁增厚而形成，是真菌的一种休眠状态（彩图 11）；③节孢子（arthrospore）：在\n陈旧培养物中菌丝停止生长，由隔膜处断裂形成节段性近长方形的孢子，胞壁也稍增厚。\n（3） 孢囊孢子（sporangiospore）：由菌丝末端形成特殊产孢结构，顶端膨大形成囊状结构\n（称孢子囊），其内形成孢囊孢子，孢子成熟后则破囊散出。\n2. 有性孢子 由同一菌体或不同菌体上的细胞间配合（质配和核配）后，经减数分裂形\n成的孢子，包括接合孢子、子囊孢子、担孢子等。医学真菌寄生阶段不涉及有性生殖阶段。\n、真菌的结构\n真菌细胞外有一层坚硬的细胞壁，细胞内微细结构与动物细胞基本相同，有典型的核结\n构和较多的细胞器。\n1.细胞壁 位于细胞外层，真菌细胞壁的主要成分为多糖，占细胞干重的80%~90%，\n此外还有蛋白质、脂质及无机盐等。多糖以2种形式存在，一种是组成细胞壁骨架的微细纤\n维，另一种是填入骨架缝隙的基质。真菌细胞壁参与营养物质及气体交换以及对抗细胞外\n高渗的作用，同时也是其不同于动物细胞形态特征的基础。\n真菌细胞壁由骨架和基质构成。骨架是以几丁质和葡聚糖主要成分构成的微细纤维\n骨架，是区别植物细胞壁的特征之一。丝状真菌骨架富含几丁质，其作用与菌丝生长和芽管\n形成有关，而酵母菌骨架则以葡聚糖含量较高，是维持真菌细胞坚固外形的分子基础。基质\n由多糖、蛋白、脂质和无机盐等多种成分组成。多糖主要有葡聚糖、葡糖胺、葡萄糖、儿丁质\n和半乳糖等，其含量在真菌细胞壁发育过程中呈动态变化。蛋白可单独存在，也可与多糖组\n成蛋白多糖。蛋白多糖具有水解酶活性，可分解基质，便于生长及营养物质进入，同时蛋白\n多糖也是细胞壁抗原的分子基础。脂质以磷脂为主，无机盐以磷主，另含有少量钙和镁元\n素等。\n2. 细胞膜 同其他真核生物的细胞膜相似，双层磷脂膜镶嵌的蛋白质结构。真菌有"
+  },
+  {
+   "page": 222,
+   "physicalPage": 238,
+   "text": "圓 笔记栏\n隔菌丝细胞间隔膜通常有孔，可允许胞质成分、细胞器等交换；无隔菌丝则实际为合胞体。\n真菌细胞膜还参与细胞间的识别过程，并参与细胞在固体表面的黏附作用。\n3.细胞质 是含蛋白质、糖类及盐类等的溶胶状物质，细胞器悬浮在其中，有核糖体、\n线粒体、内质网、高尔基体等结构。\n4.细胞核 有完整的核形态和典型的核膜、核仁结构。染色体由 DNA 和组蛋白牢固\n结合而成，星线状，不同种属的真菌染色体数目不等。真菌细胞内常可见双核或多核，大多\n数真菌细胞核为单倍体。\n第二节 真菌的增殖与人工培养\n真菌具有很强的繁殖能力，对营养要求较低，故在一般环境下较易培养。\n一.真閑的增殖\n真菌的菌体细胞分化程度很低，每个细胞均有增殖潜能。典型真菌细胞均为单倍体，其\n不经交配而由有丝分裂形成新个体为无性繁殖，通过交配，形成合子，再经减数分裂形成有\n性孢子完成有性繁殖。\n（一）真菌的增殖方式\n1. 无性繁殖 真菌的无性繁殖形式多样，其菌丝断裂形成的小片段，在适宜的环境条\n件下就可发育成新的菌丝。较典型的无性繁殖类型大致可分3类：①芽生：即由酵母菌或\n菌丝出芽形成芽生孢子；②裂殖：细胞以一分为二的方式产生子代，如裂殖酵母；③隔殖：力\n菌丝体真菌最常见的无性繁殖模式，可由某些菌丝中细胞壁增厚或成隔，细胞质浓缩直接\n形成生殖孢子（厚垣孢子、节孢子），或由菌丝生出特殊结构发育形成各种分生孢子或孢囊\n孢子。\n2. 有性繁殖 为2个细胞（通常有性差）融合而产生新个体的繁殖过程，可分为3个阶\n段：①质配阶段：2个细胞胞质结合；②核配阶段：2个细胞核融合在一起；③子代阶段：二倍\n体的核通过减数分裂成单倍体。有性繁殖主要发生在真菌生长发育后期，可由同一菌体或\n不同菌体的性差细胞配合，最后生成单倍体有性孢子，包括接合孢子（接合菌）、子囊孢子（子\n囊菌）及担孢子（担子菌）等类型。如单相酵母型隐球菌，在交配时也生出交配菌丝，并最终\n形成担孢子，但常规培养难以见到。\n（二）真菌生长繁殖的条件\n真菌的生长繁殖条件与细菌类似，但营养要求相对更低。\n1. 营养 营养是真菌生长繁殖所需要的最基本条件，包括水、碳源、氮源、无机盐及必\n要的生长因子等。\n2. 温度 不同真菌的最适生长温度范围有所差异，浅部真菌一般为22~28°C，而深部真\n菌为37°。温度变化可改变某些真菌的形态，如双态真菌可从酵母型（37°C）转变成菌丝型\n（22°C）。\n3. 酸碱度 相对于细菌，真菌对酸碱度的适应范围较窄，多数真菌生长的最适pH为\n4.0~6.0左右。\n4. 气体 大多数真菌生长繁殖过程中依赖氧气，二氧化碳不利于多数真菌的生长\n繁殖。"
+  },
+  {
+   "page": 223,
+   "physicalPage": 239,
+   "text": "二、真菌的人工培养\n真菌在普通细菌培养基上即能生长，在常用的沙氏培养基（Sabouraud’s medium, SDA）\n中生长良好。真菌在适宜条件下生长较慢，大多需培养1~4周才能出现典型菌落。医学真\n菌的菌落有3种类型：\n1. 酵母型菌落（yeast type colony）为大多数单细胞真菌的菌落形式。菌落柔软而致\n密，光滑湿润，显微镜下可观察到单细胞性的芽生孢子，无菌丝，如隐球菌的菌落。\n2. 类酵母型菌落（yeast like colony）菌落外观与酵母型菌落相似，但显微镜下可见假\n菌丝。假菌丝是某些单细胞真菌出芽繁殖后芽管延长，但不与母细胞脱离而形成的，由菌落\n向下生长伸人培养基中。如白假丝酵母菌的菌落。\n3. 丝状型菌落（flamentous type colony）为多细胞真菌的菌落形式。菌丝一部分向空\n中生长，形成孢子，使菌落呈絮状、绒毛状或粉末状，菌落正反两面可呈不同的颜色。丝状\n落的形态和颜色可作为鉴别真菌的依据。\n真菌很容易发生变异。在人工培养基中多次传代或孵育过久，可出现形态、结构、菌落\n性状、颜色及生理性状（包括毒力）的改变。选用不同成分的培养基和不同温度培养的真菌，\n其性状也有所不同，故鉴定真菌时以沙氏培养基上形成的菌落形态为准。\n第三节 真菌的感染与免疫\n近年来，真菌感染率不断上升，主要与滥用抗生素、皮质激素和免疫抑制剂等药物和\nHIV 感染等因素有关，特别是深部（主要是机会性）真菌感染的发病率与死亡率呈明显上升\n趋势。针对真菌感染，机体的固有免疫发挥重要作用，而适应性免疫与真菌病的恢复密切\n相关。\n一、真菌的感染\n由真菌引起感染并表现临床症状者称为真菌病（mycosis）。同一种疾病可由不同种类\n真菌引起；一种真菌也可引起不同疾病。\n（一）真菌的致病性\n真菌侵人机体并在寄生部位大量繁殖是其致病的前提。不同真菌的致病物质不尽相\n同，一般认为与真菌的黏附、生物膜的形成、产生的酶类、毒素样物质，以及导致超敏反应的\n菌体成分、抗宿主免疫杀伤能力等有关。例如，白假丝酵母菌具有黏附及形成生物膜的能\n力；新生隐球菌的荚膜有抗吞噬作用；白假丝酵母菌、烟曲霉菌、黄曲霉菌的细胞壁糖蛋白\n具有内毒素样活性，能引起组织化脓性反应和休克等。\n真菌感染多表现非特异性炎症病变，有时可表现急性渗出性炎症、坏死性炎症、慢性\n肉芽肿性炎症以及混合病变等。\n（二）真菌感染的类型\n根据感染部位的不同，可把真菌引起的感染分为3类：\n1.浅表真菌感染 指人体皮肤组织的真菌感染，主要侵犯皮肤、毛发和指（趾）甲。多\n为外源性感染。表浅真菌（如皮肤癣菌）是由于其嗜角质性，并能产生角蛋白酶水解角蛋\n白，在皮肤局部大量繁殖后通过机械刺激和代谢产物的作用，引起皮肤、皮下局部炎症和\n病变。"
+  },
+  {
+   "page": 224,
+   "physicalPage": 240,
+   "text": "C 笔记栏\n2. 皮下组织真菌感染 指人体皮下组织的真菌感染，一般由腐生真菌引起，通常为创\n伤所致。腐生真菌一般不会经血液播散至重要脏器；但有些感染可以由病灶向周围组织缓\n慢扩散，如足菌肿等；也有些则沿淋巴管扩散，如孢子丝菌病、着色芽生菌病。免疫受损患者\n的皮下真菌感染具有潜在的播散全身的危险。\n3. 深部真菌感染 指人体组织、内脏、中枢神经系统等内脏器官的真菌感染，可以由内\n源性或外源性真菌所引起。由内源性真菌引起的感染也称为机会性真菌感染。这些真菌的\n致病性不强，只有在机体免疫力降低时发生，如假丝酵母菌、曲霉菌、毛霉菌，在肿瘤、糖尿\n病、免疫缺陷，以及长期应用广谱抗生素、皮质激素、放射治疗等导致的机体抵抗力低下时，\n或在应用导管、手术等过程中继发感染。\n、抗真菌免疫\n机体对真菌感染具有较强的免疫防御功能。免疫功能正常者一般不易发生深部真菌感\n染。一般而言，固有免疫在阻止真菌病的发生上起作用，而适应性免疫中的细胞免疫对真菌\n病的恢复起一定作用。\n（一）固有免疫\n1. 屏障作用 体表的组织屏障、化学屏障和微生物屏障均有防御真菌侵袭的作用。例\n如，健康的皮肤黏膜能阻挡真菌对机体的侵袭，皮脂腺分泌的脂肪酸具有杀灭真菌的作用，\n机体的正常微生物群能拮抗寄生于人体内的白假丝酵母菌等真菌的大量繁殖。\n2. 吞噬作用 巨噬细胞和中性粒细胞具有吞噬真菌的能力，被真菌激活后释放的\nH,Oz、次氯酸和防御素能杀灭假丝酵母菌、烟曲霉菌等。\n3. 正常体液中的抗真菌物质 除补体等免疫分子外，在体液中还存在一些抗真\n菌物质。例如淋巴细胞合成的转铁蛋白可扩散至皮肤角质层，具有抑制真菌和细菌的\n作用。\n（二） 适应性免疫\n1. T细胞介导的细胞免疫 在抗真菌免疫中起主要作用。Thl细胞介导的细胞免疫应\n答在抗深部真菌感染中发挥主要作用。Thl 细胞产生 IFN-Y、I-2等细胞因子激活巨噬细\n胞，增强其对真菌的杀伤效应。另外，活化的CD8*细胞毒T细胞对真菌有直接杀伤作用。\nTh17 细胞对某些部位如口腔的真菌感染具有一定保护作用。真菌感染时，Th17细胞通过\n分泌1L-17A、IL-17F 等细胞因子募集和活化中性粒细胞，促进其对白假丝酵母菌的吞噬。\n细胞免疫功能受损或低下，易发生严重的真菌感染。如HIV 感染后，由于 CD4'T细胞减少，\n导致机体免疫功能缺陷和失调，常发生致死性真菌感染；患恶性肿瘤或长期应用免疫抑制剂\n导致细胞免疫功能低下的人也易并发深部真菌病。\n2. B细胞介导的体液免疫 深部真菌感染机体能产生特异性抗体，但抗体配合补体并\n不能溶解真菌，故抗体在抗真菌感染中的效应不明显。检测特异性抗体对某些深部真菌病\n具有辅助诊断价值。浅部真菌感染机体产生的抗体水平较低，且易出现交叉反应，应用价值\n不大。\n适应性免疫在真菌病的发病机制中有损伤作用，如癣菌的皮疹就是因某些癣菌感染导\n致的皮肤迟发型超敏反应所致，嗜酸性粒细胞肺炎最常见的原因则是曲霉菌等感染导致超\n敏反应。真菌感染后一般不能获得牢固持久的免疫力。"
+  },
+  {
+   "page": 225,
+   "physicalPage": 241,
+   "text": "第四节 真菌感染的检查方法与防治原则\n一、真菌感染的检查方法\n临床真菌感染的诊断可依据体内真菌及其成分检测，抗真菌特异性抗体检测等的结果\n进行。\n（一）标本的采集\n浅部感染可选取病变部位的鳞屑或甲屑；深部感染选取病变部位的分泌物、排泄物、体\n液、痰液、血液等。\n（二）病原学检查法\n1. 直接镜检 黏稠或含角质的甲屑类标本，经10%KOH 溶液微加热处理，不染色直接\n镜检，如见到孢子或菌丝，可初步诊断。取分泌物或体液标本离心沉淀物作涂片和革兰氏染\n色后镜检，若发现卵圆形、大小不均、着色不匀的革兰氏阳性菌体，还有芽生孢子或假菌丝，\n即可初步诊断。怀疑隐球菌感染，可取脑脊液等标本做墨汁负染色观察，发现有肥厚荚膜的\n酵母型菌体，即可确诊。\n2. 分离培养 常用于直接镜检不能确定有无真菌感染，或需要确定感染真菌的种类，\n则应进行真菌培养。一般用含有抗生素和放线菌酮（抑制放线菌、细菌生长）的沙氏培养基，\n培养温度以 25°C（丝状真菌）或37°C（酵母型真菌）为宜。对于丝状真菌可在培养后，用乳\n酸酚棉兰染色镜下观察菌丝、孢子的特征，结合菌落特征作出鉴定。\n3. 血清学检查 血清学检查可作为诊断真菌性疾病的辅助方法，检测真菌抗原或机体\n感染后所产生的抗体。近年来，深部真菌病的血清学检查有一定进展，采用对流免疫电泳法\n检测内脏真菌病的沉淀素，采用 ELISA 检测血清中或脑脊液中的特异性抗体或抗原，采用\n荧光抗体染色法可以对标本中的抗原进行鉴定和定位。\n4. 核酸检测 真菌的检查除了依据真菌形态结构等表型特征外，还可以应用分子生物\n学技术检测核酸，如测定核酸（G+C）百分比、18S 核糖体 RNA 基因测序等，能够对真菌快速\n作出鉴定。\n5. 动物试验 某些真菌对实验动物有致病性，如皮炎芽生菌、球孢子菌可在小鼠、豚鼠\n体内生长；白假丝酵母菌接种家兔、小鼠，可发生肾脓肿而致死。\n二、真菌感染的防治原则\n临床对真菌病目前尚无特异性预防方法。皮肤癣的预防主要是注意皮肤清洁，避免直\n接或间接与患者接触。预防足癣须保持鞋袜干燥，防止真菌孳生。治疗主要是局部使用抗\n真菌类外用药，但易复发。\n对于深部真菌感染的预防，主要在于去除各种诱因，提高机体的免疫力，掌握好免疫抑\n制剂、皮质激素以及广谱抗生素等药物的应用。目前已有多种治疗药物，如两性莓素 B、氟\n胞嘧啶、克霉唑、益康唑等，但副作用较大。在保证疗效的情况下，尽量选用毒副作用低的药\n物，如酮康唑、伊曲康唑等。\n对于真菌性食物中毒的预防，应严禁销售和食用发霉的食品，注意饮食卫生，加强市场\n管理和卫生宣传。"
+  },
+  {
+   "page": 226,
+   "physicalPage": 242,
+   "text": "©笔记栏\n学习小结\n真菌种类繁多，绝大多数真菌对人类无害。直接或间接引起人类疾病的真菌归为\n医学真菌。真菌属于真核细胞型微生物，具有很强的繁殖能力且对营养要求较低，繁\n殖方式为无性繁殖和/或有性繁殖。真菌的致病机制复杂，不仅与真菌的黏附、生物膜\n形成、酶类、真菌毒素等因素相关，还与菌体成分诱导超敏反应、抵抗宿主免疫杀伤等\n有关。感染类型有浅表真菌感染、皮下组织真菌感染、深部真菌感染。抗真菌免疫分\n为固有免疫和适应性免疫。真菌感染采集标本后可以通过直接镜检、分离培养、血清\n学检查、核酸检测、动物实验等方法来检测。临床对真菌病尚无特异性的防治方法。\n复习思考题\n1. 试比较真菌孢子与细菌芽孢的主要区别。\n2. 体外人工培养真菌常用哪种培养基？真菌生长的条件及其菌落特征有哪些？\n扫一扫\n3. 试述医学真菌的感染类型及抗真菌感染免疫机制。\n测一测"
+  }
+ ]
+}

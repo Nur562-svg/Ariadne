@@ -1,0 +1,11127 @@
+{
+ "source": "data/raw/immunology-3rd.pdf",
+ "book": "免疫学基础与病原生物学（第3版）",
+ "chapter": {
+  "id": "ch09",
+  "title": "第九章病原生物学导论",
+  "pages": {
+   "book": [
+    102,
+    116
+   ],
+   "physical": [
+    118,
+    132
+   ]
+  }
+ },
+ "ocr": {
+  "engine": "apple-vision",
+  "dpi": 200,
+  "language": "zh-Hans"
+ },
+ "pageOffset": 16,
+ "blocks": [
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.0275,
+    0.9068,
+    0.0761,
+    0.0176
+   ],
+   "text": "C笔记栏",
+   "conf": 0.3
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.4651,
+    0.8808,
+    0.167,
+    0.035
+   ],
+   "text": "第九章",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.3932,
+    0.8239,
+    0.3256,
+    0.0323
+   ],
+   "text": "病原生物学导论",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.0592,
+    0.8009,
+    0.0634,
+    0.0116
+   ],
+   "text": "PPT 课件",
+   "conf": 0.5
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.7339,
+    0.0825,
+    0.0148
+   ],
+   "text": "学习目标",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.6976,
+    0.6934,
+    0.0175
+   ],
+   "text": "通过本章的学习，掌握病原生物的概念和分类，熟悉病原生物的生态学基础和控",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.1903,
+    0.6773,
+    0.5793,
+    0.0176
+   ],
+   "text": "制方法，了解人类对病原生物的认识和研究过程以及生物安全常识。",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.6163,
+    0.7378,
+    0.0174
+   ],
+   "text": "栖息在同一时空的不同生命个体之间，既相互依存，又相互影响。在一定条件下，某些",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.5959,
+    0.778,
+    0.0175
+   ],
+   "text": "生物可侵犯另一些生物的机体引起感染，甚至会使对方生存受到危害。通常把损害其他生",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.5756,
+    0.7801,
+    0.0176
+   ],
+   "text": "物、导致其他生物感染的生物称为病原生物（pathogen）。病原生物是一个相对的概念，只是",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.1691,
+    0.5551,
+    0.778,
+    0.0176
+   ],
+   "text": "针对受损（或受影响）一方而言，是生物性致病因素的重要组成部分。病原生物包含许多与",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.5363,
+    0.7801,
+    0.0161
+   ],
+   "text": "人类疾病密切相关的生物，通常将其称为医学病原生物。此类病原生物曾在人类发展史中",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.1691,
+    0.5143,
+    0.778,
+    0.0176
+   ],
+   "text": "猖獗肆虐，给人类造成了极大的灾难，至今依然是危害人类健康的重要因素。医学病原生物",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.4942,
+    0.7801,
+    0.0175
+   ],
+   "text": "学是一门研究与人类健康有关的病原生物的医学基础学科，其主要内容为医学病原生物的",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.4738,
+    0.3615,
+    0.0177
+   ],
+   "text": "生物特性、致病性以及诊断与防治原则等。",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.3953,
+    0.4185,
+    0.3214,
+    0.022
+   ],
+   "text": "第一节 人类与病原生物",
+   "conf": 0.5
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.2051,
+    0.3634,
+    0.2537,
+    0.0189
+   ],
+   "text": "一，病原生物学发展简史",
+   "conf": 0.5
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.3342,
+    0.74,
+    0.0175
+   ],
+   "text": "在医学发展的早期阶段，人们就已经认识到一些人体病原生物的存在。例如在《神农",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.1691,
+    0.314,
+    0.7801,
+    0.0189
+   ],
+   "text": "本草经》中有长虫（蛔虫）、白虫（绦虫的节片）和蛲虫的记载；在《黄帝内经》中也有关于疟",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.2935,
+    0.7801,
+    0.0176
+   ],
+   "text": "疾的专论；在西方医学的早期文献中也提及过蛔虫、蛲虫等。随着医药科学的进步，病原生",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.2733,
+    0.7801,
+    0.0189
+   ],
+   "text": "物学的雏形散见于多种医学典籍，如在《诸病源候论》中已把“九虫候”列为一大病因分类，",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.1649,
+    0.2527,
+    0.7822,
+    0.0193
+   ],
+   "text": "《温疫论》指出传染病与“戾气”有关，即意识到有人类肉眼无法见到的多种微小病原生物",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.1691,
+    0.2325,
+    0.778,
+    0.0175
+   ],
+   "text": "的存在。1675年，Leeuwenhoek 发明了复式显微镜，观察到生物的细微结构并描述了微生物",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.1691,
+    0.2122,
+    0.5983,
+    0.0176
+   ],
+   "text": "世界，从而为病原生物学的研究提供了重要的工具和良好的认知基础。",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.1918,
+    0.74,
+    0.0175
+   ],
+   "text": "病原生物学的建立始于 19世纪初，以法国人 L.Pasteur（1822—1895）与德国人 R.Koch",
+   "conf": 0.5
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.167,
+    0.1729,
+    0.7801,
+    0.0161
+   ],
+   "text": "（1843—1910）为代表的一批杰出科学家用他们划时代的成果，病原生物学建立了理论与",
+   "conf": 0.5
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.1691,
+    0.151,
+    0.7801,
+    0.0176
+   ],
+   "text": "方法学的重要基础，使病原生物学的研究得到了长足的进步。例如，Pasteur 用实验方法彻",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.1691,
+    0.1308,
+    0.7801,
+    0.0189
+   ],
+   "text": "底否定了当时占有主导地位的生物“自然发生”学说，使人们对发酵、腐败、疾病等现象成因",
+   "conf": 0.5
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.1105,
+    0.778,
+    0.0174
+   ],
+   "text": "的认识发生了根本性的改变。Koch 发明了细菌的纯培养技术，成功地分离了炭疽、结核、霍",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.0901,
+    0.778,
+    0.0175
+   ],
+   "text": "乱等重要病原体，并提出了科赫法则（Koch's rule）：①共存性：同一种疾病中应能查见相同",
+   "conf": 0.5
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.0698,
+    0.778,
+    0.0176
+   ],
+   "text": "的病原体或检测出病原体基因；②分离：在宿主体内可分离得到病原体或检测出病原体基",
+   "conf": 1.0
+  },
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "region": "footer",
+   "bbox": [
+    0.0782,
+    0.0318,
+    0.0338,
+    0.0118
+   ],
+   "text": "102",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.8953,
+    0.7822,
+    0.0175
+   ],
+   "text": "因；③接种：从患病个体分离所得的病原体接种健康个体，可引起相同的疾病；④再分离：从",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.875,
+    0.7822,
+    0.0176
+   ],
+   "text": "接种感染个体可重新分离获得病原体或检测出病原体基因。科赫法则对鉴定新病原体具有",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.8561,
+    0.1501,
+    0.0145
+   ],
+   "text": "重要的指导意义。",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0867,
+    0.8343,
+    0.7442,
+    0.0175
+   ],
+   "text": "进入20世纪后，随着生物化学、遗传学、免疫学、分子生物学等生物技术的发展和应用，",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.8138,
+    0.7844,
+    0.0176
+   ],
+   "text": "推动了病原生物学研究的迅猛发展。主要体现在：①对新现病原生物的深入研究：例如引",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.7936,
+    0.7844,
+    0.0175
+   ],
+   "text": "起军团病的嗜肺军团菌，引起高致死性出血热的埃博拉病毒，导致输血后肝炎的丙型肝炎病",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.7731,
+    0.7822,
+    0.0176
+   ],
+   "text": "毒，引起获得性免疫缺陷综合征的人类免疫缺陷病毒，引起严重急性呼吸综合征的 SARS-",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.7529,
+    0.7844,
+    0.0175
+   ],
+   "text": "CoV 及中东呼吸综合征的 MERS-CoV，引起莱姆病的伯氏疏螺旋体等；②对病原生物致病",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.7326,
+    0.7822,
+    0.016
+   ],
+   "text": "机制的研究有了很大进展：应用分子生物学技术，对病原生物致病机制的研究已深入到分子",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.7122,
+    0.7801,
+    0.0175
+   ],
+   "text": "水平和基因水平；③病原生物学快速检测技术的开发应用：基因分型技术被广泛应用于病",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.6919,
+    0.7801,
+    0.016
+   ],
+   "text": "原生物的分类、新种鉴定、流行病学调查以及待检菌遗传学特征分析等，多种类型的病原生",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.6714,
+    0.7844,
+    0.0161
+   ],
+   "text": "物学快速检验技术，提高了感染性疾病的快速诊断率；④开发研制了多种新型疫苗：例如采",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.6512,
+    0.7844,
+    0.0189
+   ],
+   "text": "用分子生物学技术创制了核酸疫苗用于传染性疾病的预防；⑤新型抗病原生物药物和抗病",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.6307,
+    0.7822,
+    0.0175
+   ],
+   "text": "毒制剂不断研发上市：小干扰 RNA 等也逐渐进入了抗病毒武器库；⑥深化了对人体微生态",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.6105,
+    0.6025,
+    0.0176
+   ],
+   "text": "系的认识：正常微生物群与机体健康及疾病的关系有了较科学的揭示。",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0888,
+    0.59,
+    0.7421,
+    0.0176
+   ],
+   "text": "很多学者为病原生物学的发展作出重要贡献，并因研究成果卓著而获得诺贝尔奖，见",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.5698,
+    0.0634,
+    0.0162
+   ],
+   "text": "表9-1。",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.2854,
+    0.5434,
+    0.3087,
+    0.0134
+   ],
+   "text": "表9-1 与病原生物学密切相关的诺贝尔奖",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0655,
+    0.5218,
+    0.0507,
+    0.0118
+   ],
+   "text": "获奖年",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.6216,
+    0.5218,
+    0.0994,
+    0.0118
+   ],
+   "text": "获奖主要成果",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.2768,
+    0.5211,
+    0.0997,
+    0.0145
+   ],
+   "text": "获奖者（国籍）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0719,
+    0.4971,
+    0.0423,
+    0.0117
+   ],
+   "text": "1901",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.4971,
+    0.1142,
+    0.0132
+   ],
+   "text": "白喉的血清疗法",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1438,
+    0.4955,
+    0.1142,
+    0.0132
+   ],
+   "text": "Behring（德国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0719,
+    0.4722,
+    0.0423,
+    0.0134
+   ],
+   "text": "1902",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.4722,
+    0.1628,
+    0.0134
+   ],
+   "text": "发现疟疾以按蚊为媒介",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1435,
+    0.4716,
+    0.0935,
+    0.0146
+   ],
+   "text": "Ross（英国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0719,
+    0.449,
+    0.0423,
+    0.0118
+   ],
+   "text": "1905",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1458,
+    0.4488,
+    0.0911,
+    0.0138
+   ],
+   "text": "Koch（德国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5263,
+    0.4488,
+    0.0996,
+    0.0138
+   ],
+   "text": "结核病的研究",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0719,
+    0.4244,
+    0.0444,
+    0.0131
+   ],
+   "text": "1907",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1438,
+    0.4244,
+    0.1163,
+    0.0131
+   ],
+   "text": "Laveran（法国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.4244,
+    0.1311,
+    0.0131
+   ],
+   "text": "疟原虫的致病作用",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.4082,
+    0.1966,
+    0.0134
+   ],
+   "text": "发现无细胞酵母培养液发酵",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1459,
+    0.4069,
+    0.1163,
+    0.0132
+   ],
+   "text": "Buchner（德国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.3836,
+    0.0423,
+    0.0117
+   ],
+   "text": "1926",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.3836,
+    0.2579,
+    0.0161
+   ],
+   "text": "螺旋体癌（Spiroptera carcinoma），",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1459,
+    0.3823,
+    0.1036,
+    0.0145
+   ],
+   "text": "Fibiger（丹麦）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.0719,
+    0.359,
+    0.0423,
+    0.0131
+   ],
+   "text": "1928",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1459,
+    0.359,
+    0.1015,
+    0.0131
+   ],
+   "text": "Nicolle（法国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.359,
+    0.148,
+    0.0131
+   ],
+   "text": "斑疹伤寒方面的研究",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.3357,
+    0.0423,
+    0.0117
+   ],
+   "text": "1939",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.3357,
+    0.1142,
+    0.0117
+   ],
+   "text": "磺胺的抗菌作用",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1459,
+    0.3343,
+    0.1163,
+    0.0131
+   ],
+   "text": "Domagk（德国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.311,
+    0.0423,
+    0.0131
+   ],
+   "text": "1945",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.311,
+    0.1649,
+    0.0131
+   ],
+   "text": "发现青霉素及临床应用",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1459,
+    0.3096,
+    0.3488,
+    0.0145
+   ],
+   "text": "Fleming（英国）、Chain（英国）、Florey（澳大利亚）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.2878,
+    0.0423,
+    0.0117
+   ],
+   "text": "1946",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5263,
+    0.2873,
+    0.0996,
+    0.014
+   ],
+   "text": "获得病毒结晶",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1459,
+    0.2863,
+    0.1099,
+    0.0131
+   ],
+   "text": "Stanley（美国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.2645,
+    0.0423,
+    0.0117
+   ],
+   "text": "1948",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.2631,
+    0.1247,
+    0.0131
+   ],
+   "text": "DDT 的特性研究",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1458,
+    0.2629,
+    0.0995,
+    0.0134
+   ],
+   "text": "Muller（瑞士）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.2398,
+    0.0402,
+    0.0117
+   ],
+   "text": "1951",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1458,
+    0.2382,
+    0.1037,
+    0.0134
+   ],
+   "text": "Theiler（南非）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.2382,
+    0.0847,
+    0.0134
+   ],
+   "text": "黃热病研究",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.2151,
+    0.0423,
+    0.0118
+   ],
+   "text": "1952",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1459,
+    0.2135,
+    0.1311,
+    0.0148
+   ],
+   "text": "Waksman（美国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.2135,
+    0.0846,
+    0.0148
+   ],
+   "text": "发现链霉素",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.1902,
+    0.0423,
+    0.0118
+   ],
+   "text": "1954",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1459,
+    0.1902,
+    0.3298,
+    0.0134
+   ],
+   "text": "Enders（美国）、Weller（美国）、Robbins（美国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.1902,
+    0.148,
+    0.0134
+   ],
+   "text": "培养脊髓灰质炎病毒",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.1656,
+    0.0423,
+    0.0132
+   ],
+   "text": "1966",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1459,
+    0.1656,
+    0.2114,
+    0.0132
+   ],
+   "text": "Rous（美国）、Huggins（美国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.1656,
+    0.1332,
+    0.0132
+   ],
+   "text": "致癌病毒基因研究",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.1423,
+    0.0423,
+    0.0117
+   ],
+   "text": "1969",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1459,
+    0.1423,
+    0.334,
+    0.0132
+   ],
+   "text": "Delbruck（美国）、Hershey（美国）、Luria（美国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.1423,
+    0.1163,
+    0.0132
+   ],
+   "text": "病毒的遗传结构",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.1191,
+    0.0423,
+    0.0117
+   ],
+   "text": "1975",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1459,
+    0.1177,
+    0.3552,
+    0.0131
+   ],
+   "text": "Dulbecco（美国）、Temin（美国）、Baltimore（美国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.1163,
+    0.222,
+    0.0145
+   ],
+   "text": "病毒与细胞遗传、发现反转录酶",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.0944,
+    0.0423,
+    0.0117
+   ],
+   "text": "1976",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5285,
+    0.0944,
+    0.1628,
+    0.0117
+   ],
+   "text": "乙型肝炎和库鲁病研究",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1459,
+    0.093,
+    0.2558,
+    0.0145
+   ],
+   "text": "Blumberg（美国）、Gdjdusek（美国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.0698,
+    0.0444,
+    0.0131
+   ],
+   "text": "1978",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.1184,
+    0.0698,
+    0.3425,
+    0.0131
+   ],
+   "text": "Arber（瑞士）、Smith（美国）、Nathans（美国）",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "main",
+   "bbox": [
+    0.5264,
+    0.0698,
+    0.2135,
+    0.0131
+   ],
+   "text": "发现及应用核酸限制性内切酶",
+   "conf": 1.0
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "sidebar",
+   "bbox": [
+    0.89,
+    0.904,
+    0.0762,
+    0.0162
+   ],
+   "text": "笔记栏（",
+   "conf": 0.3
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "header",
+   "bbox": [
+    0.6406,
+    0.952,
+    0.186,
+    0.0145
+   ],
+   "text": "第九章 病原生物学导论",
+   "conf": 0.5
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "region": "footer",
+   "bbox": [
+    0.8943,
+    0.0246,
+    0.0338,
+    0.0117
+   ],
+   "text": "103",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.0523,
+    0.9055,
+    0.0428,
+    0.0148
+   ],
+   "text": "笔记栏",
+   "conf": 0.3
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.8794,
+    0.0507,
+    0.0131
+   ],
+   "text": "获奖年",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.3867,
+    0.8786,
+    0.0998,
+    0.0146
+   ],
+   "text": "获奖者（国籍）",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1839,
+    0.8575,
+    0.0402,
+    0.0103
+   ],
+   "text": "1980",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.6342,
+    0.8547,
+    0.2093,
+    0.0132
+   ],
+   "text": "对噬菌体 DNA 进行序列分析",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2537,
+    0.8546,
+    0.11,
+    0.0147
+   ],
+   "text": "Sanger（英国）",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1818,
+    0.8328,
+    0.0444,
+    0.0117
+   ],
+   "text": "1993",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2537,
+    0.8314,
+    0.2051,
+    0.0131
+   ],
+   "text": "Robert（英国）、Sharp（美国）",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.6342,
+    0.8297,
+    0.1712,
+    0.0148
+   ],
+   "text": "病毒研究，发现断裂基因",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1838,
+    0.8093,
+    0.0426,
+    0.0108
+   ],
+   "text": "1997",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2558,
+    0.8081,
+    0.1163,
+    0.0131
+   ],
+   "text": "Prusiner（美国）",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.6342,
+    0.8081,
+    0.1818,
+    0.0131
+   ],
+   "text": "发现朊粒（蛋白致病粒子）",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1818,
+    0.7849,
+    0.0423,
+    0.0117
+   ],
+   "text": "2001",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2558,
+    0.7834,
+    0.3044,
+    0.0132
+   ],
+   "text": "Harwell（美国）、Nuese（英国）、Hunt（英国）",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1818,
+    0.7602,
+    0.0423,
+    0.0131
+   ],
+   "text": "2002",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2558,
+    0.7602,
+    0.334,
+    0.0131
+   ],
+   "text": "Brenner（英国）、Sulston（英国）、Horvitz（美国）",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1818,
+    0.7369,
+    0.0445,
+    0.0117
+   ],
+   "text": "2005",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2558,
+    0.7369,
+    0.2918,
+    0.0117
+   ],
+   "text": "Marshall（澳大利亚）、Warren（澳大利亚）",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.6342,
+    0.7355,
+    0.1163,
+    0.0132
+   ],
+   "text": "发现幽门螺杆菌",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1839,
+    0.7151,
+    0.0402,
+    0.0103
+   ],
+   "text": "2006",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2558,
+    0.7137,
+    0.1755,
+    0.0131
+   ],
+   "text": "Fire（美国）、Mello（美国）",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.6342,
+    0.7122,
+    0.1839,
+    0.0131
+   ],
+   "text": "线虫研究，发现 RNA 干涉",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1818,
+    0.6904,
+    0.0444,
+    0.0117
+   ],
+   "text": "2008",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2558,
+    0.6875,
+    0.2875,
+    0.016
+   ],
+   "text": "Hausen（德国）；Barre-Sinoussi（法国）、",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.6342,
+    0.6729,
+    0.1121,
+    0.0131
+   ],
+   "text": "滋病病毒（HIV）",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2558,
+    0.6715,
+    0.1374,
+    0.0145
+   ],
+   "text": "Montagnier（法国）",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1818,
+    0.6496,
+    0.0444,
+    0.0117
+   ],
+   "text": "2011",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2495,
+    0.6483,
+    0.241,
+    0.0145
+   ],
+   "text": "Beutler（美国）、Hoffmann（法国）",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.6342,
+    0.6483,
+    0.2114,
+    0.0131
+   ],
+   "text": "认定机体对病原体的受体蛋白",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1838,
+    0.6262,
+    0.0425,
+    0.012
+   ],
+   "text": "2015",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2452,
+    0.625,
+    0.3594,
+    0.0131
+   ],
+   "text": "屠呦呦（中国）；Campbell（爱尔兰）、Satishi（日本）",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.6342,
+    0.6235,
+    0.1882,
+    0.0145
+   ],
+   "text": "发现抗疟疾、丝虫病新药物",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.6031,
+    0.0424,
+    0.0104
+   ],
+   "text": "2020",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2537,
+    0.6003,
+    0.5116,
+    0.0145
+   ],
+   "text": "Harvey J. Alter（美国）、Michael Houghton（英国）、发现丙型肝炎病毒",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2579,
+    0.5872,
+    0.1712,
+    0.0118
+   ],
+   "text": "Charles M. Rice（美国）",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1882,
+    0.5596,
+    0.7505,
+    0.0145
+   ],
+   "text": "注：本表仅列出获诺贝尔奖（含医学与化学奖）中主要涉及病原生物学的部分成果，个别项与免疫学有交叉。*“癌症寄生虫",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1586,
+    0.5451,
+    0.315,
+    0.0145
+   ],
+   "text": "起源说”被证明完全错误，是诺贝尔奖少有的失误。",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.203,
+    0.5,
+    0.2262,
+    0.0175
+   ],
+   "text": "、医学病原生物分类",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2008,
+    0.4695,
+    0.7378,
+    0.0175
+   ],
+   "text": "医学病原生物是自然界中主要营寄生生活、能引起人类感染的病原生物，包括医学病",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1607,
+    0.4506,
+    0.778,
+    0.016
+   ],
+   "text": "毒、医学细菌、医学真菌、医学原虫、医学蠕虫和医学节肢动物六部分；传统上，人们将前三部",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1607,
+    0.4301,
+    0.7801,
+    0.0161
+   ],
+   "text": "分归为医学微生物学，后三部分归为人体寄生虫学。根据医学病原生物的细胞结构特性等，",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1607,
+    0.4113,
+    0.778,
+    0.0148
+   ],
+   "text": "可分为非细胞型生物（医学病毒）、原核细胞型生物（医学细菌）和真核细胞型生物（医学真",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1607,
+    0.3893,
+    0.3573,
+    0.0162
+   ],
+   "text": "菌、医学原虫、医学蠕虫和医学节肢动物）。",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1966,
+    0.3705,
+    0.1649,
+    0.0148
+   ],
+   "text": "（一）非细胞型生物",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2008,
+    0.3488,
+    0.74,
+    0.0177
+   ],
+   "text": "非细胞型生物的特点是：①体积微小且结构简单；②仅含1种核酸（DNA 或RNA）；",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1607,
+    0.327,
+    0.7801,
+    0.0189
+   ],
+   "text": "③专性细胞内寄生，以复制方式增殖。病毒的进化复杂，类型多样。病毒在科（目）以上可归",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1845,
+    0.3081,
+    0.7563,
+    0.0176
+   ],
+   "text": "DNA病毒、RNA病毒、（DNA 与RNA）逆转录病毒三大类。DNA病毒又分成双链 DNA",
+   "conf": 0.3
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1586,
+    0.2876,
+    0.7822,
+    0.0176
+   ],
+   "text": "（dsDNA）病毒、单链 DNA（SSDNA）病毒，RNA病毒分为双链 RNA（dsRNA）病毒、单正链",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1607,
+    0.2674,
+    0.7801,
+    0.0175
+   ],
+   "text": "RNA （+SsRNA）病毒和单负链 RNA（-ssRNA）病毒等。此外，一些感染因子与病毒的典型结",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1628,
+    0.2471,
+    0.7801,
+    0.0174
+   ],
+   "text": "构差异较大，如类病毒（viroid）、卫星病毒（satellite virus）、卫星核酸（satellite nucleic acid）、朊",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1628,
+    0.2267,
+    0.3256,
+    0.0161
+   ],
+   "text": "粒（prion）等，暂时列入非细胞型生物。",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1987,
+    0.2078,
+    0.186,
+    0.0145
+   ],
+   "text": "（二） 原核细胞型生物",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.203,
+    0.1859,
+    0.74,
+    0.0176
+   ],
+   "text": "原核细胞型生物的特点是：①均为单细胞生物，需借助光学显微镜观察；②细胞结构简",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1628,
+    0.1657,
+    0.7801,
+    0.0175
+   ],
+   "text": "单，无核膜，细胞器欠发达，无线粒体、内质网、高尔基体；③绝大多数以二分裂方式无性繁",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1628,
+    0.1452,
+    0.7801,
+    0.0176
+   ],
+   "text": "殖。与人类疾病相关的原核细胞型生物主要包括细菌、放线菌、支原体、衣原体、螺旋体和",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1649,
+    0.125,
+    0.7801,
+    0.0175
+   ],
+   "text": "立克次体。这些原核细胞型生物在医学领域较权威的《伯杰氏系统细菌学手册》（Bergey’s",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.1649,
+    0.1047,
+    0.482,
+    0.0177
+   ],
+   "text": "Manual of Systematic Bacteriology）中属于细菌域的范畴。",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.2008,
+    0.0856,
+    0.1839,
+    0.0134
+   ],
+   "text": "（三）真核细胞型生物",
+   "conf": 0.3
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "main",
+   "bbox": [
+    0.203,
+    0.064,
+    0.74,
+    0.0176
+   ],
+   "text": "真核细胞型生物的特点：①生物体多样性，由单细胞或多细胞构成；②细胞结构复杂，",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "sidebar",
+   "bbox": [
+    0.8689,
+    0.901,
+    0.0359,
+    0.0118
+   ],
+   "text": "续表",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "sidebar",
+   "bbox": [
+    0.7315,
+    0.8792,
+    0.1015,
+    0.0133
+   ],
+   "text": "获奖主要成果",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "sidebar",
+   "bbox": [
+    0.6342,
+    0.7818,
+    0.2199,
+    0.0148
+   ],
+   "text": "酵母菌研究，发现细胞周期控制",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "sidebar",
+   "bbox": [
+    0.6342,
+    0.7585,
+    0.2262,
+    0.0162
+   ],
+   "text": "线虫细胞谱系，发现“凋亡”基因",
+   "conf": 0.5
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "sidebar",
+   "bbox": [
+    0.6342,
+    0.6875,
+    0.2981,
+    0.0146
+   ],
+   "text": "人乳头状瘤病毒（HPV）致癌研究；发现艾",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "header",
+   "bbox": [
+    0.1586,
+    0.952,
+    0.0529,
+    0.0131
+   ],
+   "text": "第二篇",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "header",
+   "bbox": [
+    0.2262,
+    0.952,
+    0.0867,
+    0.0131
+   ],
+   "text": "病原生物学",
+   "conf": 1.0
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "region": "footer",
+   "bbox": [
+    0.0719,
+    0.0291,
+    0.0338,
+    0.0117
+   ],
+   "text": "104",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.8966,
+    0.7801,
+    0.0162
+   ],
+   "text": "有核膜，细胞器发达；③无性繁殖与有性繁殖多种繁殖方式。真核细胞型生物是最为繁复的",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.8765,
+    0.5518,
+    0.0175
+   ],
+   "text": "生物类群，门类很多，某些真菌和原生动物与人类疾病关系密切。",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0803,
+    0.8545,
+    0.666,
+    0.0176
+   ],
+   "text": "与人类疾病有关的原核和真核细胞型生物主要涉及的生物类群（门）见表9-2。",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2051,
+    0.8312,
+    0.4524,
+    0.0134
+   ],
+   "text": "表9-2 与人类有关的重要细胞型病原生物在生物系统中的位置",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.1014,
+    0.808,
+    0.0995,
+    0.0134
+   ],
+   "text": "生物主要类别",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.6216,
+    0.808,
+    0.167,
+    0.0134
+   ],
+   "text": "人类病原体（类群）举例",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2917,
+    0.8079,
+    0.0995,
+    0.0136
+   ],
+   "text": "主要分类（门）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4693,
+    0.8079,
+    0.0678,
+    0.0135
+   ],
+   "text": "习惯名称",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.7847,
+    0.1966,
+    0.0118
+   ],
+   "text": "细菌域（原核细胞型微生物）",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2706,
+    0.7833,
+    0.1015,
+    0.0132
+   ],
+   "text": "厚（坚）壁菌门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4249,
+    0.7833,
+    0.1501,
+    0.0148
+   ],
+   "text": "细菌（革兰氏阳性菌）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.7833,
+    0.1226,
+    0.0132
+   ],
+   "text": "葡萄球菌、链球菌",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2706,
+    0.7601,
+    0.0677,
+    0.0132
+   ],
+   "text": "柔壁菌门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4249,
+    0.7601,
+    0.0507,
+    0.0132
+   ],
+   "text": "支原体",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.7601,
+    0.0825,
+    0.0132
+   ],
+   "text": "肺炎支原体",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2706,
+    0.7368,
+    0.0678,
+    0.0134
+   ],
+   "text": "放线菌门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4249,
+    0.7368,
+    0.0507,
+    0.0132
+   ],
+   "text": "放线菌",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.7355,
+    0.1543,
+    0.0145
+   ],
+   "text": "分枝杆菌、星形诺卡菌",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2706,
+    0.7135,
+    0.0677,
+    0.0118
+   ],
+   "text": "受形菌门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4249,
+    0.7135,
+    0.1501,
+    0.0134
+   ],
+   "text": "细菌（革兰氏阴性菌）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5981,
+    0.7115,
+    0.1061,
+    0.016
+   ],
+   "text": "志贺菌、沙门菌",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4271,
+    0.6902,
+    0.0655,
+    0.0134
+   ],
+   "text": "立克次体",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5982,
+    0.6902,
+    0.0995,
+    0.0135
+   ],
+   "text": "普氏立克次体",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2706,
+    0.6671,
+    0.0677,
+    0.0132
+   ],
+   "text": "衣原体门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4249,
+    0.667,
+    0.0529,
+    0.0134
+   ],
+   "text": "衣原体",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.667,
+    0.0825,
+    0.0133
+   ],
+   "text": "沙眼衣原体",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2685,
+    0.6438,
+    0.0699,
+    0.0133
+   ],
+   "text": "螺旋体门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4249,
+    0.6437,
+    0.0529,
+    0.0134
+   ],
+   "text": "螺旋体",
+   "conf": 0.3
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.6423,
+    0.1712,
+    0.0148
+   ],
+   "text": "苍白螺旋体、钩端螺旋体",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.6206,
+    0.0634,
+    0.0145
+   ],
+   "text": "真核域'",
+   "conf": 0.3
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.1374,
+    0.6206,
+    0.2008,
+    0.0132
+   ],
+   "text": "真菌界（真核细 接合菌门",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4248,
+    0.6201,
+    0.1017,
+    0.0141
+   ],
+   "text": "真菌（接合菌）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.6191,
+    0.1078,
+    0.0132
+   ],
+   "text": "毛霉菌、根霉菌",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.1373,
+    0.6028,
+    0.0932,
+    0.0138
+   ],
+   "text": "胞型微生物）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2706,
+    0.5958,
+    0.0677,
+    0.0134
+   ],
+   "text": "子囊菌门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4249,
+    0.5958,
+    0.0359,
+    0.0134
+   ],
+   "text": "真菌",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.5958,
+    0.1712,
+    0.0134
+   ],
+   "text": "白假丝酵母菌、皮肤癣菌",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2706,
+    0.5726,
+    0.0677,
+    0.0132
+   ],
+   "text": "担子菌门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4249,
+    0.5725,
+    0.0359,
+    0.0134
+   ],
+   "text": "真菌",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.5712,
+    0.1564,
+    0.0148
+   ],
+   "text": "新型隐球菌、马拉色菌",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2706,
+    0.5493,
+    0.0677,
+    0.0133
+   ],
+   "text": "微孢子门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5982,
+    0.5492,
+    0.0678,
+    0.0135
+   ],
+   "text": "微孢子虫",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4268,
+    0.5486,
+    0.0998,
+    0.0147
+   ],
+   "text": "原虫（孢子虫）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.1374,
+    0.526,
+    0.1078,
+    0.0134
+   ],
+   "text": "原生生物界（寄",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.526,
+    0.1163,
+    0.0134
+   ],
+   "text": "溶组织内阿米巴",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2726,
+    0.5258,
+    0.0975,
+    0.0139
+   ],
+   "text": "肉足鞭毛虫门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4269,
+    0.5257,
+    0.0996,
+    0.014
+   ],
+   "text": "原虫（肉足虫）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.1374,
+    0.5085,
+    0.0444,
+    0.0134
+   ],
+   "text": "生虫）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4269,
+    0.5022,
+    0.0998,
+    0.0145
+   ],
+   "text": "原虫（鞭毛虫）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.5013,
+    0.2114,
+    0.0148
+   ],
+   "text": "利什曼原虫、锥虫、阴道毛滴虫",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2706,
+    0.4797,
+    0.0677,
+    0.0132
+   ],
+   "text": "顶复器门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.427,
+    0.4781,
+    0.0994,
+    0.0147
+   ],
+   "text": "原虫（孢子虫）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5982,
+    0.4779,
+    0.108,
+    0.0152
+   ],
+   "text": "疟原虫、弓形虫",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2706,
+    0.4564,
+    0.0677,
+    0.0132
+   ],
+   "text": "纤毛虫门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.4564,
+    0.1163,
+    0.0118
+   ],
+   "text": "结肠小袋纤毛虫",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.427,
+    0.4562,
+    0.0995,
+    0.0136
+   ],
+   "text": "原虫（纤毛虫）",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.1374,
+    0.4315,
+    0.2178,
+    0.0134
+   ],
+   "text": "动物界（寄生虫）扁形动物门",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.427,
+    0.4315,
+    0.0847,
+    0.0134
+   ],
+   "text": "蠕虫（吸虫）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.6004,
+    0.4302,
+    0.1374,
+    0.0148
+   ],
+   "text": "血吸虫、华支睾吸虫",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.4082,
+    0.0507,
+    0.0134
+   ],
+   "text": "带绦虫",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4269,
+    0.408,
+    0.0848,
+    0.0139
+   ],
+   "text": "蠕虫（绦虫）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.427,
+    0.385,
+    0.0847,
+    0.0135
+   ],
+   "text": "蠕虫（线虫）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2705,
+    0.3848,
+    0.0848,
+    0.0138
+   ],
+   "text": "线形动物门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.6004,
+    0.3836,
+    0.0741,
+    0.0148
+   ],
+   "text": "蛔虫、钩虫",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.3618,
+    0.0994,
+    0.0133
+   ],
+   "text": "猪巨吻棘头虫",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2705,
+    0.3615,
+    0.0848,
+    0.0139
+   ],
+   "text": "棘头动物门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4269,
+    0.3613,
+    0.0997,
+    0.0144
+   ],
+   "text": "蠕虫（棘头虫）",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.4271,
+    0.3387,
+    0.1163,
+    0.0132
+   ],
+   "text": "节肢动物（昆虫）",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.3387,
+    0.0444,
+    0.0132
+   ],
+   "text": "蚊、螨",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2727,
+    0.3386,
+    0.0888,
+    0.0133
+   ],
+   "text": "节肢动物门",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0677,
+    0.3124,
+    0.7569,
+    0.0148
+   ],
+   "text": "*近年来，基于真核生物系统发育认识的深化及有关基因组学的研究，提出了真核域的新（超群或界）分类体系，如真菌与动",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.298,
+    0.5645,
+    0.0131
+   ],
+   "text": "物有共同起源，被归为后鞭毛生物（Opisthokonta）超群，原生生物主体则划入5个超群等。",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.2262,
+    0.2252,
+    0.4144,
+    0.0219
+   ],
+   "text": "第二节 病原生物的生态学基础",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.1831,
+    0.74,
+    0.0161
+   ],
+   "text": "栖息在地球上的生物之间以及生物与环境之间有着密切而神奇的关系。在某种意义",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.1611,
+    0.7822,
+    0.0176
+   ],
+   "text": "上，生物系统可视为在能量流的推动下，由物质演绎而来的特定形式。目前，地球上的生态",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.1423,
+    0.7822,
+    0.0161
+   ],
+   "text": "系统主要是以太阳能输入为基础运行的，多种物质或元素（如碳、氮、氧、氢）的循环在此系",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.1221,
+    0.7822,
+    0.016
+   ],
+   "text": "统中活跃地进行着。根据生物在简化生态系统中的能量和营养来源，生物通常可分为两大",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.1016,
+    0.7822,
+    0.0161
+   ],
+   "text": "类——自养生物（autotroph）和异养生物（heterotroph）。自养生物指以无机物质作为营养来",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.0814,
+    0.7844,
+    0.0189
+   ],
+   "text": "源的生物，如可利用光合作用产生的能量固定二氧化碳并转换为有机物，或利用无机化合物",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.0609,
+    0.7865,
+    0.0162
+   ],
+   "text": "（如硫化物、甲烷、氨、亚硝酸盐）氧化产生的化学能。异养生物指以有机物质作为营养来源",
+   "conf": 1.0
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "sidebar",
+   "bbox": [
+    0.8837,
+    0.9041,
+    0.0761,
+    0.016
+   ],
+   "text": "笔记栏（",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "header",
+   "bbox": [
+    0.6342,
+    0.9534,
+    0.1882,
+    0.0131
+   ],
+   "text": "第九章 病原生物学导论",
+   "conf": 0.5
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "region": "footer",
+   "bbox": [
+    0.8858,
+    0.026,
+    0.0338,
+    0.0118
+   ],
+   "text": "105",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.0317,
+    0.9041,
+    0.0803,
+    0.0189
+   ],
+   "text": "圁笔记栏",
+   "conf": 0.3
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.8968,
+    0.778,
+    0.0176
+   ],
+   "text": "的生物，所需能量来自有机物的氧化，多数利用糖类作为碳源，蛋白质作为氮源。其中，以无",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.8763,
+    0.778,
+    0.0176
+   ],
+   "text": "生命的有机物质（如动植物尸体等）作为营养物质的称腐生生物（saprophyte），典型代表为真",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.8575,
+    0.4101,
+    0.0161
+   ],
+   "text": "菌和某些细菌。所有病原生物都属于异养生物。",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.827,
+    0.2516,
+    0.0175
+   ],
+   "text": "一、生物种间的生存关系",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.7965,
+    0.74,
+    0.016
+   ],
+   "text": "伴随着漫长的生物演化过程，自然界中生物与生物之间形成了多种生存关系，如捕食、",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.776,
+    0.778,
+    0.0162
+   ],
+   "text": "拮抗和共生等。捕食（predation）是指一方以另一方为食物的现象，使对方作一个个体被",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.7558,
+    0.778,
+    0.0161
+   ],
+   "text": "消灭。拮抗（antagonism）是指双方互相抵制、互相排斥的现象，通常表现对生存所需资源",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.7355,
+    0.7759,
+    0.016
+   ],
+   "text": "的争夺。共生（symbiosis）是指两种生物在一起生活的现象，根据两种共生生物之间的利害",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.7151,
+    0.7801,
+    0.0175
+   ],
+   "text": "关系大致可区分为共栖、互利共生、寄生等类型。病原生物多以寄生（parasitism）方式生存。",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.6948,
+    0.778,
+    0.0176
+   ],
+   "text": "寄生是指一种生物长期或暂时生活在另一种生物的体内或体表，获取营养并使对方受到损",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.6743,
+    0.74,
+    0.0176
+   ],
+   "text": "害的生活关系。其中，受益的一方称为寄生物（parasite），受侵害的一方称 宿主（host）。",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2072,
+    0.6568,
+    0.167,
+    0.0148
+   ],
+   "text": "（一）寄生物的类别",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2156,
+    0.6335,
+    0.3784,
+    0.0177
+   ],
+   "text": "寄生物的分类方法较多，常见的分类主要有：",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.6134,
+    0.7378,
+    0.0175
+   ],
+   "text": "1. 按寄生物对宿主的依赖程度分类 ①专性寄生物（obligatory parasite），指只能靠寄生",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.593,
+    0.7801,
+    0.0176
+   ],
+   "text": "存活的寄生物，如病毒、疟原虫、丝虫、绦虫等；②兼性寄生物（facultative parasite），既可营寄",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.5726,
+    0.778,
+    0.0175
+   ],
+   "text": "生生活，又能独立生活的寄生物，如粪类圆线虫，其成虫既可寄生于宿主肠道内，也可以在士",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.5538,
+    0.778,
+    0.0161
+   ],
+   "text": "壤中营自生生活；③偶然寄生物（accidental parasite），因偶然机会进入非正常宿主体内寄生",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.5334,
+    0.1818,
+    0.016
+   ],
+   "text": "的生物，如某些蝇蛆。",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.513,
+    0.74,
+    0.0161
+   ],
+   "text": "2. 依寄生物与宿主接触的时间关系分类 ①长期性寄生物，发育的某一阶段须在宿主",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.4913,
+    0.778,
+    0.0174
+   ],
+   "text": "体内寄生的寄生物，如病毒、绦虫等；②暂时性寄生物，因取食而短时接触宿主的寄生物，如",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.4722,
+    0.1924,
+    0.0161
+   ],
+   "text": "蚊、白蛉、蚤、虱、蜱等。",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.452,
+    0.74,
+    0.0175
+   ],
+   "text": "3.依寄生物与宿主接触的空间关系分类 ①体内寄生物（endoparasite），寄生于宿主体",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.4301,
+    0.778,
+    0.019
+   ],
+   "text": "内的寄生物，并可按细胞内、外或肠道、组织等寄生进一步区分，如细胞内寄生的病毒、立克",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.4099,
+    0.778,
+    0.0189
+   ],
+   "text": "次体、弓形虫等，细胞外寄生的葡萄球菌、寄生性蠕虫等；②体外寄生物（ectoparasite），寄生",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.391,
+    0.3002,
+    0.0176
+   ],
+   "text": "于宿主体表，如蚤、虱、某些真菌等。",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.3735,
+    0.1459,
+    0.0145
+   ],
+   "text": "（二）宿主的类别",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2156,
+    0.3517,
+    0.4905,
+    0.0161
+   ],
+   "text": "根据宿主的流行病学意义和寄生物的寄生阶段进行分类。",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.3314,
+    0.296,
+    0.016
+   ],
+   "text": "1. 依据宿主的流行病学意义分类",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.3109,
+    0.74,
+    0.0161
+   ],
+   "text": "（1）储存宿主：某些对人致病的病原生物可同时寄生于其他动物，这些动物称为储存宿",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.2892,
+    0.7759,
+    0.0177
+   ],
+   "text": "主（reservoir host）或保虫宿主。如日本血吸虫成虫可寄生于人和牛，牛即为血吸虫的储存",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.2688,
+    0.0529,
+    0.0175
+   ],
+   "text": "宿主。",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.25,
+    0.74,
+    0.0161
+   ],
+   "text": "（2）转续宿主：某些寄生虫的幼虫侵入非正常宿主，不能发育为成虫，长期保持幼虫状",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.2297,
+    0.7801,
+    0.016
+   ],
+   "text": "态，但当此幼虫有机会再进入正常终宿主体内后，即可继续发育为成虫，这种非正常宿主称",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.2092,
+    0.778,
+    0.0161
+   ],
+   "text": "为转续宿主（paratenic host）。如卫氏并殖吸虫的童虫，进入非正常宿主野猪体内，不能发育",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.189,
+    0.778,
+    0.0176
+   ],
+   "text": "为成虫，若犬吞食含有此虫的野猪肉，则其可在犬体内发育为成虫，那么野猪就是该虫的转",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1754,
+    0.1684,
+    0.0721,
+    0.0164
+   ],
+   "text": "续宿主。",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2114,
+    0.1483,
+    0.7421,
+    0.0175
+   ],
+   "text": "（3）媒介：有些病原生物能在一些节肢动物内存活或寄生，这些节肢动物体（有时与",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.1277,
+    0.7801,
+    0.0177
+   ],
+   "text": "某些宿主概念重叠）可在人与人或动物间传播疾病（称虫媒病），传统上被称之为传播媒介",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.1075,
+    0.5581,
+    0.0161
+   ],
+   "text": "（vector）。如三带嚎库蚊是乙型脑炎病毒的传播媒介和储存宿主。",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.2156,
+    0.0887,
+    0.74,
+    0.0162
+   ],
+   "text": "2. 依据寄生物的寄生阶段分类 动物寄生虫一般具有较复杂的阶段性发育繁殖周期",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.0668,
+    0.7844,
+    0.0175
+   ],
+   "text": "（称生活史），常需不同环境或转换宿主才能完成生活史。根据宿主在寄生虫生活史中的地",
+   "conf": 1.0
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "header",
+   "bbox": [
+    0.1734,
+    0.9534,
+    0.1522,
+    0.0132
+   ],
+   "text": "第二篇 病原生物学",
+   "conf": 0.5
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "region": "footer",
+   "bbox": [
+    0.0825,
+    0.0305,
+    0.0338,
+    0.0117
+   ],
+   "text": "106",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0338,
+    0.8966,
+    0.7822,
+    0.0176
+   ],
+   "text": "位，可以把宿主分为终宿主和中间宿主。终宿主（definitive host）， 寄生虫的成虫或有性生殖",
+   "conf": 0.5
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.8765,
+    0.7801,
+    0.0175
+   ],
+   "text": "阶段寄生的宿主。中间宿主（intermediate host），寄生虫的幼虫或无性生殖阶段所寄生的宿",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.8561,
+    0.7822,
+    0.0177
+   ],
+   "text": "主。若完成生活史必须2个以上中间宿主时，还可按寄生先后分为第一、第二中间宿主等。",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0338,
+    0.8357,
+    0.6617,
+    0.0175
+   ],
+   "text": "例如，人、淡水螺和淡水鱼分别是华支睾吸虫的终宿主和第一、第二中间宿主。",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.8052,
+    0.1607,
+    0.0189
+   ],
+   "text": "二、人体微生态",
+   "conf": 0.5
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.7747,
+    0.7442,
+    0.0176
+   ],
+   "text": "人体生长发育过程中，微生物与人体形成了难以分割的整体，参与人体的代谢过程、",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.7543,
+    0.7801,
+    0.0175
+   ],
+   "text": "内环境稳态调节及免疫系统的发育成熟，是正常人体不可缺少的部分，称人体微生态系",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0317,
+    0.7355,
+    0.6892,
+    0.0161
+   ],
+   "text": "（microbial ecosystem）。组成微生态系的微生物称正常微生物群（normal fora）。",
+   "conf": 0.5
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0719,
+    0.7151,
+    0.167,
+    0.0145
+   ],
+   "text": "（一）正常微生物群",
+   "conf": 0.3
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0761,
+    0.6933,
+    0.7421,
+    0.0175
+   ],
+   "text": "人体在胚胎发育过程中是无菌的，出生后与外界环境接触，微生物进入机体的某些部",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.6714,
+    0.7822,
+    0.019
+   ],
+   "text": "位定居，形成了与机体一生相伴的庞大的微生物群体。这些微生物可分为原籍微生物群",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0317,
+    0.654,
+    0.7865,
+    0.0161
+   ],
+   "text": "（autochthonous flora） 和外籍微生物群（allochthonous flora）。原籍微生物群又称固有或常住",
+   "conf": 0.5
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.6337,
+    0.7822,
+    0.016
+   ],
+   "text": "微生物群，自婴儿的初级群落开始，逐步演替到成年后的终极群落，它们以一定的种类和比",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.6119,
+    0.7822,
+    0.0175
+   ],
+   "text": "例存在于机体的特定部位，参与机体的生命活动，与宿主细胞进行着物质、能量的交流，共同",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.5916,
+    0.7844,
+    0.0177
+   ],
+   "text": "维持着生命过程。一般而言，正常微生物群中的主要成员是细菌，其次含少量真菌和原虫。",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.5712,
+    0.463,
+    0.0175
+   ],
+   "text": "外籍微生物群为临时寄居的群体，又称过路微生物群。",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0719,
+    0.5523,
+    0.1882,
+    0.0145
+   ],
+   "text": "（二）人体微生态平衡",
+   "conf": 0.5
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0761,
+    0.5318,
+    0.7421,
+    0.0162
+   ],
+   "text": "分布在人体各部位的正常微生物群在数量和种类比例上维持稳定状态，与宿主和环境",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.5102,
+    0.7822,
+    0.0176
+   ],
+   "text": "相互依赖、相互作用形成平衡，维持机体的健康，称为人体的微生态平衡（microeubiosis）。在",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.4897,
+    0.7822,
+    0.0176
+   ],
+   "text": "细胞与分子水平，研究人体微生物与机体（环境）相互关系和相互作用规律的学科称为医学",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.4709,
+    0.0909,
+    0.0161
+   ],
+   "text": "微生态学。",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0761,
+    0.449,
+    0.7442,
+    0.0176
+   ],
+   "text": "1. 人体微生物群的分布 人体微生物主要分布在皮肤和与外界相通的腔道（表9-3）。",
+   "conf": 0.5
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.4288,
+    0.5835,
+    0.0175
+   ],
+   "text": "根据分布部位不同，人体微生物群可分为不同群落结构的微生物群。",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.2939,
+    0.4041,
+    0.2706,
+    0.016
+   ],
+   "text": "表9-3 人体各部位分布的正常菌群'",
+   "conf": 0.5
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0655,
+    0.3808,
+    0.0338,
+    0.0131
+   ],
+   "text": "部位",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.4313,
+    0.3808,
+    0.0825,
+    0.0132
+   ],
+   "text": "微生物种类",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0655,
+    0.3576,
+    0.5455,
+    0.0145
+   ],
+   "text": "皮肤 葡萄球菌、丙酸杆菌、类白喉棒状杆菌、分枝杆菌、铜绿假单胞菌、真",
+   "conf": 0.5
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0655,
+    0.3343,
+    0.5624,
+    0.0145
+   ],
+   "text": "口腔 葡萄球菌、链球菌、乳杆菌、类白喉棒状杆菌、白假丝酵母菌、衣氏放线菌",
+   "conf": 0.5
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0571,
+    0.3138,
+    0.0592,
+    0.0118
+   ],
+   "text": "鼻咽腔",
+   "conf": 0.5
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.1142,
+    0.3124,
+    0.4334,
+    0.0148
+   ],
+   "text": "葡萄球菌、链球菌、奈瑟菌、拟杆菌、铜绿假单胞菌、变形杆菌",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0655,
+    0.2905,
+    0.0381,
+    0.0134
+   ],
+   "text": "肠道",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.1332,
+    0.2892,
+    0.6786,
+    0.0148
+   ],
+   "text": "大肠埃希菌、产气肠杆菌、变形杆菌、葡萄球菌、双歧杆菌、铜绿假单胞菌、乳酸杆菌、产气英膜梭",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.1332,
+    0.2731,
+    0.3256,
+    0.0148
+   ],
+   "text": "菌、破伤风梭菌、类白喉棒状杆菌、拟杆菌、原虫",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0655,
+    0.2515,
+    0.0338,
+    0.0131
+   ],
+   "text": "尿道",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.1311,
+    0.25,
+    0.408,
+    0.0145
+   ],
+   "text": "葡萄球菌、类白喉棒状杆菌、分枝杆菌、拟杆菌、大肠埃希菌",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0655,
+    0.2296,
+    0.0338,
+    0.0116
+   ],
+   "text": "阴道",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.1247,
+    0.2267,
+    0.6321,
+    0.0145
+   ],
+   "text": "葡萄球菌、乳杆菌、大肠埃希菌、类白喉棒状杆菌、拟杆菌、双歧杆菌、支原体、白假丝酵母菌",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0571,
+    0.2049,
+    0.4419,
+    0.0145
+   ],
+   "text": "外耳道 葡萄球菌、类白喉棒状杆菌、铜绿假单胞菌、抗酸杆菌",
+   "conf": 0.5
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0571,
+    0.1831,
+    0.3044,
+    0.0131
+   ],
+   "text": "眼结膜 葡萄球菌、结膜干燥杆菌、奈瑟菌",
+   "conf": 0.5
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0634,
+    0.1598,
+    0.7569,
+    0.0117
+   ],
+   "text": "* 基于非培养依赖的人体微生态学研究显示，人体正常微生物群包括原核细胞型微生物、真核细胞型微生物和非细胞型微生",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0359,
+    0.1423,
+    0.611,
+    0.0148
+   ],
+   "text": "物，但大多难以实现人工培养。这里列举了人体可人工培养的常见细菌和真菌，习惯上称正常菌群。",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.074,
+    0.1047,
+    0.7463,
+    0.0176
+   ],
+   "text": "（1）皮肤微生物群：寄居在皮肤上的丙酸杆菌和表皮葡萄球菌是最重要的常住菌，也是",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.0842,
+    0.7822,
+    0.0176
+   ],
+   "text": "优势种群。皮肤微生物群形成了皮肤的生物保护屏障，参与皮肤细胞代谢和自净作用。例",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.064,
+    0.7844,
+    0.0175
+   ],
+   "text": "如，皮脂腺内寄生的丙酸杆菌可将皮脂中三酰甘油分解成游离脂肪酸，对金黄色葡萄球菌、",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "sidebar",
+   "bbox": [
+    0.8816,
+    0.9055,
+    0.0465,
+    0.0131
+   ],
+   "text": "笔记栏",
+   "conf": 1.0
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "header",
+   "bbox": [
+    0.6279,
+    0.9534,
+    0.1903,
+    0.0131
+   ],
+   "text": "第九章 病原生物学导论",
+   "conf": 0.5
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "region": "footer",
+   "bbox": [
+    0.8816,
+    0.026,
+    0.0338,
+    0.0134
+   ],
+   "text": "107",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.9041,
+    0.0803,
+    0.0162
+   ],
+   "text": "闯笔记栏",
+   "conf": 0.3
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.8968,
+    0.3108,
+    0.0176
+   ],
+   "text": "链球菌和白假丝酵母菌有抑制作用。",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.222,
+    0.8777,
+    0.7421,
+    0.0162
+   ],
+   "text": "（2）呼吸道微生物群：健康人呼吸道的微生物群于出生后不久开始出现，主要分布在上",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.8575,
+    0.6004,
+    0.0161
+   ],
+   "text": "呼吸道；气管、支气管黏膜表面没有常住菌，细支气管以下属无菌环境。",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.222,
+    0.8372,
+    0.7421,
+    0.016
+   ],
+   "text": "（3）消化道微生物群：主要指寄居于肠道的正常微生物群，其中胃内的微生物群落大部",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.8168,
+    0.778,
+    0.0161
+   ],
+   "text": "分是外籍菌。肠道正常微生物群是体内最庞大的微生态系，属共生性微生物群。肠道菌种",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.7965,
+    0.5983,
+    0.016
+   ],
+   "text": "类可达千种，多数具有维护宿主健康的作用，如乳杆菌、大肠埃希菌等。",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.222,
+    0.776,
+    0.7421,
+    0.0162
+   ],
+   "text": "（4） 阴道微生物群：阴道中的主要常住微生物有乳杆菌、表皮葡萄球菌和白假丝酵母菌",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.7558,
+    0.778,
+    0.0161
+   ],
+   "text": "等。乳杆菌细胞壁的多糖体或脂蛋白等可黏附在无腺体的阴道黏膜上皮细胞上，拮抗B族",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.7355,
+    0.7569,
+    0.0174
+   ],
+   "text": "链球菌、大肠埃希菌、拟杆菌、金黄色葡萄球菌等。乳杆菌还有酸化环境和免疫激活作用。",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.2241,
+    0.7164,
+    0.2854,
+    0.0162
+   ],
+   "text": "2. 人体正常微生物群的生理意义",
+   "conf": 0.5
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.2241,
+    0.6948,
+    0.74,
+    0.0176
+   ],
+   "text": "（1）生物拮抗作用：正常微生物群对外源致病性微生物起重要拮抗作用。主要拮抗机制",
+   "conf": 0.5
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.6743,
+    0.7801,
+    0.0176
+   ],
+   "text": "是：①占位性保护作用：大多数正常微生物群与黏膜上皮细胞紧密接触，形成一个生物层，",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.1882,
+    0.6541,
+    0.778,
+    0.0175
+   ],
+   "text": "可干扰致病菌的黏附和定植；②有机酸作用：专性厌氧菌在代谢过程中产生挥发性脂肪酸",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.6335,
+    0.778,
+    0.0177
+   ],
+   "text": "和乳酸，可降低环境中的pH 与氧化还原电势，从而抑制外源致病菌的生长与繁殖；③营养",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.6134,
+    0.778,
+    0.0175
+   ],
+   "text": "竞争作用：正常微生物群因数量大而在营养的争夺中占优势，不利于外源致病菌的生长与繁",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.593,
+    0.778,
+    0.0176
+   ],
+   "text": "殖；④抗菌物质抑制作用：部分正常微生物群可产生抗菌物质抑制其他细菌的生长，如大肠",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.5739,
+    0.3319,
+    0.0162
+   ],
+   "text": "埃希菌产生的大肠菌素可抑制志贺菌。",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.222,
+    0.5538,
+    0.7442,
+    0.0161
+   ],
+   "text": "（2）营养作用：正常微生物群参与人体多种物质的代谢，如大肠埃希菌可合成维生素K",
+   "conf": 0.5
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.5334,
+    0.4038,
+    0.0176
+   ],
+   "text": "和B族维生素供人体利用，有重要生理学意义。",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.222,
+    0.513,
+    0.7421,
+    0.0175
+   ],
+   "text": "（3） 免疫作用：正常微生物群作为抗原物质，可刺激机体免疫器官与组织的发育成熟",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.4927,
+    0.7801,
+    0.0176
+   ],
+   "text": "和免疫应答，产生的免疫应答产物能对具有共同抗原组分的病原菌发挥抑制或杀灭作用。",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.4722,
+    0.7801,
+    0.0161
+   ],
+   "text": "如双歧杆菌（含有肠道寄生菌共同抗原）能刺激肠黏膜下淋巴细胞增殖，诱生分泌型IgA",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.1839,
+    0.452,
+    0.4588,
+    0.0162
+   ],
+   "text": "（SIgA），对肠道黏膜抗感染免疫的激活具有重要意义。",
+   "conf": 0.5
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.2241,
+    0.4317,
+    0.74,
+    0.0174
+   ],
+   "text": "（4）保健作用：正常微生物群与人体有复杂的生态关系，现已明确肠道细菌总编码基因",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.4113,
+    0.778,
+    0.0175
+   ],
+   "text": "要超过人体编码基因数目的50~100倍（有人称其“人类的第二基因组”），其对饮食等因",
+   "conf": 0.5
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.1882,
+    0.391,
+    0.5687,
+    0.0176
+   ],
+   "text": "素有快速响应能力，在维持、促进机体健康稳态方面有着重要意义。",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.2241,
+    0.3721,
+    0.1438,
+    0.0146
+   ],
+   "text": "（三） 微生态失调",
+   "conf": 0.5
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.2283,
+    0.3517,
+    0.7378,
+    0.0161
+   ],
+   "text": "微生态失调（microdysbiosis）是指由菌群更替、菌群易位和宿主免疫功能下降等原因，",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.1882,
+    0.3297,
+    0.778,
+    0.0176
+   ],
+   "text": "使机体微生物群由生理性组合转变为病理性组合的状态。微生态失调后，某些劣势菌种因",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.1882,
+    0.3109,
+    0.778,
+    0.0161
+   ],
+   "text": "被控制因素减弱或消失而大量繁殖，改变了人体菌群的共生关系，导致机会性感染。例如，",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.1882,
+    0.2892,
+    0.778,
+    0.0177
+   ],
+   "text": "临床滥用抗生素可引起菌群失调（dysbacteriosis），人类免疫缺陷病毒感染继发白假丝酵母菌",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.186,
+    0.2688,
+    0.2135,
+    0.0175
+   ],
+   "text": "感染和隐孢子虫感染等。",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.3869,
+    0.2122,
+    0.3827,
+    0.0203
+   ],
+   "text": "第三节 病原生物与人类疾病",
+   "conf": 0.5
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.2283,
+    0.1685,
+    0.7378,
+    0.0176
+   ],
+   "text": "病原生物与人类疾病关系密切。通常将病原体的致病力与宿主的抵抗力相互作用导致",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.1882,
+    0.1483,
+    0.778,
+    0.0175
+   ],
+   "text": "的有关病理过程称为感染。如果表现出临床症状，即称为感染性疾病。在临床上，将来自外",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.1882,
+    0.1294,
+    0.778,
+    0.016
+   ],
+   "text": "界环境的病原体通过特定途径由一个宿主传播到另一个宿主而引起的感染称为传染；如果",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.1882,
+    0.1075,
+    0.7801,
+    0.0175
+   ],
+   "text": "表现出相应的临床病症，则称为传染病（communicable disease）。了解病原生物感染的成因、",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.1882,
+    0.0872,
+    0.778,
+    0.0176
+   ],
+   "text": "致病特点、机体的免疫方式、控制方法及感染性疾病的常规实验室检查，对防治感染性疾病",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "main",
+   "bbox": [
+    0.1879,
+    0.0659,
+    0.1126,
+    0.0193
+   ],
+   "text": "有重要意义。",
+   "conf": 1.0
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "header",
+   "bbox": [
+    0.186,
+    0.952,
+    0.1543,
+    0.0145
+   ],
+   "text": "第二篇 病原生物学",
+   "conf": 0.5
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "region": "footer",
+   "bbox": [
+    0.0951,
+    0.0305,
+    0.0338,
+    0.0131
+   ],
+   "text": "108",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0864,
+    0.8827,
+    0.1591,
+    0.0209
+   ],
+   "text": "一、感染的成因",
+   "conf": 0.5
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0846,
+    0.8545,
+    0.4249,
+    0.0176
+   ],
+   "text": "感染的形成主要与病原体、宿主和环境因素有关。",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0803,
+    0.837,
+    0.108,
+    0.015
+   ],
+   "text": "（一）病原体",
+   "conf": 0.3
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0846,
+    0.8154,
+    0.7442,
+    0.0176
+   ],
+   "text": "病原体是感染形成的客体因素，其侵入宿主体内寄生的能力一般称致病性，也是造成感",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.795,
+    0.7822,
+    0.0175
+   ],
+   "text": "染的关键所在。不同类型病原体在宿主体内的发育和增殖特点不同，其致病机制也有所差",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.7731,
+    0.7822,
+    0.0176
+   ],
+   "text": "异，如非细胞生物（病毒）的致病性主要为通过增殖过程或诱导机体免疫反应对寄生宿主细",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.7529,
+    0.7822,
+    0.0175
+   ],
+   "text": "胞造成损害；原核类病原体致病的强弱程度主要与其对宿主的侵袭作用和毒性作用有关；",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.7326,
+    0.7822,
+    0.0174
+   ],
+   "text": "真核类如寄生虫则常以机械性损伤及掠夺营养为主致病。病原体的致病能力的强弱程度以",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.7122,
+    0.7822,
+    0.0175
+   ],
+   "text": "毒力衡量。毒力（virulence）是病原体侵入宿主机体并在体内定植、扩散、繁殖和对宿主细胞",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.6919,
+    0.7822,
+    0.0176
+   ],
+   "text": "形成选择性毒性损害的能力。毒力的量化指标以半数致死量（median lethal dose, LDso） 或半",
+   "conf": 0.5
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.6728,
+    0.3742,
+    0.0162
+   ],
+   "text": "数感染量（median infective dose, IDso）表示。",
+   "conf": 0.5
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.654,
+    0.1268,
+    0.0132
+   ],
+   "text": "（二）宿主因素",
+   "conf": 0.3
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0867,
+    0.6307,
+    0.7421,
+    0.019
+   ],
+   "text": "感染发生在宿主体内，其发展受宿主因素的限定和制约。有关作用主要表现在两方面：",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.6119,
+    0.7822,
+    0.0175
+   ],
+   "text": "①种属特性：基于种属特性的相互关系差异可有不同表现，一方面可限制某种病原体的定",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.59,
+    0.7822,
+    0.0192
+   ],
+   "text": "植，如人类细胞表面缺乏非人类病毒受体，使具有严格细胞内寄生的病毒难以进入细胞进行",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.5698,
+    0.7822,
+    0.0175
+   ],
+   "text": "繁殖，很多动物寄生虫在人体内也难以生存等；另一方面也可成为某些病原体宿主特异性",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.5492,
+    0.7865,
+    0.0176
+   ],
+   "text": "（host specificity） 的基础，如乙型肝炎病毒、淋病奈瑟球菌、阴道毛滴虫都仅以人为唯一宿主。",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.5304,
+    0.7822,
+    0.0161
+   ],
+   "text": "②宿主免疫力：主要有2种方式——固有免疫与适应性免疫，前者对病原体构成防御屏障，",
+   "conf": 0.5
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.5085,
+    0.7822,
+    0.0177
+   ],
+   "text": "并在感染早期发挥主要的清除、杀灭病原体作用及限制病原体播散作用；后者可特异性地针",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.4884,
+    0.7844,
+    0.0175
+   ],
+   "text": "对特定病原体形成高效的清除机制，并可形成与维持长期的选择性免疫作用，但有时这种免",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.4695,
+    0.6152,
+    0.0162
+   ],
+   "text": "疫形成的效应也可能在感染过程中成为导致机体组织损伤的重要原因。",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0846,
+    0.4506,
+    0.1247,
+    0.0145
+   ],
+   "text": "（三） 环境因素",
+   "conf": 0.3
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0888,
+    0.4273,
+    0.7421,
+    0.0176
+   ],
+   "text": "环境因素对于感染的影响主要表现于：①为病原生物的生存提供条件，表现出地域性，",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.4082,
+    0.7822,
+    0.0162
+   ],
+   "text": "如日本血吸虫在我国的主要分布限于长江流域，而华支睾吸虫只限于亚洲东部分布；②为病",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.3866,
+    0.7822,
+    0.0176
+   ],
+   "text": "原生物传播提供媒介，如生活污水、食品污染与消化道传播的病原体密切相关；③增加人群",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.3662,
+    0.6913,
+    0.0176
+   ],
+   "text": "的易感性，如生活条件、人口流动以及医源性因素均可增加与病原体的接触机会。",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0909,
+    0.3343,
+    0.1607,
+    0.0189
+   ],
+   "text": "、感染的类型",
+   "conf": 0.5
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0888,
+    0.3066,
+    0.7421,
+    0.0161
+   ],
+   "text": "感染的发生、发展和结局是一个复杂过程。从流行病学角度来看，感染可表现为隐性感",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.2847,
+    0.7822,
+    0.0176
+   ],
+   "text": "染（inapparent infection）、潜伏性感染（latent infection）、显性感染（apparent infection） 和病原",
+   "conf": 0.5
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.2659,
+    0.7822,
+    0.0161
+   ],
+   "text": "携带状态（carrier state）等不同临床感染类型。这几种类型并非一成不变，而是随着双方力",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.2456,
+    0.3827,
+    0.016
+   ],
+   "text": "量的增减，出现相互转化或交替的动态变化。",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0845,
+    0.2251,
+    0.127,
+    0.0164
+   ],
+   "text": "（一）隐性感染",
+   "conf": 0.3
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0909,
+    0.2035,
+    0.74,
+    0.0176
+   ],
+   "text": "当宿主的抗感染免疫力较强，或侵人的病原体数量不多、毒力较弱，感染后对机体损",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.1831,
+    0.7844,
+    0.0175
+   ],
+   "text": "害较轻，机体不出现或出现不明显的临床症状，是为隐性感染，或称亚临床感染（subclinical",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.1628,
+    0.7865,
+    0.0176
+   ],
+   "text": "infection）。例如乙型肝炎、结核等常有隐性感染。隐性感染后，机体常可获得特异性免疫",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.1423,
+    0.2537,
+    0.0175
+   ],
+   "text": "力。少数人可转变为携带者。",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0846,
+    0.1235,
+    0.148,
+    0.0161
+   ],
+   "text": "（二） 潜伏性感染",
+   "conf": 0.5
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0909,
+    0.1032,
+    0.7421,
+    0.0177
+   ],
+   "text": "当宿主与病原体在相互作用过程中暂时处于平衡状态时，病原体潜伏在病灶内或某些",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.0812,
+    0.7845,
+    0.0193
+   ],
+   "text": "特组织中。一旦机体免疫力下降，则潜伏的病原体大量繁殖，使疾病复发。例如结核分枝",
+   "conf": 1.0
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.0609,
+    0.4609,
+    0.0176
+   ],
+   "text": "杆菌、单纯疱疹病毒、水痘-带状疱疹病毒、弓形虫等。",
+   "conf": 0.5
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "sidebar",
+   "bbox": [
+    0.8922,
+    0.9011,
+    0.0803,
+    0.0233
+   ],
+   "text": "笔记栏⑤",
+   "conf": 0.3
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "header",
+   "bbox": [
+    0.6406,
+    0.952,
+    0.1882,
+    0.0145
+   ],
+   "text": "第九章 病原生物学导论",
+   "conf": 0.5
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "region": "footer",
+   "bbox": [
+    0.8943,
+    0.026,
+    0.0338,
+    0.0118
+   ],
+   "text": "109",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.0317,
+    0.9041,
+    0.0782,
+    0.0162
+   ],
+   "text": "C笔记栏",
+   "conf": 0.3
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.2072,
+    0.8983,
+    0.1268,
+    0.0145
+   ],
+   "text": "（三） 显性感染",
+   "conf": 0.5
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.2114,
+    0.8777,
+    0.7378,
+    0.0162
+   ],
+   "text": "当宿主的免疫力较弱，或侵入的病原体数量较多、毒力较强，以致机体的组织细胞受到",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.8561,
+    0.778,
+    0.0176
+   ],
+   "text": "不同程度的损害，出现一系列的临床症状和体征。显性感染又称临床感染，主要有3种分类",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1691,
+    0.8372,
+    0.0529,
+    0.016
+   ],
+   "text": "模式。",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.8168,
+    0.74,
+    0.0161
+   ],
+   "text": "1. 按病情和病程缓急不同分类 ①急性感染（acute infection）：以发作快、病程短为特",
+   "conf": 0.5
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.7965,
+    0.778,
+    0.016
+   ],
+   "text": "征。病愈后，病原体从宿主体内消失。如脑膜炎奈瑟菌、霍乱弧菌、流感病毒等。②持续性",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.7746,
+    0.7759,
+    0.0175
+   ],
+   "text": "感染（persistent infection）：病程缓慢，持续时间较长，如结核分枝杆菌、麻风分枝杆菌、慢性乙",
+   "conf": 0.5
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.7558,
+    0.1712,
+    0.0161
+   ],
+   "text": "型肝炎病毒感染等。",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.7355,
+    0.74,
+    0.016
+   ],
+   "text": "2. 按感染部位不同分类 ①局部感染：指病原体侵人宿主体后，局限在一定部位生长",
+   "conf": 0.5
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.7151,
+    0.778,
+    0.0175
+   ],
+   "text": "繁殖引起病变的一种感染类型，如化脓性球菌所致的疖、痈等；②全身感染：指病原体或其",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.6948,
+    0.778,
+    0.0176
+   ],
+   "text": "毒性代谢产物在机体内播散引起全身性症状的一种感染类型，而典型全身性细菌感染主要",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.6743,
+    0.3594,
+    0.0176
+   ],
+   "text": "包括毒血症、菌血症、败血症、脓毒血症等。",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.6541,
+    0.7421,
+    0.0175
+   ],
+   "text": "3. 按感染特点不同分类 ①单纯感染：仅有1种病原体感染，为单纯感染。②混合感",
+   "conf": 0.5
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.6335,
+    0.778,
+    0.0177
+   ],
+   "text": "染或多重感染：泛指机体同时有2种或2种以上的病原体感染；当病原体均为寄生虫时，亦",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.6134,
+    0.778,
+    0.0175
+   ],
+   "text": "称多寄生现象（polyparasitism）。③机会性感染（opportunistic infection）：指当机体免疫功能",
+   "conf": 0.5
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.593,
+    0.778,
+    0.0176
+   ],
+   "text": "低下或微生态失调时，正常情况下无害的共生生物或毒力很弱的外源性微生物所造成的感",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.5726,
+    0.778,
+    0.0175
+   ],
+   "text": "染，如内源性真菌、肺孢子菌的感染。有些种类的病原体会引起特殊类型的感染，如某些蠕",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.5523,
+    0.778,
+    0.0176
+   ],
+   "text": "虫的幼虫，侵入非正常宿主后，不能发育为成虫，长期以幼虫状态存在，在皮下、组织、器官间",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.5334,
+    0.4186,
+    0.016
+   ],
+   "text": "窜扰，造成损伤，称为幼虫移行症（larva migrans）。",
+   "conf": 0.5
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.2072,
+    0.513,
+    0.1882,
+    0.0161
+   ],
+   "text": "（四）病原体携带状态",
+   "conf": 0.5
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.2114,
+    0.4913,
+    0.74,
+    0.0174
+   ],
+   "text": "有时病原体在显性或隐性感染后并未立即消失，在体内继续留存一定时间，与机体免疫",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.4709,
+    0.7801,
+    0.0189
+   ],
+   "text": "力处于相对平衡状态，成为无症状携带者。由于可持续或间歇排出病原体，故为重要的传染",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.452,
+    0.074,
+    0.0162
+   ],
+   "text": "源之一。",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.4201,
+    0.1607,
+    0.019
+   ],
+   "text": "三、感染的意义",
+   "conf": 0.5
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.391,
+    0.7378,
+    0.0176
+   ],
+   "text": "感染对于人类具有双重意义。一方面，感染使人类的免疫系统经受选择的压力而不断",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.3705,
+    0.778,
+    0.0176
+   ],
+   "text": "进化，促使免疫系统建立适应性免疫，以至于大多数感染都以隐性感染方式发生。另一方",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.3517,
+    0.778,
+    0.0161
+   ],
+   "text": "面，严重感染（尤其是烈性传染病）在很多方面给人类带来灾难，如历史上瘟疫曾多次造成人",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.3314,
+    0.7759,
+    0.016
+   ],
+   "text": "口剧减，给社会发展带来极大影响。感染还可导致机体的免疫系统功能异常，引发免疫缺陷",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.3109,
+    0.2304,
+    0.0161
+   ],
+   "text": "性疾病和免疫损伤性疾病。",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.4017,
+    0.2527,
+    0.3235,
+    0.0206
+   ],
+   "text": "第四节 病原生物的控制",
+   "conf": 0.5
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.2106,
+    0.74,
+    0.0162
+   ],
+   "text": "临床上，绝大多数的感染是自然界中的病原生物经污染的环境、物品进入人体而引起",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.189,
+    0.7696,
+    0.0176
+   ],
+   "text": "的，因此需采用一些方法（如物理或化学方式）来抑制或杀死病原生物，称病原生物的控制。",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.2111,
+    0.1557,
+    0.1402,
+    0.02
+   ],
+   "text": "一.基本概念",
+   "conf": 0.3
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.1294,
+    0.74,
+    0.016
+   ],
+   "text": "根据目标不同，人类对病原生物的控制可分为杀灭病原生物、限制病原生物的增殖和控",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.1075,
+    0.7801,
+    0.0175
+   ],
+   "text": "制病原生物传播等。这里仅简介临床方面的应用，通常以细菌（尤其是细菌芽孢）被抑制或",
+   "conf": 1.0
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.0887,
+    0.4017,
+    0.0162
+   ],
+   "text": "杀灭作力参照指标，故常又被称内消毒与灭菌。",
+   "conf": 0.5
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "main",
+   "bbox": [
+    0.2156,
+    0.0681,
+    0.7378,
+    0.0162
+   ],
+   "text": "杀灭或去除物品上病原生物的方法或过程称为消毒（disinfection）。用于消毒的",
+   "conf": 0.5
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "header",
+   "bbox": [
+    0.1712,
+    0.952,
+    0.1564,
+    0.0145
+   ],
+   "text": "第二篇 病原生物学",
+   "conf": 0.5
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "region": "footer",
+   "bbox": [
+    0.0825,
+    0.0318,
+    0.0338,
+    0.0118
+   ],
+   "text": "110",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.8983,
+    0.778,
+    0.016
+   ],
+   "text": "化学药品称消毒剂（disinfectant）。杀灭或去除物品上所有生物的方法或过程称力灭",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0529,
+    0.8765,
+    0.7801,
+    0.0175
+   ],
+   "text": "菌（sterilization）。抑制病原生物生长繁殖、防止有机物腐败变质的方法或过程称为防腐",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.8561,
+    0.7844,
+    0.0177
+   ],
+   "text": "（antisepsis）。用于防腐的化学制剂称为防腐剂（antiseptic）。无菌（asepsis）是指无任何活的",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0529,
+    0.8357,
+    0.7822,
+    0.0175
+   ],
+   "text": "生物存在。经过灭菌的物品是无菌的。医学上常将防止病原生物进入人体或者物品的操作",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0529,
+    0.8154,
+    0.6575,
+    0.0176
+   ],
+   "text": "技术或措施称为无菌操作（aseptic technique），所用器具材料须先经灭菌处理。",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0973,
+    0.7847,
+    0.2516,
+    0.0192
+   ],
+   "text": "、病原生物的控制方法",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.093,
+    0.7543,
+    0.4334,
+    0.0175
+   ],
+   "text": "病原生物的控制方法主要有物理法和化学法两类。",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0908,
+    0.7367,
+    0.1058,
+    0.0149
+   ],
+   "text": "（一）物理法",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.093,
+    0.7135,
+    0.7421,
+    0.0176
+   ],
+   "text": "物理方式主要运用温度、射线、微波、超声波、干燥、过滤或改变渗透压等措施控制病原",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0529,
+    0.6933,
+    0.1522,
+    0.0162
+   ],
+   "text": "生物的生长繁殖。",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.093,
+    0.6728,
+    0.7421,
+    0.0176
+   ],
+   "text": "1. 热力灭菌法 热力灭菌法是利用高温杀死病原生物的方法。高温可使病原生物细",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0529,
+    0.654,
+    0.7822,
+    0.0161
+   ],
+   "text": "胞蛋白质变性、DNA结构破坏而死亡。热力灭菌法主要有干热灭菌法与湿热灭菌法两大",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0529,
+    0.6337,
+    0.4228,
+    0.016
+   ],
+   "text": "类。在同一温度下，湿热灭菌法优于干热灭菌法。",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0909,
+    0.6119,
+    0.7442,
+    0.0175
+   ],
+   "text": "（1）干热灭菌法：在无水状态下，利用高温使病原生物细胞脱水、大分子变性。主要方",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.5916,
+    0.7801,
+    0.0177
+   ],
+   "text": "法：①灼烧法：直接用火焰灼烧而杀死病原生物的方法。迅速简便，灭菌彻底。常用于金",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.5712,
+    0.7801,
+    0.0175
+   ],
+   "text": "属性接种工具的灭菌。②干烤法：利用电热干燥箱中的热空气进行灭菌。160~170°C作用",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0529,
+    0.5509,
+    0.778,
+    0.0176
+   ],
+   "text": "1~2 小时可杀死所有病原生物，包括细菌芽孢。此法适用于需保持干燥的耐热物品的灭菌。",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0909,
+    0.5304,
+    0.7442,
+    0.0175
+   ],
+   "text": "（2）湿热灭菌法：利用水分子的热渗透作用进行灭菌的方法。常用方法如下：①煮沸消",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.5102,
+    0.7801,
+    0.0176
+   ],
+   "text": "毒法：将物品置于水中加热至沸点（1个大气压、100°C），持续5~10分钟，可杀死除细菌芽",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0529,
+    0.4897,
+    0.7822,
+    0.0176
+   ],
+   "text": "孢外的多种病原生物。芽孢需煮沸1小时至数小时才死亡。如在水中加入2% 碳酸氢钠",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.4695,
+    0.7801,
+    0.0175
+   ],
+   "text": "溶液，可提高沸点至 105°C。此法多用于食物、饮用水、餐具等的消毒。②流通蒸汽灭菌法：",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.449,
+    0.7822,
+    0.0176
+   ],
+   "text": "利用100°C左右的水蒸气进行消毒。可使用流通蒸汽灭菌器或蒸笼，持续作用 15~30分钟，",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0571,
+    0.4288,
+    0.778,
+    0.0175
+   ],
+   "text": "可杀死细菌繁殖体，但不能杀死全部细菌芽孢。此方法主要用于食品、餐具等的消毒。③间",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.4082,
+    0.7801,
+    0.0176
+   ],
+   "text": "歇灭菌法：将物品置于流通蒸汽灭菌器中，反复、间歇利用流通蒸汽，将复苏的细菌芽孢分",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.3881,
+    0.7801,
+    0.0175
+   ],
+   "text": "批杀灭的灭菌方法。根据物品的耐热能力，加热至80~100°C，持续15~30分钟，可杀死细",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.3662,
+    0.7801,
+    0.019
+   ],
+   "text": "菌繁殖体。取出后置37°温箱培养，次日同样处理。如此连续3次以上，可将物品上的微",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.3474,
+    0.7801,
+    0.0175
+   ],
+   "text": "生物全部杀灭。该法适用于不耐高温的营养物（如血清培养基、某些药物）的灭菌。④高压",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.3254,
+    0.7822,
+    0.0192
+   ],
+   "text": "蒸汽灭菌法：为实验室及生产中最常用的灭菌方法。利用密闭的耐压容器内蒸汽形成超",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.3066,
+    0.7801,
+    0.0175
+   ],
+   "text": "过大气压的压力与高温进行灭菌的方法。通常使用高压蒸汽灭菌器，灰菌器内蒸汽压力达",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.2863,
+    0.7822,
+    0.0176
+   ],
+   "text": "103.46kPa，温度121.3°，维持15~20分钟，可杀灭包括细菌芽孢在内的所有生物。此法比",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0571,
+    0.2659,
+    0.7801,
+    0.0175
+   ],
+   "text": "干热、湿热的杀菌能力强，作用时间短，是因为菌体蛋白在湿热中易于凝固；蒸汽中潜热的存",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.2456,
+    0.7822,
+    0.0176
+   ],
+   "text": "在使物品的温度迅速提高；湿热的穿透力比干热大，可使物品深部也达到灭菌温度。适用于",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0571,
+    0.2252,
+    0.778,
+    0.0176
+   ],
+   "text": "所有耐高温物品如基础培养基、生理盐水、手术器械、敷料和注射器等的灭菌。⑤巴氏消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.2049,
+    0.7822,
+    0.0175
+   ],
+   "text": "法：由巴斯德（Pasteur）首创而得名。利用较低的温度杀死饮品中的一些特定病原体，且不",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.1831,
+    0.7822,
+    0.019
+   ],
+   "text": "损害其质量的消毒方法。将饮品加热至62°C，维持30分钟，可杀灭饮品中的布氏杆菌、沙",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0571,
+    0.1642,
+    0.778,
+    0.0175
+   ],
+   "text": "门菌、牛型结核分枝杆菌和溶血性链球菌，但不能杀灭细菌芽孢。此法多用于一些饮品类和",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.1453,
+    0.351,
+    0.016
+   ],
+   "text": "不耐高温的医疗器械如膀胱镜等的消毒。",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.093,
+    0.1235,
+    0.611,
+    0.0175
+   ],
+   "text": "2. 辐射 主要利用可见光、X射线、Y射线等对多种微生物的损害作用。",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.093,
+    0.1032,
+    0.7442,
+    0.0177
+   ],
+   "text": "（1） 红外线与微波：红外线是指波长 0.77~1 000um的电磁波，在1~10um 波长段热效",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0571,
+    0.0828,
+    0.7801,
+    0.0175
+   ],
+   "text": "应最强，在其照射处能量被转换为热能，可影响微生物的生存。微波为波长 1~1000mm的",
+   "conf": 0.5
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "main",
+   "bbox": [
+    0.0571,
+    0.0625,
+    0.7801,
+    0.0176
+   ],
+   "text": "电磁波，可穿透玻璃、塑料薄膜与陶瓷等物质，但不能穿透金属表面，也主要通过其热效应灭",
+   "conf": 1.0
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "sidebar",
+   "bbox": [
+    0.8985,
+    0.9041,
+    0.0719,
+    0.0176
+   ],
+   "text": "笔记栏C",
+   "conf": 0.3
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "header",
+   "bbox": [
+    0.6448,
+    0.9534,
+    0.1903,
+    0.0131
+   ],
+   "text": "第九章 病原生物学导论",
+   "conf": 0.3
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "region": "footer",
+   "bbox": [
+    0.9006,
+    0.0276,
+    0.0296,
+    0.0102
+   ],
+   "text": "111",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.0338,
+    0.9041,
+    0.0761,
+    0.0145
+   ],
+   "text": "C笔记栏",
+   "conf": 0.3
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.8968,
+    0.2495,
+    0.016
+   ],
+   "text": "菌。这两者也可归为干热法。",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2072,
+    0.8763,
+    0.7421,
+    0.0161
+   ],
+   "text": "（2）紫外线：波长为 200~300nm 的紫外线具有杀菌作用，其中波长 265~266nm 处杀菌力",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.8561,
+    0.778,
+    0.0162
+   ],
+   "text": "最强，与核酸吸收光谱范围相一致。细胞吸收紫外线后，DNA 的同一条链上相邻的2个胸",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.8356,
+    0.778,
+    0.0162
+   ],
+   "text": "腺嘧啶分子通过各自的5位和6位碳原子相互连接起来，形成1个四碳环（环丁烷环）结构",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.8154,
+    0.7801,
+    0.0175
+   ],
+   "text": "的二聚体，导致细胞死亡。紫外线也可使 RNA形成尿嘧啶二聚体，并使核酸与蛋白质交联。",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.7951,
+    0.7759,
+    0.0174
+   ],
+   "text": "紫外线对细菌、真菌、病毒、立克次体、螺旋体、原虫等多种病原生物有杀灭作用，但紫外线的",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.7746,
+    0.7759,
+    0.0175
+   ],
+   "text": "能量低，穿透力弱，玻璃、纸、塑料薄膜、尘埃和水蒸气等都对其有阻挡作用，因此主要用于医",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.7544,
+    0.5772,
+    0.0176
+   ],
+   "text": "院病房、手术室、无菌车间、实验室等处室内空气及物品表面的消毒。",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.7339,
+    0.7421,
+    0.0176
+   ],
+   "text": "（3）电离辐射：高能电磁波、X射线、Y射线、&射线和B射线的波长更短，有足够的能量",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.7151,
+    0.778,
+    0.0161
+   ],
+   "text": "使受照射分子逐出电子而使之电离，故称为电离辐射。电离辐射具有能量大，穿透力强，不",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.6931,
+    0.778,
+    0.0177
+   ],
+   "text": "需加热，方法简便，不污染环境，无残留毒性等优点。现多用于中西药物、医疗器材的消毒灭",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.6729,
+    0.778,
+    0.0175
+   ],
+   "text": "菌，特别适用于一次性使用的医药制品、精密器械、移植用的组织和用于埋植的人工器官等",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1712,
+    0.6541,
+    0.1543,
+    0.0162
+   ],
+   "text": "物品的消毒灭菌。",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2114,
+    0.6335,
+    0.4947,
+    0.0162
+   ],
+   "text": "3. 其他方法 如滤过除菌法、干燥与低温、臭氧消毒法等。",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.6134,
+    0.7421,
+    0.0161
+   ],
+   "text": "（1）滤过除菌法：是用滤器去除气体或液体中微生物的方法。常用的滤器有硅藻土滤",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.593,
+    0.778,
+    0.0176
+   ],
+   "text": "器、蔡氏滤器、玻璃滤器、膜滤器。其原理是利用滤器孔径的大小来阻截液体、气体中的微生",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.5726,
+    0.778,
+    0.0161
+   ],
+   "text": "物。此法主要用于不能用其他方法处理的物品，如抗生素、维生素、酶等药液，以及血清、毒",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.5523,
+    0.1607,
+    0.0176
+   ],
+   "text": "素、空气等的除菌。",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.5318,
+    0.7421,
+    0.0176
+   ],
+   "text": "（2）干燥与低温：干燥可使生物细胞脱水、代谢受阻。干燥法常用于保存食物、药物，降",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.5116,
+    0.778,
+    0.0175
+   ],
+   "text": "低食物、药物中的含水量直至干燥，可有效抑制其中微生物的繁殖，防止腐败变质。低温可",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.4913,
+    0.778,
+    0.0174
+   ],
+   "text": "杀灭一些寄生虫如囊尾蚴。但许多病原生物（如细菌）耐低温，仅使代谢减慢，生长繁殖受",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.4709,
+    0.778,
+    0.0175
+   ],
+   "text": "到抑制，当温度升至适宜范围时则能恢复生长繁殖。因此，低温可用于保存食物、药物、菌",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.4506,
+    0.0529,
+    0.0176
+   ],
+   "text": "种等。",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.4301,
+    0.7442,
+    0.0176
+   ],
+   "text": "（3）臭氧消毒法：臭氧灭菌灯内装有1~4支臭氧发生管，在电场作用下将空气中的氧气",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.4099,
+    0.7801,
+    0.0175
+   ],
+   "text": "转换成高纯臭氧。臭氧主要依靠强大的氧化作用杀菌，广泛用于手术器械、水、空气等环境",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.3893,
+    0.0507,
+    0.0176
+   ],
+   "text": "灭菌。",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2093,
+    0.3705,
+    0.1078,
+    0.0148
+   ],
+   "text": "（二）化学法",
+   "conf": 0.3
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2156,
+    0.3503,
+    0.7378,
+    0.0162
+   ],
+   "text": "化学方式是指用化学制剂来杀死或抑制病原生物生长繁殖的方法。按应用目的不同而",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1734,
+    0.3284,
+    0.5307,
+    0.0175
+   ],
+   "text": "分为化学消毒剂和化学治疗剂。此处仅简介常用化学消毒剂。",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.3081,
+    0.5877,
+    0.0176
+   ],
+   "text": "1. 常用化学消毒剂的种类 常用化学消毒剂的种类及用途见表9-4。",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.2892,
+    0.2241,
+    0.016
+   ],
+   "text": "2. 化学消毒剂的作用机制",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2114,
+    0.2688,
+    0.7421,
+    0.0161
+   ],
+   "text": "（1）破坏病原生物的细胞壁、细胞膜：如表面活性剂可使革兰氏阴性菌的细胞壁解聚；酚",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.2471,
+    0.778,
+    0.0174
+   ],
+   "text": "类及醇类可导致微生物细胞膜结构紊乱并干扰其正常功能，使其小分子代谢物质溢出胞外。",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2114,
+    0.228,
+    0.7421,
+    0.0161
+   ],
+   "text": "（2）引起细胞蛋白变性或凝固：如乙醇可引起菌体蛋白构型改变而扰乱多肽链的折叠方",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1755,
+    0.2078,
+    0.1628,
+    0.0162
+   ],
+   "text": "式，造成蛋白变性。",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.3805,
+    0.1817,
+    0.37,
+    0.0132
+   ],
+   "text": "表9-4 常用化学消毒剂、防腐剂的种类、特点与用途",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.3994,
+    0.1594,
+    0.0659,
+    0.014
+   ],
+   "text": "常用浓度",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.5939,
+    0.1594,
+    0.068,
+    0.014
+   ],
+   "text": "作用特点",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1924,
+    0.1584,
+    0.0381,
+    0.0132
+   ],
+   "text": "类别",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2643,
+    0.1584,
+    0.0529,
+    0.0132
+   ],
+   "text": "名称",
+   "conf": 0.3
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1839,
+    0.1366,
+    0.0381,
+    0.0131
+   ],
+   "text": "醇类",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2516,
+    0.1366,
+    0.0338,
+    0.0131
+   ],
+   "text": "乙醇",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.3658,
+    0.1366,
+    0.0846,
+    0.0131
+   ],
+   "text": "70%~75%",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.5137,
+    0.1366,
+    0.3911,
+    0.0131
+   ],
+   "text": "杀菌力强，尤其对分枝杆菌有强 皮肤及物体表面消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.5137,
+    0.1205,
+    0.2199,
+    0.0132
+   ],
+   "text": "大迅速的杀灭作用，对芽孢无效",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.3658,
+    0.0988,
+    0.0655,
+    0.0118
+   ],
+   "text": "3%~5%",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.1839,
+    0.0972,
+    0.0359,
+    0.0134
+   ],
+   "text": "酚类",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2516,
+    0.0972,
+    0.0507,
+    0.0134
+   ],
+   "text": "石炭酸",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.5159,
+    0.0959,
+    0.186,
+    0.0148
+   ],
+   "text": "杀菌力强，对皮肤有刺激性",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.2516,
+    0.0756,
+    0.0338,
+    0.0118
+   ],
+   "text": "甲酚",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.3658,
+    0.0756,
+    0.0655,
+    0.0118
+   ],
+   "text": "3%~5%",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "main",
+   "bbox": [
+    0.5137,
+    0.0739,
+    0.222,
+    0.0148
+   ],
+   "text": "能杀灭细菌繁殖体，有特殊气味",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "sidebar",
+   "bbox": [
+    0.8351,
+    0.1599,
+    0.0338,
+    0.0131
+   ],
+   "text": "用途",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "sidebar",
+   "bbox": [
+    0.759,
+    0.0959,
+    0.1776,
+    0.0148
+   ],
+   "text": "地面、家具、器皿表面消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "header",
+   "bbox": [
+    0.1712,
+    0.952,
+    0.1543,
+    0.0131
+   ],
+   "text": "第二篇 病原生物学",
+   "conf": 0.5
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "region": "footer",
+   "bbox": [
+    0.0846,
+    0.0291,
+    0.0338,
+    0.0131
+   ],
+   "text": "112",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2642,
+    0.8792,
+    0.0657,
+    0.0135
+   ],
+   "text": "常用浓度",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.055,
+    0.8791,
+    0.0359,
+    0.0134
+   ],
+   "text": "类别",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.1226,
+    0.8791,
+    0.0592,
+    0.0134
+   ],
+   "text": "名称",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.4609,
+    0.8791,
+    0.0655,
+    0.0134
+   ],
+   "text": "作用特点",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.7019,
+    0.8791,
+    0.0338,
+    0.0134
+   ],
+   "text": "用途",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2283,
+    0.859,
+    0.0381,
+    0.0116
+   ],
+   "text": "10%",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0443,
+    0.8573,
+    0.1037,
+    0.0135
+   ],
+   "text": "烷化剂 甲醛",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.8561,
+    0.4334,
+    0.0145
+   ],
+   "text": "可有效杀灭芽孢、病毒，破坏细菌 物品表面消毒，蒸气可用于",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6215,
+    0.8414,
+    0.0657,
+    0.0135
+   ],
+   "text": "空气消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.8401,
+    0.1797,
+    0.0145
+   ],
+   "text": "毒素；毒性强，有致癌作用",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.1142,
+    0.8196,
+    0.0486,
+    0.0118
+   ],
+   "text": "戊二醛",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2283,
+    0.8196,
+    0.0296,
+    0.0118
+   ],
+   "text": "2%",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6216,
+    0.8183,
+    0.1903,
+    0.0131
+   ],
+   "text": "不耐热物品、精密器械如内",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.8169,
+    0.2304,
+    0.0145
+   ],
+   "text": "对芽孢、病毒、真菌有快速强大的",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6216,
+    0.8021,
+    0.1311,
+    0.0134
+   ],
+   "text": "镜及疫源地的消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.8008,
+    0.1987,
+    0.0148
+   ],
+   "text": "杀灭作用；刺激性、毒性较低",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.1141,
+    0.779,
+    0.0677,
+    0.0133
+   ],
+   "text": "环氧乙烷",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.7775,
+    0.2304,
+    0.0148
+   ],
+   "text": "高效广谱杀菌作用，不损害物品；",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6216,
+    0.7775,
+    0.1903,
+    0.0148
+   ],
+   "text": "器械、纺织品、塑料制品、皮",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.7774,
+    0.0615,
+    0.0149
+   ],
+   "text": "50mg/L",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6216,
+    0.7631,
+    0.0994,
+    0.0131
+   ],
+   "text": "毛制品的消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.7614,
+    0.2114,
+    0.0148
+   ],
+   "text": "常温下呈气态，易燃易爆，有毒",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.7398,
+    0.1121,
+    0.0131
+   ],
+   "text": "0.02%~0.05%",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6194,
+    0.7398,
+    0.0698,
+    0.0132
+   ],
+   "text": "术前洗手",
+   "conf": 0.3
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.1141,
+    0.7397,
+    0.0509,
+    0.0133
+   ],
+   "text": "氯己定",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.7384,
+    0.2283,
+    0.0145
+   ],
+   "text": "刺激性小，对人无毒副作用；抑",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.1099,
+    0.7238,
+    0.0677,
+    0.0131
+   ],
+   "text": "（洗必泰）",
+   "conf": 0.3
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.7238,
+    0.1036,
+    0.0117
+   ],
+   "text": "0.1%~0.02%",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6237,
+    0.7224,
+    0.1882,
+    0.0131
+   ],
+   "text": "腹腔、阴道、膀胱等内脏冲洗",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.7209,
+    0.2051,
+    0.016
+   ],
+   "text": "菌作用强，可杀灭细菌繁殖体",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.7005,
+    0.0529,
+    0.0131
+   ],
+   "text": "表面活",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.1141,
+    0.7004,
+    0.0678,
+    0.0135
+   ],
+   "text": "苯扎溴铵",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.7003,
+    0.1016,
+    0.0137
+   ],
+   "text": "0.05%~0.1%",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.6991,
+    0.2304,
+    0.0145
+   ],
+   "text": "对球菌、肠道杆菌有较强杀灭",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6216,
+    0.6991,
+    0.1903,
+    0.0145
+   ],
+   "text": "外科洗手及皮肤黏膜消毒；",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.6844,
+    0.0359,
+    0.0134
+   ],
+   "text": "性剂",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.1099,
+    0.6844,
+    0.0846,
+    0.0134
+   ],
+   "text": "（新洁尔灭）",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6216,
+    0.6844,
+    0.1903,
+    0.0134
+   ],
+   "text": "浸泡手术器械及食品生产",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.6831,
+    0.2283,
+    0.0148
+   ],
+   "text": "作用，对芽孢及乙型肝炎病毒",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6216,
+    0.667,
+    0.0359,
+    0.0134
+   ],
+   "text": "用具",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3742,
+    0.6656,
+    0.203,
+    0.0148
+   ],
+   "text": "（HBV）无效，刺激性小，稳定",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6216,
+    0.6453,
+    0.1163,
+    0.0131
+   ],
+   "text": "金属器皿消毒",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2283,
+    0.6452,
+    0.1058,
+    0.0134
+   ],
+   "text": "0.05%~0.1%",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.6451,
+    0.1016,
+    0.0135
+   ],
+   "text": "重金属 升汞",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.6437,
+    0.2199,
+    0.0148
+   ],
+   "text": "杀菌作用强，对金属有腐蚀作用",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.6294,
+    0.0359,
+    0.0131
+   ],
+   "text": "盐类",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.1142,
+    0.6235,
+    0.0507,
+    0.0116
+   ],
+   "text": "硝酸银",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.6235,
+    0.0275,
+    0.0116
+   ],
+   "text": "1%",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.6221,
+    0.0677,
+    0.0131
+   ],
+   "text": "有腐蚀性",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6216,
+    0.6206,
+    0.1903,
+    0.0145
+   ],
+   "text": "新生儿滴眼，预防淋球菌感染",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.1142,
+    0.6003,
+    0.0338,
+    0.0131
+   ],
+   "text": "红汞",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.6003,
+    0.0275,
+    0.0117
+   ],
+   "text": "2%",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.5988,
+    0.1416,
+    0.0145
+   ],
+   "text": "杀菌力弱，无刺激性",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6237,
+    0.5988,
+    0.1628,
+    0.0131
+   ],
+   "text": "皮肤黏膜及小创伤消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.577,
+    0.1353,
+    0.0131
+   ],
+   "text": "氧化剂 高锰酸钾",
+   "conf": 0.3
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.577,
+    0.0423,
+    0.0117
+   ],
+   "text": "0.1%",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.5756,
+    0.2304,
+    0.0145
+   ],
+   "text": "强氧化剂，能杀灭细菌、病毒、真",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6237,
+    0.5756,
+    0.1903,
+    0.0145
+   ],
+   "text": "皮肤黏膜消毒；蔬菜瓜果消",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6237,
+    0.5595,
+    0.0486,
+    0.0131
+   ],
+   "text": "毒除虫",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3783,
+    0.5576,
+    0.1314,
+    0.0171
+   ],
+   "text": "菌、原虫、吸虫囊蚴",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.1142,
+    0.5376,
+    0.0677,
+    0.0134
+   ],
+   "text": "过氧乙酸",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.5376,
+    0.093,
+    0.0134
+   ],
+   "text": "0.2%~0.5%",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.5363,
+    0.2326,
+    0.0148
+   ],
+   "text": "高效广谱杀菌剂，原液对皮肤、金",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6237,
+    0.5363,
+    0.186,
+    0.0148
+   ],
+   "text": "塑料、玻璃制品及玩具消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.5201,
+    0.1163,
+    0.0134
+   ],
+   "text": "属有强烈腐蚀性",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.1142,
+    0.4985,
+    0.0359,
+    0.0131
+   ],
+   "text": "碘酒",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.4985,
+    0.1121,
+    0.0131
+   ],
+   "text": "2.5% 碘酒（酊）",
+   "conf": 0.3
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.4971,
+    0.3108,
+    0.0145
+   ],
+   "text": "广谱、中效杀菌剂，有较强刺激性 皮肤消毒",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.4753,
+    0.1163,
+    0.0131
+   ],
+   "text": "卤素类 漂白粉",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.4753,
+    0.0846,
+    0.0131
+   ],
+   "text": "10%~20%",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.4753,
+    0.1734,
+    0.0131
+   ],
+   "text": "有效氯易挥发，刺激性强",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6237,
+    0.4753,
+    0.1712,
+    0.0131
+   ],
+   "text": "饮水及地面、排泄物消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.1142,
+    0.4534,
+    0.0359,
+    0.0131
+   ],
+   "text": "氯胺",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.4534,
+    0.0952,
+    0.0133
+   ],
+   "text": "0.2%~0.5%",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.4534,
+    0.1311,
+    0.0131
+   ],
+   "text": "毒性小、刺激性低",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6237,
+    0.452,
+    0.1459,
+    0.0145
+   ],
+   "text": "饮水、食具、器皿消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.1142,
+    0.4315,
+    0.1015,
+    0.0118
+   ],
+   "text": "甲紫（龙胆紫）",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.4302,
+    0.0381,
+    0.0131
+   ],
+   "text": "染料",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.4302,
+    0.0634,
+    0.0131
+   ],
+   "text": "2%~4%",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6236,
+    0.4299,
+    0.0996,
+    0.0138
+   ],
+   "text": "浅表创伤消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.3784,
+    0.4288,
+    0.2199,
+    0.0145
+   ],
+   "text": "有抑菌作用，对葡萄球菌作用强",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0486,
+    0.4082,
+    0.1184,
+    0.0118
+   ],
+   "text": "酸碱类 生石灰",
+   "conf": 0.3
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.6237,
+    0.4069,
+    0.1311,
+    0.0132
+   ],
+   "text": "地面及排泄物消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.4055,
+    0.2896,
+    0.0145
+   ],
+   "text": "加水1:4或1:8 杀菌力强，腐蚀性大",
+   "conf": 0.3
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.2304,
+    0.3909,
+    0.0677,
+    0.0133
+   ],
+   "text": "配成糊状",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0761,
+    0.3545,
+    0.7463,
+    0.0176
+   ],
+   "text": "（3）改变核酸结构、抑制核酸合成：部分醛类、染料和烷化剂通过影响核酸的生物合成和",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.3343,
+    0.7844,
+    0.0189
+   ],
+   "text": "功能而发挥杀菌、抑菌作用。如甲醛可与生物细胞核酸碱基环上的氨基结合；环氧乙烷能使",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.3138,
+    0.2748,
+    0.0192
+   ],
+   "text": "微生物核酸碱基环发生烷基化。",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.2936,
+    0.7273,
+    0.0175
+   ],
+   "text": "3. 影响消毒与灭菌效果的因素 影响消毒灭菌效果的因素很多，应用时需予以考虑。",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.2731,
+    0.7442,
+    0.0176
+   ],
+   "text": "（1）病原生物的种类、生活状态与数量：不同种类病原生物对各种消毒灭菌方法的敏感",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.2529,
+    0.7822,
+    0.0175
+   ],
+   "text": "性不同，如寄生虫虫卵在70°C时30分钟可被杀死；细菌繁殖体、真菌在湿热80CC时 5~10",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.2326,
+    0.7822,
+    0.0174
+   ],
+   "text": "分钟可被杀死；乙型肝炎病毒在85°C时60分钟才能杀灭。芽孢对理化因素的耐受力远大",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.2122,
+    0.7801,
+    0.0175
+   ],
+   "text": "于繁殖体，炭疽杆菌繁殖体在80°C时只能耐受2~3分钟，但其芽孢在湿热120°时10分钟",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.04,
+    0.1929,
+    0.1123,
+    0.0168
+   ],
+   "text": "才能被杀灭。",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0761,
+    0.1714,
+    0.7463,
+    0.0175
+   ],
+   "text": "（（2） 消毒灭菌的方法、强度及作用时间：不同消毒灭菌方法对病原生物的作用也有差异，",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.1512,
+    0.7822,
+    0.0176
+   ],
+   "text": "如干燥痰液中的结核分枝杆菌经70%乙醇溶液处理30秒即死亡，而在0.1% 苯扎溴铵溶液",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.1307,
+    0.7801,
+    0.0175
+   ],
+   "text": "中可长时间存活。同一种消毒灭菌方法的不同强度可产生不同的效果，如甲型肝炎病毒在",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.1105,
+    0.7822,
+    0.0176
+   ],
+   "text": "56°C时30分钟仍可存活，但在煮沸后1分钟即失去传染性；大多数消毒剂在高浓度时起杀",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.09,
+    0.7801,
+    0.0176
+   ],
+   "text": "菌作用，低浓度时则只有抑菌作用，但醇类例外，如70%~75%乙醇溶液消毒效果最好。同",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.0698,
+    0.5433,
+    0.0175
+   ],
+   "text": "一种消毒灭菌方法，在一定条件作用下，时间越长，效果也越好。",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "sidebar",
+   "bbox": [
+    0.8837,
+    0.9041,
+    0.0761,
+    0.016
+   ],
+   "text": "笔记栏（",
+   "conf": 0.3
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "sidebar",
+   "bbox": [
+    0.7484,
+    0.9011,
+    0.0359,
+    0.0132
+   ],
+   "text": "续表",
+   "conf": 1.0
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "header",
+   "bbox": [
+    0.6321,
+    0.9534,
+    0.1903,
+    0.0131
+   ],
+   "text": "第九章 病原生物学导论",
+   "conf": 0.5
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "region": "footer",
+   "bbox": [
+    0.8837,
+    0.026,
+    0.0338,
+    0.0118
+   ],
+   "text": "113",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.8996,
+    0.0761,
+    0.0175
+   ],
+   "text": "C 笔记栏",
+   "conf": 0.3
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.8938,
+    0.7421,
+    0.0161
+   ],
+   "text": "（3）被消毒物品的性状：在消毒灭菌时，被处理物品的性质可影响灭菌效果，如煮沸消毒",
+   "conf": 0.5
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.8735,
+    0.778,
+    0.016
+   ],
+   "text": "金属制品，15分钟即可达到消毒效果，而处理衣物则需30分钟。物品的体积过大、包装过严",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.853,
+    0.778,
+    0.0161
+   ],
+   "text": "也会妨碍其内部的消毒。物品的表面状况对消毒灭菌效果亦有影响，如环氧乙烷 880mg/L、",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.8328,
+    0.778,
+    0.0162
+   ],
+   "text": "30°C时3分钟可完全杀灭布片上的细菌芽孢；但对玻璃上的细菌芽孢，同样条件处理4小时",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.8125,
+    0.1691,
+    0.016
+   ],
+   "text": "也达不到灭菌目的。",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2135,
+    0.7921,
+    0.7421,
+    0.0161
+   ],
+   "text": "（4）消毒环境：有机物如蛋白质可使得混于其中的微生物对理化消毒灭菌方法的抵抗力",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.7718,
+    0.778,
+    0.016
+   ],
+   "text": "增强，环境中温度、湿度及pH可影响消毒灭菌的效果。如温度的升高可提高消毒剂的消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.7513,
+    0.778,
+    0.0176
+   ],
+   "text": "能力，空气湿度可影响紫外线的消毒效果，醛类、季铵盐类表面活性剂在碱性环境中杀灭微",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.7311,
+    0.6385,
+    0.0176
+   ],
+   "text": "生物效果较好，酚类和次氯酸盐类则在酸性条件下杀灭微生物的作用较强。",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.4292,
+    0.6743,
+    0.2791,
+    0.022
+   ],
+   "text": "第五节 生物安全",
+   "conf": 0.5
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2178,
+    0.6308,
+    0.74,
+    0.0175
+   ],
+   "text": "生物安全指防范、处理病原生物对人体危害的综合措施。生物安全主要包括病原生物",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.6105,
+    0.778,
+    0.0174
+   ],
+   "text": "实验室安全及对突发性公共卫生事件的正确处理。生物安全所涉及的对象主要包括天然生",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.5901,
+    0.7801,
+    0.0175
+   ],
+   "text": "物因子的危害性、转基因生物和生物技术所带来的潜在威胁。其中，由病原生物导致的安全",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.5698,
+    0.7759,
+    0.0176
+   ],
+   "text": "问题，如生物武器、生物恐怖、重大传染病暴发流行等，是人类社会所面临的最重要和最紧迫",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.5509,
+    0.1501,
+    0.016
+   ],
+   "text": "的生物安全问题。",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2156,
+    0.5188,
+    0.3002,
+    0.019
+   ],
+   "text": "一.病原生物实验室生物安全",
+   "conf": 0.5
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2156,
+    0.4913,
+    0.2051,
+    0.0145
+   ],
+   "text": "（一）病原生物危害程度",
+   "conf": 0.3
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2199,
+    0.468,
+    0.7378,
+    0.0176
+   ],
+   "text": "1. 病原生物的危害程度分类 我国根据病原生物的传染性、感染后对个体或群体的危",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.4489,
+    0.2008,
+    0.0162
+   ],
+   "text": "害程度，将其分为4类。",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2114,
+    0.4288,
+    0.7463,
+    0.0161
+   ],
+   "text": "第一类：能够引起人类或者动物非常严重疾病的微生物，以及我国尚未发现或者已经",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.4084,
+    0.1712,
+    0.016
+   ],
+   "text": "宣布消灭的微生物。",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2199,
+    0.388,
+    0.7378,
+    0.0175
+   ],
+   "text": "第二类：能够引起人类或者动物严重疾病，比较容易直接或间接地在人与人、动物与",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.3677,
+    0.2812,
+    0.016
+   ],
+   "text": "人、动物与动物间传播的微生物。",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2199,
+    0.3459,
+    0.7378,
+    0.0189
+   ],
+   "text": "第三类：能够引起人类或者动物疾病，但一般情况下对人、动物或者环境不构成严重",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.327,
+    0.7801,
+    0.0189
+   ],
+   "text": "危害，传播风险有限，实验室感染后很少引起严重疾病，并且具备有效治疗和预防措施的微",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1797,
+    0.3067,
+    0.0529,
+    0.0174
+   ],
+   "text": "生物。",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2199,
+    0.2849,
+    0.5222,
+    0.0189
+   ],
+   "text": "第四类：在通常情况下不会引起人类或者动物疾病的微生物。",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2199,
+    0.266,
+    0.7421,
+    0.0176
+   ],
+   "text": "第一类、第二类病原生物统称高致病性病原生物。我国《人间传染的病原微生物名录》",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.1776,
+    0.2455,
+    0.6321,
+    0.0176
+   ],
+   "text": "（原卫生部2006年制定）中的病原生物种数及危害程度归属情况见表9-5。",
+   "conf": 0.5
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.4017,
+    0.2195,
+    0.3362,
+    0.0145
+   ],
+   "text": "表9-5 人间传染的病原生物危害程度分类统计",
+   "conf": 0.5
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2241,
+    0.1976,
+    0.0655,
+    0.0132
+   ],
+   "text": "病原生物",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.3869,
+    0.1976,
+    0.0507,
+    0.0132
+   ],
+   "text": "第一类",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.5433,
+    0.1976,
+    0.0507,
+    0.0132
+   ],
+   "text": "第二类",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.6998,
+    0.1976,
+    0.0507,
+    0.0132
+   ],
+   "text": "第三类",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.4017,
+    0.1729,
+    0.0233,
+    0.0117
+   ],
+   "text": "29",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.5581,
+    0.1729,
+    0.0233,
+    0.0117
+   ],
+   "text": "51",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.7146,
+    0.1729,
+    0.0233,
+    0.0117
+   ],
+   "text": "80",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.241,
+    0.1715,
+    0.0359,
+    0.0131
+   ],
+   "text": "病毒",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.5581,
+    0.1483,
+    0.0233,
+    0.0117
+   ],
+   "text": "10",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.7104,
+    0.1483,
+    0.0317,
+    0.0117
+   ],
+   "text": "145",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2431,
+    0.1468,
+    0.0338,
+    0.0131
+   ],
+   "text": "细菌",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.5666,
+    0.125,
+    0.0106,
+    0.0102
+   ],
+   "text": "4",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.7146,
+    0.1235,
+    0.0233,
+    0.0118
+   ],
+   "text": "55",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2431,
+    0.1221,
+    0.0338,
+    0.0132
+   ],
+   "text": "真菌",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.5666,
+    0.0988,
+    0.0127,
+    0.0116
+   ],
+   "text": "5",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.723,
+    0.0988,
+    0.0106,
+    0.0116
+   ],
+   "text": "1",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.2431,
+    0.0972,
+    0.0338,
+    0.0118
+   ],
+   "text": "朊粒",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "main",
+   "bbox": [
+    0.222,
+    0.0596,
+    0.7378,
+    0.0175
+   ],
+   "text": "2. 病原生物的危害级别 我国结合世界卫生组织（WHO）提出的标准，按致病生物因",
+   "conf": 0.5
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "sidebar",
+   "bbox": [
+    0.8393,
+    0.1976,
+    0.0846,
+    0.0132
+   ],
+   "text": "合计（种数）",
+   "conf": 0.3
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "sidebar",
+   "bbox": [
+    0.8647,
+    0.1729,
+    0.0338,
+    0.0117
+   ],
+   "text": "160",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "sidebar",
+   "bbox": [
+    0.8647,
+    0.1483,
+    0.0338,
+    0.0117
+   ],
+   "text": "155",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "sidebar",
+   "bbox": [
+    0.871,
+    0.1235,
+    0.0233,
+    0.0118
+   ],
+   "text": "59",
+   "conf": 1.0
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "sidebar",
+   "bbox": [
+    0.8774,
+    0.1003,
+    0.0127,
+    0.0102
+   ],
+   "text": "6",
+   "conf": 0.5
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "header",
+   "bbox": [
+    0.1776,
+    0.9489,
+    0.1543,
+    0.0134
+   ],
+   "text": "第二篇 病原生物学",
+   "conf": 0.5
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "region": "footer",
+   "bbox": [
+    0.0909,
+    0.026,
+    0.0338,
+    0.0118
+   ],
+   "text": "114",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.8939,
+    0.4017,
+    0.0161
+   ],
+   "text": "子对个体和群体危害程度进行分级，分为4级。",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.872,
+    0.74,
+    0.019
+   ],
+   "text": "I级（低个体危害，低群体危害）：不会导致健康工作者和动物致病的细菌、真菌、病毒和",
+   "conf": 0.5
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.8532,
+    0.1712,
+    0.0161
+   ],
+   "text": "寄生虫等生物因子。",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0846,
+    0.8328,
+    0.7378,
+    0.0176
+   ],
+   "text": "I级（中等个体危害，有限群体危害）：能引起人或动物发病，但一般情况下对健康工作",
+   "conf": 0.5
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.811,
+    0.7822,
+    0.0189
+   ],
+   "text": "者、群体、家畜或环境不会引起严重危害的病原体。实验室感染不导致严重疾病，具备有效",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0402,
+    0.7905,
+    0.3235,
+    0.0176
+   ],
+   "text": "治疗和预防措施，并且传播风险有限。",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.7703,
+    0.74,
+    0.0189
+   ],
+   "text": "皿级（高个体危害，低群体危害）：能引起人或动物严重疾病，或造成严重经济损失，但通",
+   "conf": 0.5
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.75,
+    0.6702,
+    0.0174
+   ],
+   "text": "常不能因偶然接触而在个体间传播，或能用抗生素、抗寄生虫药洽疗的病原体。",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.7296,
+    0.74,
+    0.0175
+   ],
+   "text": "I级（高个体危害，高群体危害）：能引起人或动物非常严重的疾病，一般不能治愈，容易",
+   "conf": 0.5
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.7093,
+    0.7696,
+    0.0176
+   ],
+   "text": "直接、间接或因偶然接触而在人与人、动物与人、人与动物、动物与动物之间传播的病原体。",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.6889,
+    0.7442,
+    0.0175
+   ],
+   "text": "危害级别为危险性高低指标，其I~I分级对应的种类与危害程度分类的第四~第一",
+   "conf": 0.5
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.6701,
+    0.3277,
+    0.0162
+   ],
+   "text": "类病原生物有较大重叠性（但不完全）。",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.6482,
+    0.3066,
+    0.0175
+   ],
+   "text": "（二）生物安全防护实验室水平分级",
+   "conf": 0.5
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.6279,
+    0.74,
+    0.0189
+   ],
+   "text": "为保证研究人员不受实验因子的伤害，保护环境和公众的健康，保护实验因子不受外界",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.6074,
+    0.7801,
+    0.0176
+   ],
+   "text": "因子的污染，建立科学、安全的研究传染病的平台——生物安全实验室是十分必要的。现行",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0423,
+    0.5872,
+    0.6258,
+    0.0175
+   ],
+   "text": "生物安全等级（biosafety level,BSL）4个等级实验室的基本标准见表9-6。",
+   "conf": 0.5
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.2643,
+    0.5625,
+    0.3383,
+    0.0131
+   ],
+   "text": "表9-6 病原生物与生物安全实验室适用级别表",
+   "conf": 0.5
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.3129,
+    0.5376,
+    0.0507,
+    0.0118
+   ],
+   "text": "BSL-1",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.4524,
+    0.5376,
+    0.0571,
+    0.0118
+   ],
+   "text": "BSL-2",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.5899,
+    0.5376,
+    0.0529,
+    0.0134
+   ],
+   "text": "BSL-3",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.1374,
+    0.5363,
+    0.0359,
+    0.0132
+   ],
+   "text": "级别",
+   "conf": 0.3
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.3129,
+    0.5143,
+    0.0507,
+    0.0118
+   ],
+   "text": "不需要",
+   "conf": 0.5
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.4524,
+    0.5143,
+    0.0571,
+    0.0118
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.5143,
+    0.0359,
+    0.0118
+   ],
+   "text": "需要",
+   "conf": 0.3
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0824,
+    0.5128,
+    0.0827,
+    0.0137
+   ],
+   "text": "实验室隔离",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.4897,
+    0.0359,
+    0.0132
+   ],
+   "text": "需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.4884,
+    0.0994,
+    0.0131
+   ],
+   "text": "房间密闭消毒",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.3129,
+    0.4884,
+    0.0507,
+    0.0131
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.4524,
+    0.4884,
+    0.0571,
+    0.0131
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.3129,
+    0.4637,
+    0.0507,
+    0.0131
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.4524,
+    0.4637,
+    0.0571,
+    0.0131
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.4637,
+    0.0359,
+    0.0131
+   ],
+   "text": "需要",
+   "conf": 0.3
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0824,
+    0.4634,
+    0.0679,
+    0.0136
+   ],
+   "text": "送风系统",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.439,
+    0.1205,
+    0.0132
+   ],
+   "text": "HEPA 排风系统",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.3129,
+    0.439,
+    0.0507,
+    0.0132
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.4524,
+    0.439,
+    0.0571,
+    0.0132
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.439,
+    0.0359,
+    0.0132
+   ],
+   "text": "需要",
+   "conf": 0.5
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0824,
+    0.4141,
+    0.0826,
+    0.0134
+   ],
+   "text": "室间互锁门",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.3129,
+    0.4141,
+    0.0507,
+    0.0134
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.4524,
+    0.4141,
+    0.0571,
+    0.0134
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.6004,
+    0.4141,
+    0.0338,
+    0.0134
+   ],
+   "text": "需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.3894,
+    0.0507,
+    0.0132
+   ],
+   "text": "缓冲间",
+   "conf": 0.5
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.3129,
+    0.3894,
+    0.0507,
+    0.0132
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.4524,
+    0.3894,
+    0.0529,
+    0.0132
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.6004,
+    0.3894,
+    0.0338,
+    0.0132
+   ],
+   "text": "需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.3129,
+    0.3648,
+    0.0529,
+    0.0116
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.6004,
+    0.3648,
+    0.0338,
+    0.0116
+   ],
+   "text": "需史",
+   "conf": 0.3
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0824,
+    0.3647,
+    0.0678,
+    0.0119
+   ],
+   "text": "污水处理",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.4524,
+    0.3634,
+    0.0571,
+    0.0131
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.3401,
+    0.1163,
+    0.0117
+   ],
+   "text": "室内高压灭菌器",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.3129,
+    0.3401,
+    0.0529,
+    0.0117
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.5983,
+    0.3401,
+    0.0381,
+    0.0131
+   ],
+   "text": "推荐",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.4524,
+    0.3387,
+    0.0571,
+    0.0132
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.4609,
+    0.3154,
+    0.0359,
+    0.0132
+   ],
+   "text": "推荐",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.6004,
+    0.3154,
+    0.0338,
+    0.0132
+   ],
+   "text": "需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0846,
+    0.3138,
+    0.1459,
+    0.0134
+   ],
+   "text": "出实验室高压灭菌器",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.315,
+    0.3138,
+    0.0507,
+    0.0134
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.2892,
+    0.1163,
+    0.0132
+   ],
+   "text": "双门高压灭菌器",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.315,
+    0.2892,
+    0.0507,
+    0.0132
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.4524,
+    0.2892,
+    0.0571,
+    0.0132
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.6004,
+    0.2892,
+    0.0338,
+    0.0132
+   ],
+   "text": "推荐",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.315,
+    0.2645,
+    0.0507,
+    0.0131
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.4609,
+    0.2645,
+    0.0359,
+    0.0131
+   ],
+   "text": "推荐",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.6004,
+    0.2645,
+    0.0338,
+    0.0131
+   ],
+   "text": "需要",
+   "conf": 0.3
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0845,
+    0.2643,
+    0.0826,
+    0.0136
+   ],
+   "text": "生物安全柜",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0825,
+    0.2398,
+    0.1332,
+    0.0131
+   ],
+   "text": "人员安全监控条件",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.4545,
+    0.2398,
+    0.055,
+    0.0131
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.6004,
+    0.2398,
+    0.0359,
+    0.0131
+   ],
+   "text": "推荐",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.3149,
+    0.2396,
+    0.051,
+    0.0135
+   ],
+   "text": "不需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0994,
+    0.1889,
+    0.2389,
+    0.019
+   ],
+   "text": ".生物安全管理的意义",
+   "conf": 0.3
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0846,
+    0.1611,
+    0.7421,
+    0.0176
+   ],
+   "text": "尽可能减少危及公众群体健康的紧急公共卫生事件的发生，特别是传染病的突发、蔓",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.1423,
+    0.7822,
+    0.0161
+   ],
+   "text": "延和流行，必须建立和完善生物安全管理制度。其意义为：①保护公共卫生安全：加强生物",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.1221,
+    0.7822,
+    0.016
+   ],
+   "text": "安全管理可有效保护公共卫生安全，防止有关问题对国家的经济或政治稳定、人口结构稳定",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.1016,
+    0.7844,
+    0.0161
+   ],
+   "text": "性等产生影响和冲击；②提高公民危机与保护意识：提高公民对公共卫生事件的反应能力，",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0465,
+    0.0814,
+    0.7801,
+    0.0175
+   ],
+   "text": "可减少人对突发紧急公共卫生事件的易感性；③杜绝非法生物战剂来源：加强生物国防，杜",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "main",
+   "bbox": [
+    0.0444,
+    0.0609,
+    0.1945,
+    0.0162
+   ],
+   "text": "绝非法生物战剂人侵。",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.8858,
+    0.8997,
+    0.0761,
+    0.0175
+   ],
+   "text": "笔记栏（）",
+   "conf": 0.3
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.7294,
+    0.5376,
+    0.0507,
+    0.0134
+   ],
+   "text": "BSL-4",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.7378,
+    0.5143,
+    0.0338,
+    0.0118
+   ],
+   "text": "需安",
+   "conf": 0.3
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.7378,
+    0.4897,
+    0.0359,
+    0.0132
+   ],
+   "text": "需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.7378,
+    0.4651,
+    0.0338,
+    0.0117
+   ],
+   "text": "需叟",
+   "conf": 0.3
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.7378,
+    0.4404,
+    0.0338,
+    0.0131
+   ],
+   "text": "需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.7378,
+    0.4141,
+    0.0338,
+    0.0134
+   ],
+   "text": "需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.7378,
+    0.3894,
+    0.0359,
+    0.0132
+   ],
+   "text": "需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.7378,
+    0.3648,
+    0.0359,
+    0.0116
+   ],
+   "text": "需要",
+   "conf": 0.5
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.7378,
+    0.3401,
+    0.0359,
+    0.0117
+   ],
+   "text": "需要",
+   "conf": 0.3
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.7378,
+    0.3154,
+    0.0359,
+    0.0132
+   ],
+   "text": "需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.7378,
+    0.2905,
+    0.0359,
+    0.0118
+   ],
+   "text": "需要",
+   "conf": 0.3
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.7378,
+    0.2659,
+    0.0359,
+    0.0117
+   ],
+   "text": "需要",
+   "conf": 0.3
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "sidebar",
+   "bbox": [
+    0.74,
+    0.2398,
+    0.0338,
+    0.0131
+   ],
+   "text": "需要",
+   "conf": 1.0
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "header",
+   "bbox": [
+    0.6342,
+    0.949,
+    0.1882,
+    0.0148
+   ],
+   "text": "第九章 病原生物学导论",
+   "conf": 0.5
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "region": "footer",
+   "bbox": [
+    0.8879,
+    0.0233,
+    0.0338,
+    0.0117
+   ],
+   "text": "115",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.0381,
+    0.8983,
+    0.0761,
+    0.0175
+   ],
+   "text": "C 笔记栏",
+   "conf": 0.3
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.2241,
+    0.888,
+    0.0803,
+    0.0148
+   ],
+   "text": "学习小结",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.241,
+    0.8517,
+    0.6977,
+    0.0161
+   ],
+   "text": "病原生物是危害人类健康的重要因素，根据细胞结构特性可分为非细胞型生物、",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.2008,
+    0.8297,
+    0.7336,
+    0.0176
+   ],
+   "text": "原核细胞型生物和真核细胞型生物。病原体感染的形成主要与病原体、宿主和环境因",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.2008,
+    0.8096,
+    0.7336,
+    0.0175
+   ],
+   "text": "素有关，感染的类型有隐性感染、潜伏性感染、显性感染和病原携带状态。病原生物的",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.2008,
+    0.7892,
+    0.2896,
+    0.0177
+   ],
+   "text": "控制方法主要有物理法和化学法。",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.241,
+    0.7702,
+    0.6934,
+    0.0162
+   ],
+   "text": "人体在生存过程中与微生物间形成了难以分割的整体。人体正常微生物群的生",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.2008,
+    0.7485,
+    0.7357,
+    0.0176
+   ],
+   "text": "理意义包括生物拮抗作用、营养作用、免疫作用、保健作用。微生态失调原因包括菌群",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.2008,
+    0.7297,
+    0.6596,
+    0.016
+   ],
+   "text": "更替、菌群易位和宿主免疫功能下降等。微生态失调是机会感染的重要原因。",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.2177,
+    0.6366,
+    0.1163,
+    0.0161
+   ],
+   "text": "复习思考题",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.2199,
+    0.6075,
+    0.5349,
+    0.0161
+   ],
+   "text": "1. 你对病原生物感染的形成是否有了新的认识？请简要说明。",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.2178,
+    0.5887,
+    0.4778,
+    0.0162
+   ],
+   "text": "2. 人类控制病原生物的物理法有哪些？其原理是什么？",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.5726,
+    0.0486,
+    0.0117
+   ],
+   "text": "扫一扫",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "main",
+   "bbox": [
+    0.0782,
+    0.5567,
+    0.0486,
+    0.0132
+   ],
+   "text": "测一测",
+   "conf": 1.0
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "sidebar",
+   "bbox": [
+    0.8837,
+    0.6701,
+    0.0782,
+    0.0145
+   ],
+   "text": "（卢芳国）",
+   "conf": 0.3
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "header",
+   "bbox": [
+    0.1797,
+    0.9462,
+    0.1522,
+    0.0131
+   ],
+   "text": "第二篇 病原生物学",
+   "conf": 0.5
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "region": "footer",
+   "bbox": [
+    0.0888,
+    0.0246,
+    0.0338,
+    0.0117
+   ],
+   "text": "116",
+   "conf": 1.0
+  }
+ ],
+ "pages": [
+  {
+   "page": 102,
+   "physicalPage": 118,
+   "text": "C笔记栏\n第九章\n病原生物学导论\nPPT 课件\n学习目标\n通过本章的学习，掌握病原生物的概念和分类，熟悉病原生物的生态学基础和控\n制方法，了解人类对病原生物的认识和研究过程以及生物安全常识。\n栖息在同一时空的不同生命个体之间，既相互依存，又相互影响。在一定条件下，某些\n生物可侵犯另一些生物的机体引起感染，甚至会使对方生存受到危害。通常把损害其他生\n物、导致其他生物感染的生物称为病原生物（pathogen）。病原生物是一个相对的概念，只是\n针对受损（或受影响）一方而言，是生物性致病因素的重要组成部分。病原生物包含许多与\n人类疾病密切相关的生物，通常将其称为医学病原生物。此类病原生物曾在人类发展史中\n猖獗肆虐，给人类造成了极大的灾难，至今依然是危害人类健康的重要因素。医学病原生物\n学是一门研究与人类健康有关的病原生物的医学基础学科，其主要内容为医学病原生物的\n生物特性、致病性以及诊断与防治原则等。\n第一节 人类与病原生物\n一，病原生物学发展简史\n在医学发展的早期阶段，人们就已经认识到一些人体病原生物的存在。例如在《神农\n本草经》中有长虫（蛔虫）、白虫（绦虫的节片）和蛲虫的记载；在《黄帝内经》中也有关于疟\n疾的专论；在西方医学的早期文献中也提及过蛔虫、蛲虫等。随着医药科学的进步，病原生\n物学的雏形散见于多种医学典籍，如在《诸病源候论》中已把“九虫候”列为一大病因分类，\n《温疫论》指出传染病与“戾气”有关，即意识到有人类肉眼无法见到的多种微小病原生物\n的存在。1675年，Leeuwenhoek 发明了复式显微镜，观察到生物的细微结构并描述了微生物\n世界，从而为病原生物学的研究提供了重要的工具和良好的认知基础。\n病原生物学的建立始于 19世纪初，以法国人 L.Pasteur（1822—1895）与德国人 R.Koch\n（1843—1910）为代表的一批杰出科学家用他们划时代的成果，病原生物学建立了理论与\n方法学的重要基础，使病原生物学的研究得到了长足的进步。例如，Pasteur 用实验方法彻\n底否定了当时占有主导地位的生物“自然发生”学说，使人们对发酵、腐败、疾病等现象成因\n的认识发生了根本性的改变。Koch 发明了细菌的纯培养技术，成功地分离了炭疽、结核、霍\n乱等重要病原体，并提出了科赫法则（Koch's rule）：①共存性：同一种疾病中应能查见相同\n的病原体或检测出病原体基因；②分离：在宿主体内可分离得到病原体或检测出病原体基"
+  },
+  {
+   "page": 103,
+   "physicalPage": 119,
+   "text": "因；③接种：从患病个体分离所得的病原体接种健康个体，可引起相同的疾病；④再分离：从\n接种感染个体可重新分离获得病原体或检测出病原体基因。科赫法则对鉴定新病原体具有\n重要的指导意义。\n进入20世纪后，随着生物化学、遗传学、免疫学、分子生物学等生物技术的发展和应用，\n推动了病原生物学研究的迅猛发展。主要体现在：①对新现病原生物的深入研究：例如引\n起军团病的嗜肺军团菌，引起高致死性出血热的埃博拉病毒，导致输血后肝炎的丙型肝炎病\n毒，引起获得性免疫缺陷综合征的人类免疫缺陷病毒，引起严重急性呼吸综合征的 SARS-\nCoV 及中东呼吸综合征的 MERS-CoV，引起莱姆病的伯氏疏螺旋体等；②对病原生物致病\n机制的研究有了很大进展：应用分子生物学技术，对病原生物致病机制的研究已深入到分子\n水平和基因水平；③病原生物学快速检测技术的开发应用：基因分型技术被广泛应用于病\n原生物的分类、新种鉴定、流行病学调查以及待检菌遗传学特征分析等，多种类型的病原生\n物学快速检验技术，提高了感染性疾病的快速诊断率；④开发研制了多种新型疫苗：例如采\n用分子生物学技术创制了核酸疫苗用于传染性疾病的预防；⑤新型抗病原生物药物和抗病\n毒制剂不断研发上市：小干扰 RNA 等也逐渐进入了抗病毒武器库；⑥深化了对人体微生态\n系的认识：正常微生物群与机体健康及疾病的关系有了较科学的揭示。\n很多学者为病原生物学的发展作出重要贡献，并因研究成果卓著而获得诺贝尔奖，见\n表9-1。\n表9-1 与病原生物学密切相关的诺贝尔奖\n获奖年\n获奖主要成果\n获奖者（国籍）\n1901\n白喉的血清疗法\nBehring（德国）\n1902\n发现疟疾以按蚊为媒介\nRoss（英国）\n1905\nKoch（德国）\n结核病的研究\n1907\nLaveran（法国）\n疟原虫的致病作用\n发现无细胞酵母培养液发酵\nBuchner（德国）\n1926\n螺旋体癌（Spiroptera carcinoma），\nFibiger（丹麦）\n1928\nNicolle（法国）\n斑疹伤寒方面的研究\n1939\n磺胺的抗菌作用\nDomagk（德国）\n1945\n发现青霉素及临床应用\nFleming（英国）、Chain（英国）、Florey（澳大利亚）\n1946\n获得病毒结晶\nStanley（美国）\n1948\nDDT 的特性研究\nMuller（瑞士）\n1951\nTheiler（南非）\n黃热病研究\n1952\nWaksman（美国）\n发现链霉素\n1954\nEnders（美国）、Weller（美国）、Robbins（美国）\n培养脊髓灰质炎病毒\n1966\nRous（美国）、Huggins（美国）\n致癌病毒基因研究\n1969\nDelbruck（美国）、Hershey（美国）、Luria（美国）\n病毒的遗传结构\n1975\nDulbecco（美国）、Temin（美国）、Baltimore（美国）\n病毒与细胞遗传、发现反转录酶\n1976\n乙型肝炎和库鲁病研究\nBlumberg（美国）、Gdjdusek（美国）\n1978\nArber（瑞士）、Smith（美国）、Nathans（美国）\n发现及应用核酸限制性内切酶"
+  },
+  {
+   "page": 104,
+   "physicalPage": 120,
+   "text": "笔记栏\n获奖年\n获奖者（国籍）\n1980\n对噬菌体 DNA 进行序列分析\nSanger（英国）\n1993\nRobert（英国）、Sharp（美国）\n病毒研究，发现断裂基因\n1997\nPrusiner（美国）\n发现朊粒（蛋白致病粒子）\n2001\nHarwell（美国）、Nuese（英国）、Hunt（英国）\n2002\nBrenner（英国）、Sulston（英国）、Horvitz（美国）\n2005\nMarshall（澳大利亚）、Warren（澳大利亚）\n发现幽门螺杆菌\n2006\nFire（美国）、Mello（美国）\n线虫研究，发现 RNA 干涉\n2008\nHausen（德国）；Barre-Sinoussi（法国）、\n滋病病毒（HIV）\nMontagnier（法国）\n2011\nBeutler（美国）、Hoffmann（法国）\n认定机体对病原体的受体蛋白\n2015\n屠呦呦（中国）；Campbell（爱尔兰）、Satishi（日本）\n发现抗疟疾、丝虫病新药物\n2020\nHarvey J. Alter（美国）、Michael Houghton（英国）、发现丙型肝炎病毒\nCharles M. Rice（美国）\n注：本表仅列出获诺贝尔奖（含医学与化学奖）中主要涉及病原生物学的部分成果，个别项与免疫学有交叉。*“癌症寄生虫\n起源说”被证明完全错误，是诺贝尔奖少有的失误。\n、医学病原生物分类\n医学病原生物是自然界中主要营寄生生活、能引起人类感染的病原生物，包括医学病\n毒、医学细菌、医学真菌、医学原虫、医学蠕虫和医学节肢动物六部分；传统上，人们将前三部\n分归为医学微生物学，后三部分归为人体寄生虫学。根据医学病原生物的细胞结构特性等，\n可分为非细胞型生物（医学病毒）、原核细胞型生物（医学细菌）和真核细胞型生物（医学真\n菌、医学原虫、医学蠕虫和医学节肢动物）。\n（一）非细胞型生物\n非细胞型生物的特点是：①体积微小且结构简单；②仅含1种核酸（DNA 或RNA）；\n③专性细胞内寄生，以复制方式增殖。病毒的进化复杂，类型多样。病毒在科（目）以上可归\nDNA病毒、RNA病毒、（DNA 与RNA）逆转录病毒三大类。DNA病毒又分成双链 DNA\n（dsDNA）病毒、单链 DNA（SSDNA）病毒，RNA病毒分为双链 RNA（dsRNA）病毒、单正链\nRNA （+SsRNA）病毒和单负链 RNA（-ssRNA）病毒等。此外，一些感染因子与病毒的典型结\n构差异较大，如类病毒（viroid）、卫星病毒（satellite virus）、卫星核酸（satellite nucleic acid）、朊\n粒（prion）等，暂时列入非细胞型生物。\n（二） 原核细胞型生物\n原核细胞型生物的特点是：①均为单细胞生物，需借助光学显微镜观察；②细胞结构简\n单，无核膜，细胞器欠发达，无线粒体、内质网、高尔基体；③绝大多数以二分裂方式无性繁\n殖。与人类疾病相关的原核细胞型生物主要包括细菌、放线菌、支原体、衣原体、螺旋体和\n立克次体。这些原核细胞型生物在医学领域较权威的《伯杰氏系统细菌学手册》（Bergey’s\nManual of Systematic Bacteriology）中属于细菌域的范畴。\n（三）真核细胞型生物\n真核细胞型生物的特点：①生物体多样性，由单细胞或多细胞构成；②细胞结构复杂，"
+  },
+  {
+   "page": 105,
+   "physicalPage": 121,
+   "text": "有核膜，细胞器发达；③无性繁殖与有性繁殖多种繁殖方式。真核细胞型生物是最为繁复的\n生物类群，门类很多，某些真菌和原生动物与人类疾病关系密切。\n与人类疾病有关的原核和真核细胞型生物主要涉及的生物类群（门）见表9-2。\n表9-2 与人类有关的重要细胞型病原生物在生物系统中的位置\n生物主要类别\n人类病原体（类群）举例\n主要分类（门）\n习惯名称\n细菌域（原核细胞型微生物）\n厚（坚）壁菌门\n细菌（革兰氏阳性菌）\n葡萄球菌、链球菌\n柔壁菌门\n支原体\n肺炎支原体\n放线菌门\n放线菌\n分枝杆菌、星形诺卡菌\n受形菌门\n细菌（革兰氏阴性菌）\n志贺菌、沙门菌\n立克次体\n普氏立克次体\n衣原体门\n衣原体\n沙眼衣原体\n螺旋体门\n螺旋体\n苍白螺旋体、钩端螺旋体\n真核域'\n真菌界（真核细 接合菌门\n真菌（接合菌）\n毛霉菌、根霉菌\n胞型微生物）\n子囊菌门\n真菌\n白假丝酵母菌、皮肤癣菌\n担子菌门\n真菌\n新型隐球菌、马拉色菌\n微孢子门\n微孢子虫\n原虫（孢子虫）\n原生生物界（寄\n溶组织内阿米巴\n肉足鞭毛虫门\n原虫（肉足虫）\n生虫）\n原虫（鞭毛虫）\n利什曼原虫、锥虫、阴道毛滴虫\n顶复器门\n原虫（孢子虫）\n疟原虫、弓形虫\n纤毛虫门\n结肠小袋纤毛虫\n原虫（纤毛虫）\n动物界（寄生虫）扁形动物门\n蠕虫（吸虫）\n血吸虫、华支睾吸虫\n带绦虫\n蠕虫（绦虫）\n蠕虫（线虫）\n线形动物门\n蛔虫、钩虫\n猪巨吻棘头虫\n棘头动物门\n蠕虫（棘头虫）\n节肢动物（昆虫）\n蚊、螨\n节肢动物门\n*近年来，基于真核生物系统发育认识的深化及有关基因组学的研究，提出了真核域的新（超群或界）分类体系，如真菌与动\n物有共同起源，被归为后鞭毛生物（Opisthokonta）超群，原生生物主体则划入5个超群等。\n第二节 病原生物的生态学基础\n栖息在地球上的生物之间以及生物与环境之间有着密切而神奇的关系。在某种意义\n上，生物系统可视为在能量流的推动下，由物质演绎而来的特定形式。目前，地球上的生态\n系统主要是以太阳能输入为基础运行的，多种物质或元素（如碳、氮、氧、氢）的循环在此系\n统中活跃地进行着。根据生物在简化生态系统中的能量和营养来源，生物通常可分为两大\n类——自养生物（autotroph）和异养生物（heterotroph）。自养生物指以无机物质作为营养来\n源的生物，如可利用光合作用产生的能量固定二氧化碳并转换为有机物，或利用无机化合物\n（如硫化物、甲烷、氨、亚硝酸盐）氧化产生的化学能。异养生物指以有机物质作为营养来源"
+  },
+  {
+   "page": 106,
+   "physicalPage": 122,
+   "text": "圁笔记栏\n的生物，所需能量来自有机物的氧化，多数利用糖类作为碳源，蛋白质作为氮源。其中，以无\n生命的有机物质（如动植物尸体等）作为营养物质的称腐生生物（saprophyte），典型代表为真\n菌和某些细菌。所有病原生物都属于异养生物。\n一、生物种间的生存关系\n伴随着漫长的生物演化过程，自然界中生物与生物之间形成了多种生存关系，如捕食、\n拮抗和共生等。捕食（predation）是指一方以另一方为食物的现象，使对方作一个个体被\n消灭。拮抗（antagonism）是指双方互相抵制、互相排斥的现象，通常表现对生存所需资源\n的争夺。共生（symbiosis）是指两种生物在一起生活的现象，根据两种共生生物之间的利害\n关系大致可区分为共栖、互利共生、寄生等类型。病原生物多以寄生（parasitism）方式生存。\n寄生是指一种生物长期或暂时生活在另一种生物的体内或体表，获取营养并使对方受到损\n害的生活关系。其中，受益的一方称为寄生物（parasite），受侵害的一方称 宿主（host）。\n（一）寄生物的类别\n寄生物的分类方法较多，常见的分类主要有：\n1. 按寄生物对宿主的依赖程度分类 ①专性寄生物（obligatory parasite），指只能靠寄生\n存活的寄生物，如病毒、疟原虫、丝虫、绦虫等；②兼性寄生物（facultative parasite），既可营寄\n生生活，又能独立生活的寄生物，如粪类圆线虫，其成虫既可寄生于宿主肠道内，也可以在士\n壤中营自生生活；③偶然寄生物（accidental parasite），因偶然机会进入非正常宿主体内寄生\n的生物，如某些蝇蛆。\n2. 依寄生物与宿主接触的时间关系分类 ①长期性寄生物，发育的某一阶段须在宿主\n体内寄生的寄生物，如病毒、绦虫等；②暂时性寄生物，因取食而短时接触宿主的寄生物，如\n蚊、白蛉、蚤、虱、蜱等。\n3.依寄生物与宿主接触的空间关系分类 ①体内寄生物（endoparasite），寄生于宿主体\n内的寄生物，并可按细胞内、外或肠道、组织等寄生进一步区分，如细胞内寄生的病毒、立克\n次体、弓形虫等，细胞外寄生的葡萄球菌、寄生性蠕虫等；②体外寄生物（ectoparasite），寄生\n于宿主体表，如蚤、虱、某些真菌等。\n（二）宿主的类别\n根据宿主的流行病学意义和寄生物的寄生阶段进行分类。\n1. 依据宿主的流行病学意义分类\n（1）储存宿主：某些对人致病的病原生物可同时寄生于其他动物，这些动物称为储存宿\n主（reservoir host）或保虫宿主。如日本血吸虫成虫可寄生于人和牛，牛即为血吸虫的储存\n宿主。\n（2）转续宿主：某些寄生虫的幼虫侵入非正常宿主，不能发育为成虫，长期保持幼虫状\n态，但当此幼虫有机会再进入正常终宿主体内后，即可继续发育为成虫，这种非正常宿主称\n为转续宿主（paratenic host）。如卫氏并殖吸虫的童虫，进入非正常宿主野猪体内，不能发育\n为成虫，若犬吞食含有此虫的野猪肉，则其可在犬体内发育为成虫，那么野猪就是该虫的转\n续宿主。\n（3）媒介：有些病原生物能在一些节肢动物内存活或寄生，这些节肢动物体（有时与\n某些宿主概念重叠）可在人与人或动物间传播疾病（称虫媒病），传统上被称之为传播媒介\n（vector）。如三带嚎库蚊是乙型脑炎病毒的传播媒介和储存宿主。\n2. 依据寄生物的寄生阶段分类 动物寄生虫一般具有较复杂的阶段性发育繁殖周期\n（称生活史），常需不同环境或转换宿主才能完成生活史。根据宿主在寄生虫生活史中的地"
+  },
+  {
+   "page": 107,
+   "physicalPage": 123,
+   "text": "位，可以把宿主分为终宿主和中间宿主。终宿主（definitive host）， 寄生虫的成虫或有性生殖\n阶段寄生的宿主。中间宿主（intermediate host），寄生虫的幼虫或无性生殖阶段所寄生的宿\n主。若完成生活史必须2个以上中间宿主时，还可按寄生先后分为第一、第二中间宿主等。\n例如，人、淡水螺和淡水鱼分别是华支睾吸虫的终宿主和第一、第二中间宿主。\n二、人体微生态\n人体生长发育过程中，微生物与人体形成了难以分割的整体，参与人体的代谢过程、\n内环境稳态调节及免疫系统的发育成熟，是正常人体不可缺少的部分，称人体微生态系\n（microbial ecosystem）。组成微生态系的微生物称正常微生物群（normal fora）。\n（一）正常微生物群\n人体在胚胎发育过程中是无菌的，出生后与外界环境接触，微生物进入机体的某些部\n位定居，形成了与机体一生相伴的庞大的微生物群体。这些微生物可分为原籍微生物群\n（autochthonous flora） 和外籍微生物群（allochthonous flora）。原籍微生物群又称固有或常住\n微生物群，自婴儿的初级群落开始，逐步演替到成年后的终极群落，它们以一定的种类和比\n例存在于机体的特定部位，参与机体的生命活动，与宿主细胞进行着物质、能量的交流，共同\n维持着生命过程。一般而言，正常微生物群中的主要成员是细菌，其次含少量真菌和原虫。\n外籍微生物群为临时寄居的群体，又称过路微生物群。\n（二）人体微生态平衡\n分布在人体各部位的正常微生物群在数量和种类比例上维持稳定状态，与宿主和环境\n相互依赖、相互作用形成平衡，维持机体的健康，称为人体的微生态平衡（microeubiosis）。在\n细胞与分子水平，研究人体微生物与机体（环境）相互关系和相互作用规律的学科称为医学\n微生态学。\n1. 人体微生物群的分布 人体微生物主要分布在皮肤和与外界相通的腔道（表9-3）。\n根据分布部位不同，人体微生物群可分为不同群落结构的微生物群。\n表9-3 人体各部位分布的正常菌群'\n部位\n微生物种类\n皮肤 葡萄球菌、丙酸杆菌、类白喉棒状杆菌、分枝杆菌、铜绿假单胞菌、真\n口腔 葡萄球菌、链球菌、乳杆菌、类白喉棒状杆菌、白假丝酵母菌、衣氏放线菌\n鼻咽腔\n葡萄球菌、链球菌、奈瑟菌、拟杆菌、铜绿假单胞菌、变形杆菌\n肠道\n大肠埃希菌、产气肠杆菌、变形杆菌、葡萄球菌、双歧杆菌、铜绿假单胞菌、乳酸杆菌、产气英膜梭\n菌、破伤风梭菌、类白喉棒状杆菌、拟杆菌、原虫\n尿道\n葡萄球菌、类白喉棒状杆菌、分枝杆菌、拟杆菌、大肠埃希菌\n阴道\n葡萄球菌、乳杆菌、大肠埃希菌、类白喉棒状杆菌、拟杆菌、双歧杆菌、支原体、白假丝酵母菌\n外耳道 葡萄球菌、类白喉棒状杆菌、铜绿假单胞菌、抗酸杆菌\n眼结膜 葡萄球菌、结膜干燥杆菌、奈瑟菌\n* 基于非培养依赖的人体微生态学研究显示，人体正常微生物群包括原核细胞型微生物、真核细胞型微生物和非细胞型微生\n物，但大多难以实现人工培养。这里列举了人体可人工培养的常见细菌和真菌，习惯上称正常菌群。\n（1）皮肤微生物群：寄居在皮肤上的丙酸杆菌和表皮葡萄球菌是最重要的常住菌，也是\n优势种群。皮肤微生物群形成了皮肤的生物保护屏障，参与皮肤细胞代谢和自净作用。例\n如，皮脂腺内寄生的丙酸杆菌可将皮脂中三酰甘油分解成游离脂肪酸，对金黄色葡萄球菌、"
+  },
+  {
+   "page": 108,
+   "physicalPage": 124,
+   "text": "闯笔记栏\n链球菌和白假丝酵母菌有抑制作用。\n（2）呼吸道微生物群：健康人呼吸道的微生物群于出生后不久开始出现，主要分布在上\n呼吸道；气管、支气管黏膜表面没有常住菌，细支气管以下属无菌环境。\n（3）消化道微生物群：主要指寄居于肠道的正常微生物群，其中胃内的微生物群落大部\n分是外籍菌。肠道正常微生物群是体内最庞大的微生态系，属共生性微生物群。肠道菌种\n类可达千种，多数具有维护宿主健康的作用，如乳杆菌、大肠埃希菌等。\n（4） 阴道微生物群：阴道中的主要常住微生物有乳杆菌、表皮葡萄球菌和白假丝酵母菌\n等。乳杆菌细胞壁的多糖体或脂蛋白等可黏附在无腺体的阴道黏膜上皮细胞上，拮抗B族\n链球菌、大肠埃希菌、拟杆菌、金黄色葡萄球菌等。乳杆菌还有酸化环境和免疫激活作用。\n2. 人体正常微生物群的生理意义\n（1）生物拮抗作用：正常微生物群对外源致病性微生物起重要拮抗作用。主要拮抗机制\n是：①占位性保护作用：大多数正常微生物群与黏膜上皮细胞紧密接触，形成一个生物层，\n可干扰致病菌的黏附和定植；②有机酸作用：专性厌氧菌在代谢过程中产生挥发性脂肪酸\n和乳酸，可降低环境中的pH 与氧化还原电势，从而抑制外源致病菌的生长与繁殖；③营养\n竞争作用：正常微生物群因数量大而在营养的争夺中占优势，不利于外源致病菌的生长与繁\n殖；④抗菌物质抑制作用：部分正常微生物群可产生抗菌物质抑制其他细菌的生长，如大肠\n埃希菌产生的大肠菌素可抑制志贺菌。\n（2）营养作用：正常微生物群参与人体多种物质的代谢，如大肠埃希菌可合成维生素K\n和B族维生素供人体利用，有重要生理学意义。\n（3） 免疫作用：正常微生物群作为抗原物质，可刺激机体免疫器官与组织的发育成熟\n和免疫应答，产生的免疫应答产物能对具有共同抗原组分的病原菌发挥抑制或杀灭作用。\n如双歧杆菌（含有肠道寄生菌共同抗原）能刺激肠黏膜下淋巴细胞增殖，诱生分泌型IgA\n（SIgA），对肠道黏膜抗感染免疫的激活具有重要意义。\n（4）保健作用：正常微生物群与人体有复杂的生态关系，现已明确肠道细菌总编码基因\n要超过人体编码基因数目的50~100倍（有人称其“人类的第二基因组”），其对饮食等因\n素有快速响应能力，在维持、促进机体健康稳态方面有着重要意义。\n（三） 微生态失调\n微生态失调（microdysbiosis）是指由菌群更替、菌群易位和宿主免疫功能下降等原因，\n使机体微生物群由生理性组合转变为病理性组合的状态。微生态失调后，某些劣势菌种因\n被控制因素减弱或消失而大量繁殖，改变了人体菌群的共生关系，导致机会性感染。例如，\n临床滥用抗生素可引起菌群失调（dysbacteriosis），人类免疫缺陷病毒感染继发白假丝酵母菌\n感染和隐孢子虫感染等。\n第三节 病原生物与人类疾病\n病原生物与人类疾病关系密切。通常将病原体的致病力与宿主的抵抗力相互作用导致\n的有关病理过程称为感染。如果表现出临床症状，即称为感染性疾病。在临床上，将来自外\n界环境的病原体通过特定途径由一个宿主传播到另一个宿主而引起的感染称为传染；如果\n表现出相应的临床病症，则称为传染病（communicable disease）。了解病原生物感染的成因、\n致病特点、机体的免疫方式、控制方法及感染性疾病的常规实验室检查，对防治感染性疾病\n有重要意义。"
+  },
+  {
+   "page": 109,
+   "physicalPage": 125,
+   "text": "一、感染的成因\n感染的形成主要与病原体、宿主和环境因素有关。\n（一）病原体\n病原体是感染形成的客体因素，其侵入宿主体内寄生的能力一般称致病性，也是造成感\n染的关键所在。不同类型病原体在宿主体内的发育和增殖特点不同，其致病机制也有所差\n异，如非细胞生物（病毒）的致病性主要为通过增殖过程或诱导机体免疫反应对寄生宿主细\n胞造成损害；原核类病原体致病的强弱程度主要与其对宿主的侵袭作用和毒性作用有关；\n真核类如寄生虫则常以机械性损伤及掠夺营养为主致病。病原体的致病能力的强弱程度以\n毒力衡量。毒力（virulence）是病原体侵入宿主机体并在体内定植、扩散、繁殖和对宿主细胞\n形成选择性毒性损害的能力。毒力的量化指标以半数致死量（median lethal dose, LDso） 或半\n数感染量（median infective dose, IDso）表示。\n（二）宿主因素\n感染发生在宿主体内，其发展受宿主因素的限定和制约。有关作用主要表现在两方面：\n①种属特性：基于种属特性的相互关系差异可有不同表现，一方面可限制某种病原体的定\n植，如人类细胞表面缺乏非人类病毒受体，使具有严格细胞内寄生的病毒难以进入细胞进行\n繁殖，很多动物寄生虫在人体内也难以生存等；另一方面也可成为某些病原体宿主特异性\n（host specificity） 的基础，如乙型肝炎病毒、淋病奈瑟球菌、阴道毛滴虫都仅以人为唯一宿主。\n②宿主免疫力：主要有2种方式——固有免疫与适应性免疫，前者对病原体构成防御屏障，\n并在感染早期发挥主要的清除、杀灭病原体作用及限制病原体播散作用；后者可特异性地针\n对特定病原体形成高效的清除机制，并可形成与维持长期的选择性免疫作用，但有时这种免\n疫形成的效应也可能在感染过程中成为导致机体组织损伤的重要原因。\n（三） 环境因素\n环境因素对于感染的影响主要表现于：①为病原生物的生存提供条件，表现出地域性，\n如日本血吸虫在我国的主要分布限于长江流域，而华支睾吸虫只限于亚洲东部分布；②为病\n原生物传播提供媒介，如生活污水、食品污染与消化道传播的病原体密切相关；③增加人群\n的易感性，如生活条件、人口流动以及医源性因素均可增加与病原体的接触机会。\n、感染的类型\n感染的发生、发展和结局是一个复杂过程。从流行病学角度来看，感染可表现为隐性感\n染（inapparent infection）、潜伏性感染（latent infection）、显性感染（apparent infection） 和病原\n携带状态（carrier state）等不同临床感染类型。这几种类型并非一成不变，而是随着双方力\n量的增减，出现相互转化或交替的动态变化。\n（一）隐性感染\n当宿主的抗感染免疫力较强，或侵人的病原体数量不多、毒力较弱，感染后对机体损\n害较轻，机体不出现或出现不明显的临床症状，是为隐性感染，或称亚临床感染（subclinical\ninfection）。例如乙型肝炎、结核等常有隐性感染。隐性感染后，机体常可获得特异性免疫\n力。少数人可转变为携带者。\n（二） 潜伏性感染\n当宿主与病原体在相互作用过程中暂时处于平衡状态时，病原体潜伏在病灶内或某些\n特组织中。一旦机体免疫力下降，则潜伏的病原体大量繁殖，使疾病复发。例如结核分枝\n杆菌、单纯疱疹病毒、水痘-带状疱疹病毒、弓形虫等。"
+  },
+  {
+   "page": 110,
+   "physicalPage": 126,
+   "text": "C笔记栏\n（三） 显性感染\n当宿主的免疫力较弱，或侵入的病原体数量较多、毒力较强，以致机体的组织细胞受到\n不同程度的损害，出现一系列的临床症状和体征。显性感染又称临床感染，主要有3种分类\n模式。\n1. 按病情和病程缓急不同分类 ①急性感染（acute infection）：以发作快、病程短为特\n征。病愈后，病原体从宿主体内消失。如脑膜炎奈瑟菌、霍乱弧菌、流感病毒等。②持续性\n感染（persistent infection）：病程缓慢，持续时间较长，如结核分枝杆菌、麻风分枝杆菌、慢性乙\n型肝炎病毒感染等。\n2. 按感染部位不同分类 ①局部感染：指病原体侵人宿主体后，局限在一定部位生长\n繁殖引起病变的一种感染类型，如化脓性球菌所致的疖、痈等；②全身感染：指病原体或其\n毒性代谢产物在机体内播散引起全身性症状的一种感染类型，而典型全身性细菌感染主要\n包括毒血症、菌血症、败血症、脓毒血症等。\n3. 按感染特点不同分类 ①单纯感染：仅有1种病原体感染，为单纯感染。②混合感\n染或多重感染：泛指机体同时有2种或2种以上的病原体感染；当病原体均为寄生虫时，亦\n称多寄生现象（polyparasitism）。③机会性感染（opportunistic infection）：指当机体免疫功能\n低下或微生态失调时，正常情况下无害的共生生物或毒力很弱的外源性微生物所造成的感\n染，如内源性真菌、肺孢子菌的感染。有些种类的病原体会引起特殊类型的感染，如某些蠕\n虫的幼虫，侵入非正常宿主后，不能发育为成虫，长期以幼虫状态存在，在皮下、组织、器官间\n窜扰，造成损伤，称为幼虫移行症（larva migrans）。\n（四）病原体携带状态\n有时病原体在显性或隐性感染后并未立即消失，在体内继续留存一定时间，与机体免疫\n力处于相对平衡状态，成为无症状携带者。由于可持续或间歇排出病原体，故为重要的传染\n源之一。\n三、感染的意义\n感染对于人类具有双重意义。一方面，感染使人类的免疫系统经受选择的压力而不断\n进化，促使免疫系统建立适应性免疫，以至于大多数感染都以隐性感染方式发生。另一方\n面，严重感染（尤其是烈性传染病）在很多方面给人类带来灾难，如历史上瘟疫曾多次造成人\n口剧减，给社会发展带来极大影响。感染还可导致机体的免疫系统功能异常，引发免疫缺陷\n性疾病和免疫损伤性疾病。\n第四节 病原生物的控制\n临床上，绝大多数的感染是自然界中的病原生物经污染的环境、物品进入人体而引起\n的，因此需采用一些方法（如物理或化学方式）来抑制或杀死病原生物，称病原生物的控制。\n一.基本概念\n根据目标不同，人类对病原生物的控制可分为杀灭病原生物、限制病原生物的增殖和控\n制病原生物传播等。这里仅简介临床方面的应用，通常以细菌（尤其是细菌芽孢）被抑制或\n杀灭作力参照指标，故常又被称内消毒与灭菌。\n杀灭或去除物品上病原生物的方法或过程称为消毒（disinfection）。用于消毒的"
+  },
+  {
+   "page": 111,
+   "physicalPage": 127,
+   "text": "化学药品称消毒剂（disinfectant）。杀灭或去除物品上所有生物的方法或过程称力灭\n菌（sterilization）。抑制病原生物生长繁殖、防止有机物腐败变质的方法或过程称为防腐\n（antisepsis）。用于防腐的化学制剂称为防腐剂（antiseptic）。无菌（asepsis）是指无任何活的\n生物存在。经过灭菌的物品是无菌的。医学上常将防止病原生物进入人体或者物品的操作\n技术或措施称为无菌操作（aseptic technique），所用器具材料须先经灭菌处理。\n、病原生物的控制方法\n病原生物的控制方法主要有物理法和化学法两类。\n（一）物理法\n物理方式主要运用温度、射线、微波、超声波、干燥、过滤或改变渗透压等措施控制病原\n生物的生长繁殖。\n1. 热力灭菌法 热力灭菌法是利用高温杀死病原生物的方法。高温可使病原生物细\n胞蛋白质变性、DNA结构破坏而死亡。热力灭菌法主要有干热灭菌法与湿热灭菌法两大\n类。在同一温度下，湿热灭菌法优于干热灭菌法。\n（1）干热灭菌法：在无水状态下，利用高温使病原生物细胞脱水、大分子变性。主要方\n法：①灼烧法：直接用火焰灼烧而杀死病原生物的方法。迅速简便，灭菌彻底。常用于金\n属性接种工具的灭菌。②干烤法：利用电热干燥箱中的热空气进行灭菌。160~170°C作用\n1~2 小时可杀死所有病原生物，包括细菌芽孢。此法适用于需保持干燥的耐热物品的灭菌。\n（2）湿热灭菌法：利用水分子的热渗透作用进行灭菌的方法。常用方法如下：①煮沸消\n毒法：将物品置于水中加热至沸点（1个大气压、100°C），持续5~10分钟，可杀死除细菌芽\n孢外的多种病原生物。芽孢需煮沸1小时至数小时才死亡。如在水中加入2% 碳酸氢钠\n溶液，可提高沸点至 105°C。此法多用于食物、饮用水、餐具等的消毒。②流通蒸汽灭菌法：\n利用100°C左右的水蒸气进行消毒。可使用流通蒸汽灭菌器或蒸笼，持续作用 15~30分钟，\n可杀死细菌繁殖体，但不能杀死全部细菌芽孢。此方法主要用于食品、餐具等的消毒。③间\n歇灭菌法：将物品置于流通蒸汽灭菌器中，反复、间歇利用流通蒸汽，将复苏的细菌芽孢分\n批杀灭的灭菌方法。根据物品的耐热能力，加热至80~100°C，持续15~30分钟，可杀死细\n菌繁殖体。取出后置37°温箱培养，次日同样处理。如此连续3次以上，可将物品上的微\n生物全部杀灭。该法适用于不耐高温的营养物（如血清培养基、某些药物）的灭菌。④高压\n蒸汽灭菌法：为实验室及生产中最常用的灭菌方法。利用密闭的耐压容器内蒸汽形成超\n过大气压的压力与高温进行灭菌的方法。通常使用高压蒸汽灭菌器，灰菌器内蒸汽压力达\n103.46kPa，温度121.3°，维持15~20分钟，可杀灭包括细菌芽孢在内的所有生物。此法比\n干热、湿热的杀菌能力强，作用时间短，是因为菌体蛋白在湿热中易于凝固；蒸汽中潜热的存\n在使物品的温度迅速提高；湿热的穿透力比干热大，可使物品深部也达到灭菌温度。适用于\n所有耐高温物品如基础培养基、生理盐水、手术器械、敷料和注射器等的灭菌。⑤巴氏消毒\n法：由巴斯德（Pasteur）首创而得名。利用较低的温度杀死饮品中的一些特定病原体，且不\n损害其质量的消毒方法。将饮品加热至62°C，维持30分钟，可杀灭饮品中的布氏杆菌、沙\n门菌、牛型结核分枝杆菌和溶血性链球菌，但不能杀灭细菌芽孢。此法多用于一些饮品类和\n不耐高温的医疗器械如膀胱镜等的消毒。\n2. 辐射 主要利用可见光、X射线、Y射线等对多种微生物的损害作用。\n（1） 红外线与微波：红外线是指波长 0.77~1 000um的电磁波，在1~10um 波长段热效\n应最强，在其照射处能量被转换为热能，可影响微生物的生存。微波为波长 1~1000mm的\n电磁波，可穿透玻璃、塑料薄膜与陶瓷等物质，但不能穿透金属表面，也主要通过其热效应灭"
+  },
+  {
+   "page": 112,
+   "physicalPage": 128,
+   "text": "C笔记栏\n菌。这两者也可归为干热法。\n（2）紫外线：波长为 200~300nm 的紫外线具有杀菌作用，其中波长 265~266nm 处杀菌力\n最强，与核酸吸收光谱范围相一致。细胞吸收紫外线后，DNA 的同一条链上相邻的2个胸\n腺嘧啶分子通过各自的5位和6位碳原子相互连接起来，形成1个四碳环（环丁烷环）结构\n的二聚体，导致细胞死亡。紫外线也可使 RNA形成尿嘧啶二聚体，并使核酸与蛋白质交联。\n紫外线对细菌、真菌、病毒、立克次体、螺旋体、原虫等多种病原生物有杀灭作用，但紫外线的\n能量低，穿透力弱，玻璃、纸、塑料薄膜、尘埃和水蒸气等都对其有阻挡作用，因此主要用于医\n院病房、手术室、无菌车间、实验室等处室内空气及物品表面的消毒。\n（3）电离辐射：高能电磁波、X射线、Y射线、&射线和B射线的波长更短，有足够的能量\n使受照射分子逐出电子而使之电离，故称为电离辐射。电离辐射具有能量大，穿透力强，不\n需加热，方法简便，不污染环境，无残留毒性等优点。现多用于中西药物、医疗器材的消毒灭\n菌，特别适用于一次性使用的医药制品、精密器械、移植用的组织和用于埋植的人工器官等\n物品的消毒灭菌。\n3. 其他方法 如滤过除菌法、干燥与低温、臭氧消毒法等。\n（1）滤过除菌法：是用滤器去除气体或液体中微生物的方法。常用的滤器有硅藻土滤\n器、蔡氏滤器、玻璃滤器、膜滤器。其原理是利用滤器孔径的大小来阻截液体、气体中的微生\n物。此法主要用于不能用其他方法处理的物品，如抗生素、维生素、酶等药液，以及血清、毒\n素、空气等的除菌。\n（2）干燥与低温：干燥可使生物细胞脱水、代谢受阻。干燥法常用于保存食物、药物，降\n低食物、药物中的含水量直至干燥，可有效抑制其中微生物的繁殖，防止腐败变质。低温可\n杀灭一些寄生虫如囊尾蚴。但许多病原生物（如细菌）耐低温，仅使代谢减慢，生长繁殖受\n到抑制，当温度升至适宜范围时则能恢复生长繁殖。因此，低温可用于保存食物、药物、菌\n种等。\n（3）臭氧消毒法：臭氧灭菌灯内装有1~4支臭氧发生管，在电场作用下将空气中的氧气\n转换成高纯臭氧。臭氧主要依靠强大的氧化作用杀菌，广泛用于手术器械、水、空气等环境\n灭菌。\n（二）化学法\n化学方式是指用化学制剂来杀死或抑制病原生物生长繁殖的方法。按应用目的不同而\n分为化学消毒剂和化学治疗剂。此处仅简介常用化学消毒剂。\n1. 常用化学消毒剂的种类 常用化学消毒剂的种类及用途见表9-4。\n2. 化学消毒剂的作用机制\n（1）破坏病原生物的细胞壁、细胞膜：如表面活性剂可使革兰氏阴性菌的细胞壁解聚；酚\n类及醇类可导致微生物细胞膜结构紊乱并干扰其正常功能，使其小分子代谢物质溢出胞外。\n（2）引起细胞蛋白变性或凝固：如乙醇可引起菌体蛋白构型改变而扰乱多肽链的折叠方\n式，造成蛋白变性。\n表9-4 常用化学消毒剂、防腐剂的种类、特点与用途\n常用浓度\n作用特点\n类别\n名称\n醇类\n乙醇\n70%~75%\n杀菌力强，尤其对分枝杆菌有强 皮肤及物体表面消毒\n大迅速的杀灭作用，对芽孢无效\n3%~5%\n酚类\n石炭酸\n杀菌力强，对皮肤有刺激性\n甲酚\n3%~5%\n能杀灭细菌繁殖体，有特殊气味"
+  },
+  {
+   "page": 113,
+   "physicalPage": 129,
+   "text": "常用浓度\n类别\n名称\n作用特点\n用途\n10%\n烷化剂 甲醛\n可有效杀灭芽孢、病毒，破坏细菌 物品表面消毒，蒸气可用于\n空气消毒\n毒素；毒性强，有致癌作用\n戊二醛\n2%\n不耐热物品、精密器械如内\n对芽孢、病毒、真菌有快速强大的\n镜及疫源地的消毒\n杀灭作用；刺激性、毒性较低\n环氧乙烷\n高效广谱杀菌作用，不损害物品；\n器械、纺织品、塑料制品、皮\n50mg/L\n毛制品的消毒\n常温下呈气态，易燃易爆，有毒\n0.02%~0.05%\n术前洗手\n氯己定\n刺激性小，对人无毒副作用；抑\n（洗必泰）\n0.1%~0.02%\n腹腔、阴道、膀胱等内脏冲洗\n菌作用强，可杀灭细菌繁殖体\n表面活\n苯扎溴铵\n0.05%~0.1%\n对球菌、肠道杆菌有较强杀灭\n外科洗手及皮肤黏膜消毒；\n性剂\n（新洁尔灭）\n浸泡手术器械及食品生产\n作用，对芽孢及乙型肝炎病毒\n用具\n（HBV）无效，刺激性小，稳定\n金属器皿消毒\n0.05%~0.1%\n重金属 升汞\n杀菌作用强，对金属有腐蚀作用\n盐类\n硝酸银\n1%\n有腐蚀性\n新生儿滴眼，预防淋球菌感染\n红汞\n2%\n杀菌力弱，无刺激性\n皮肤黏膜及小创伤消毒\n氧化剂 高锰酸钾\n0.1%\n强氧化剂，能杀灭细菌、病毒、真\n皮肤黏膜消毒；蔬菜瓜果消\n毒除虫\n菌、原虫、吸虫囊蚴\n过氧乙酸\n0.2%~0.5%\n高效广谱杀菌剂，原液对皮肤、金\n塑料、玻璃制品及玩具消毒\n属有强烈腐蚀性\n碘酒\n2.5% 碘酒（酊）\n广谱、中效杀菌剂，有较强刺激性 皮肤消毒\n卤素类 漂白粉\n10%~20%\n有效氯易挥发，刺激性强\n饮水及地面、排泄物消毒\n氯胺\n0.2%~0.5%\n毒性小、刺激性低\n饮水、食具、器皿消毒\n甲紫（龙胆紫）\n染料\n2%~4%\n浅表创伤消毒\n有抑菌作用，对葡萄球菌作用强\n酸碱类 生石灰\n地面及排泄物消毒\n加水1:4或1:8 杀菌力强，腐蚀性大\n配成糊状\n（3）改变核酸结构、抑制核酸合成：部分醛类、染料和烷化剂通过影响核酸的生物合成和\n功能而发挥杀菌、抑菌作用。如甲醛可与生物细胞核酸碱基环上的氨基结合；环氧乙烷能使\n微生物核酸碱基环发生烷基化。\n3. 影响消毒与灭菌效果的因素 影响消毒灭菌效果的因素很多，应用时需予以考虑。\n（1）病原生物的种类、生活状态与数量：不同种类病原生物对各种消毒灭菌方法的敏感\n性不同，如寄生虫虫卵在70°C时30分钟可被杀死；细菌繁殖体、真菌在湿热80CC时 5~10\n分钟可被杀死；乙型肝炎病毒在85°C时60分钟才能杀灭。芽孢对理化因素的耐受力远大\n于繁殖体，炭疽杆菌繁殖体在80°C时只能耐受2~3分钟，但其芽孢在湿热120°时10分钟\n才能被杀灭。\n（（2） 消毒灭菌的方法、强度及作用时间：不同消毒灭菌方法对病原生物的作用也有差异，\n如干燥痰液中的结核分枝杆菌经70%乙醇溶液处理30秒即死亡，而在0.1% 苯扎溴铵溶液\n中可长时间存活。同一种消毒灭菌方法的不同强度可产生不同的效果，如甲型肝炎病毒在\n56°C时30分钟仍可存活，但在煮沸后1分钟即失去传染性；大多数消毒剂在高浓度时起杀\n菌作用，低浓度时则只有抑菌作用，但醇类例外，如70%~75%乙醇溶液消毒效果最好。同\n一种消毒灭菌方法，在一定条件作用下，时间越长，效果也越好。"
+  },
+  {
+   "page": 114,
+   "physicalPage": 130,
+   "text": "C 笔记栏\n（3）被消毒物品的性状：在消毒灭菌时，被处理物品的性质可影响灭菌效果，如煮沸消毒\n金属制品，15分钟即可达到消毒效果，而处理衣物则需30分钟。物品的体积过大、包装过严\n也会妨碍其内部的消毒。物品的表面状况对消毒灭菌效果亦有影响，如环氧乙烷 880mg/L、\n30°C时3分钟可完全杀灭布片上的细菌芽孢；但对玻璃上的细菌芽孢，同样条件处理4小时\n也达不到灭菌目的。\n（4）消毒环境：有机物如蛋白质可使得混于其中的微生物对理化消毒灭菌方法的抵抗力\n增强，环境中温度、湿度及pH可影响消毒灭菌的效果。如温度的升高可提高消毒剂的消毒\n能力，空气湿度可影响紫外线的消毒效果，醛类、季铵盐类表面活性剂在碱性环境中杀灭微\n生物效果较好，酚类和次氯酸盐类则在酸性条件下杀灭微生物的作用较强。\n第五节 生物安全\n生物安全指防范、处理病原生物对人体危害的综合措施。生物安全主要包括病原生物\n实验室安全及对突发性公共卫生事件的正确处理。生物安全所涉及的对象主要包括天然生\n物因子的危害性、转基因生物和生物技术所带来的潜在威胁。其中，由病原生物导致的安全\n问题，如生物武器、生物恐怖、重大传染病暴发流行等，是人类社会所面临的最重要和最紧迫\n的生物安全问题。\n一.病原生物实验室生物安全\n（一）病原生物危害程度\n1. 病原生物的危害程度分类 我国根据病原生物的传染性、感染后对个体或群体的危\n害程度，将其分为4类。\n第一类：能够引起人类或者动物非常严重疾病的微生物，以及我国尚未发现或者已经\n宣布消灭的微生物。\n第二类：能够引起人类或者动物严重疾病，比较容易直接或间接地在人与人、动物与\n人、动物与动物间传播的微生物。\n第三类：能够引起人类或者动物疾病，但一般情况下对人、动物或者环境不构成严重\n危害，传播风险有限，实验室感染后很少引起严重疾病，并且具备有效治疗和预防措施的微\n生物。\n第四类：在通常情况下不会引起人类或者动物疾病的微生物。\n第一类、第二类病原生物统称高致病性病原生物。我国《人间传染的病原微生物名录》\n（原卫生部2006年制定）中的病原生物种数及危害程度归属情况见表9-5。\n表9-5 人间传染的病原生物危害程度分类统计\n病原生物\n第一类\n第二类\n第三类\n29\n51\n80\n病毒\n10\n145\n细菌\n4\n55\n真菌\n5\n1\n朊粒\n2. 病原生物的危害级别 我国结合世界卫生组织（WHO）提出的标准，按致病生物因"
+  },
+  {
+   "page": 115,
+   "physicalPage": 131,
+   "text": "子对个体和群体危害程度进行分级，分为4级。\nI级（低个体危害，低群体危害）：不会导致健康工作者和动物致病的细菌、真菌、病毒和\n寄生虫等生物因子。\nI级（中等个体危害，有限群体危害）：能引起人或动物发病，但一般情况下对健康工作\n者、群体、家畜或环境不会引起严重危害的病原体。实验室感染不导致严重疾病，具备有效\n治疗和预防措施，并且传播风险有限。\n皿级（高个体危害，低群体危害）：能引起人或动物严重疾病，或造成严重经济损失，但通\n常不能因偶然接触而在个体间传播，或能用抗生素、抗寄生虫药洽疗的病原体。\nI级（高个体危害，高群体危害）：能引起人或动物非常严重的疾病，一般不能治愈，容易\n直接、间接或因偶然接触而在人与人、动物与人、人与动物、动物与动物之间传播的病原体。\n危害级别为危险性高低指标，其I~I分级对应的种类与危害程度分类的第四~第一\n类病原生物有较大重叠性（但不完全）。\n（二）生物安全防护实验室水平分级\n为保证研究人员不受实验因子的伤害，保护环境和公众的健康，保护实验因子不受外界\n因子的污染，建立科学、安全的研究传染病的平台——生物安全实验室是十分必要的。现行\n生物安全等级（biosafety level,BSL）4个等级实验室的基本标准见表9-6。\n表9-6 病原生物与生物安全实验室适用级别表\nBSL-1\nBSL-2\nBSL-3\n级别\n不需要\n不需要\n需要\n实验室隔离\n需要\n房间密闭消毒\n不需要\n不需要\n不需要\n不需要\n需要\n送风系统\nHEPA 排风系统\n不需要\n不需要\n需要\n室间互锁门\n不需要\n不需要\n需要\n缓冲间\n不需要\n不需要\n需要\n不需要\n需史\n污水处理\n不需要\n室内高压灭菌器\n不需要\n推荐\n不需要\n推荐\n需要\n出实验室高压灭菌器\n不需要\n双门高压灭菌器\n不需要\n不需要\n推荐\n不需要\n推荐\n需要\n生物安全柜\n人员安全监控条件\n不需要\n推荐\n不需要\n.生物安全管理的意义\n尽可能减少危及公众群体健康的紧急公共卫生事件的发生，特别是传染病的突发、蔓\n延和流行，必须建立和完善生物安全管理制度。其意义为：①保护公共卫生安全：加强生物\n安全管理可有效保护公共卫生安全，防止有关问题对国家的经济或政治稳定、人口结构稳定\n性等产生影响和冲击；②提高公民危机与保护意识：提高公民对公共卫生事件的反应能力，\n可减少人对突发紧急公共卫生事件的易感性；③杜绝非法生物战剂来源：加强生物国防，杜\n绝非法生物战剂人侵。"
+  },
+  {
+   "page": 116,
+   "physicalPage": 132,
+   "text": "C 笔记栏\n学习小结\n病原生物是危害人类健康的重要因素，根据细胞结构特性可分为非细胞型生物、\n原核细胞型生物和真核细胞型生物。病原体感染的形成主要与病原体、宿主和环境因\n素有关，感染的类型有隐性感染、潜伏性感染、显性感染和病原携带状态。病原生物的\n控制方法主要有物理法和化学法。\n人体在生存过程中与微生物间形成了难以分割的整体。人体正常微生物群的生\n理意义包括生物拮抗作用、营养作用、免疫作用、保健作用。微生态失调原因包括菌群\n更替、菌群易位和宿主免疫功能下降等。微生态失调是机会感染的重要原因。\n复习思考题\n1. 你对病原生物感染的形成是否有了新的认识？请简要说明。\n2. 人类控制病原生物的物理法有哪些？其原理是什么？\n扫一扫\n测一测"
+  }
+ ]
+}
