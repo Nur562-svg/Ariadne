@@ -12,9 +12,9 @@
   "chapters": [
     {
       "id": "ch01",
-      "title": "免疫学概述（第一章）与抗原（第二章）",
-      "physicalStart": 17,
-      "physicalEnd": 34,
+      "title": "第二章抗原",
+      "physicalStart": 26,
+      "physicalEnd": 33,
       "pageOffset": 16
     },
     {
@@ -50,6 +50,97 @@
       "title": "免疫病理（第七章）",
       "physicalStart": 94,
       "physicalEnd": 105,
+      "pageOffset": 16
+    },
+    {
+      "id": "ch08",
+      "title": "第八章免疫学应用",
+      "physicalStart": 106,
+      "physicalEnd": 117,
+      "pageOffset": 16
+    },
+    {
+      "id": "ch09",
+      "title": "第九章病原生物学导论",
+      "physicalStart": 118,
+      "physicalEnd": 132,
+      "pageOffset": 16
+    },
+    {
+      "id": "ch10",
+      "title": "第十章医学细菌",
+      "physicalStart": 133,
+      "physicalEnd": 156,
+      "pageOffset": 16
+    },
+    {
+      "id": "ch11",
+      "title": "第十一章常见致病细菌",
+      "physicalStart": 157,
+      "physicalEnd": 190,
+      "pageOffset": 16
+    },
+    {
+      "id": "ch12",
+      "title": "第十二章医学病毒",
+      "physicalStart": 191,
+      "physicalEnd": 202,
+      "pageOffset": 16
+    },
+    {
+      "id": "ch13",
+      "title": "第十三章常见致病病毒",
+      "physicalStart": 203,
+      "physicalEnd": 233,
+      "pageOffset": 16
+    },
+    {
+      "id": "ch14",
+      "title": "第十四章医学真菌",
+      "physicalStart": 234,
+      "physicalEnd": 242,
+      "pageOffset": 16
+    },
+    {
+      "id": "ch15",
+      "title": "第十五章常见致病真菌",
+      "physicalStart": 243,
+      "physicalEnd": 249,
+      "pageOffset": 16
+    },
+    {
+      "id": "ch16",
+      "title": "第十六章医学原虫",
+      "physicalStart": 250,
+      "physicalEnd": 254,
+      "pageOffset": 16
+    },
+    {
+      "id": "ch17",
+      "title": "第十七章常见致病原虫",
+      "physicalStart": 255,
+      "physicalEnd": 270,
+      "pageOffset": 16
+    },
+    {
+      "id": "ch18",
+      "title": "第十八章医学蠕虫",
+      "physicalStart": 271,
+      "physicalEnd": 276,
+      "pageOffset": 16
+    },
+    {
+      "id": "ch19",
+      "title": "第十九章常见致病蠕虫",
+      "physicalStart": 277,
+      "physicalEnd": 314,
+      "pageOffset": 16
+    },
+    {
+      "id": "ch20",
+      "title": "第二十章医学节肢动物",
+      "physicalStart": 315,
+      "physicalEnd": 340,
       "pageOffset": 16
     }
   ]
