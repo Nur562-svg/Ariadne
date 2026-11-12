@@ -22,13 +22,9 @@ export default function StudyEmptyMode({
   unknownHref,
   ungradedHref,
   cardHref,
-  pendingCount,
-  reviewHref,
   deskBackHref,
   deskBackLabel,
   ret,
-  rememberLeave,
-  leaveReturnTo,
   examinableWeak,
   darkCount,
   densityWeak,
@@ -131,35 +127,8 @@ export default function StudyEmptyMode({
             >
               回本卡 →
             </Link>
-            {/* T42 B：交叉进核点前写 leaveReturnTo（回本学习环），与 sticky CrossScope 同真。
-                T51 I：完成态同门禁——pendingCount===0 纯文「本卡暂无待核」；>0 保持链。 */}
-            {pendingCount > 0 ? (
-              <Link
-                href={reviewHref}
-                onClick={leaveReturnTo ? rememberLeave : undefined}
-                className="text-sm text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-              >
-                核本卡 →
-              </Link>
-            ) : (
-              <span className="text-sm text-muted" title="本卡暂无待核 cite">
-                本卡暂无待核
-              </span>
-            )}
           </>
-        ) : pendingCount > 0 ? (
-          <Link
-            href={reviewHref}
-            onClick={leaveReturnTo ? rememberLeave : undefined}
-            className="text-sm text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-          >
-            去核页 →
-          </Link>
-        ) : (
-          <span className="text-sm text-muted" title="当前范围没有待核 cite">
-            暂无待核
-          </span>
-        )}
+        ) : null}
         <Link href={deskBackHref} className="text-sm text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar">
           {deskBackLabel}
         </Link>

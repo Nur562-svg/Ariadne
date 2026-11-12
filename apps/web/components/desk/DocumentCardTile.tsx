@@ -3,7 +3,7 @@
 import Link from "next/link";
 import type { EntityCard } from "@/lib/entities";
 import CitePeek from "@/components/CitePeek";
-import { deskPageHref } from "@/lib/ocr-page";
+import { pageOpenHref, type ChapterByPage } from "@/lib/lesson-href";
 import { citeOcrMiss } from "@/lib/cite-ocr-quality";
 import { KIND_ZH } from "@/components/desk/document-pane-helpers";
 
@@ -18,6 +18,7 @@ export function CardCard({
   pendingCiteCount,
   pendingByPage,
   bookValidPages,
+  chapterByPage,
   pageTextByPage,
 }: {
   card: EntityCard;
@@ -43,6 +44,7 @@ export function CardCard({
    * 与「摘」浮层 CiteChip/「在书桌打开」的鬼页门禁（共享 helper）；练/核空池门禁不动。
    */
   bookValidPages?: number[];
+  chapterByPage?: ChapterByPage;
   /**
    * T54 H/I：该书 page→OCR 原文（DocumentPane 自 pages prop 派生，客户端纯计算）——
    * 主 cite 机检「OCR 未见」点名（citeOcrMiss 同真算法；缺文本不抬假阳）。
@@ -52,6 +54,10 @@ export function CardCard({
   /** 主 cite（卡级第一条有页引用）；无页则没有可 Peek 的定位，不渲染。 */
   const primaryCite = card.cites.find((x) => x.page != null);
   const primaryOcrMiss = citeOcrMiss(primaryCite, pageTextByPage);
+  const openPage =
+    primaryCite?.page != null
+      ? pageOpenHref(bookId, primaryCite.page, chapterByPage, bookValidPages)
+      : null;
   return (
     <div className="block h-full rounded-lg border border-line bg-card p-4 transition-shadow hover:shadow-md">
       <Link href={`/desk/card/${card.id}`} className="block no-underline focus-visible:outline-2 focus-visible:outline-cinnabar">
@@ -80,6 +86,7 @@ export function CardCard({
               deskBookId={bookId}
               cardId={card.id}
               bookValidPages={bookValidPages}
+              chapterByPage={chapterByPage}
               ocrMiss={primaryOcrMiss}
               pendingCiteCount={pendingCiteCount}
               pendingPageCount={
@@ -93,9 +100,9 @@ export function CardCard({
               T53 D：改走共享 deskPageHref——鬼页（该书 OCR 表已装配且不含）降纯文「本页无 OCR」，
               与 EntityCardDetail 对页（T52）同真；有 OCR / 未装配保持链。 */}
           {primaryCite?.page != null && bookId ? (
-            deskPageHref(bookId, primaryCite.page, bookValidPages) ? (
+            openPage ? (
               <Link
-                href={`/desk?book=${encodeURIComponent(bookId)}&page=${primaryCite.page}`}
+                href={openPage}
                 className="text-xs text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
               >
                 对页 →
@@ -123,26 +130,6 @@ export function CardCard({
               </Link>
             ) : (
               <span className="text-xs text-muted">暂无原子</span>
-            )
-          ) : null}
-          {/* T34 A：练核对称——「核」次级 muted（与本页卡轨轨卡「核」同族，非第二颗实心朱红）；
-              与「练」同点前写 return。T35 A：显式 mode=open。
-              T48 A：pending 空池门禁（对齐 CardHubReturnLinks「本卡暂无待核 cite」）——
-              pendingCiteCount===0 降 muted 纯文「暂无待核」，不可点 /review?card=&mode=open；
-              >0 保持链 + rememberReturn。缺省当 0，不假装有待核。 */}
-          {bookId ? (
-            (pendingCiteCount ?? 0) > 0 ? (
-              <Link
-                href={`/review?card=${encodeURIComponent(card.id)}&book=${encodeURIComponent(bookId)}&mode=open`}
-                onClick={rememberReturn}
-                className="text-xs text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-              >
-                核 →
-              </Link>
-            ) : (
-              <span className="text-xs text-muted" title="本卡暂无待核 cite">
-                暂无待核
-              </span>
             )
           ) : null}
         </span>

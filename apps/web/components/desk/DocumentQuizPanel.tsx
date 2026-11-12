@@ -118,19 +118,6 @@ export default function QuizPanel({
         {/* T51 G：「去核页」空池门禁——items（= stripItems，与 reviewHref 同章/页池）===0 降
             muted 纯文「暂无待核」不可点；>0 保持链 + rememberReturn。练侧 atomCount===0 放宽链
             （T45 A）语义不动；内嵌 Strip 条末已由 T51 E 组件级接线。 */}
-        {items.length > 0 ? (
-          <Link
-            href={reviewHref}
-            onClick={rememberReturn}
-            className="text-sm text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-          >
-            去核页 →
-          </Link>
-        ) : (
-          <span className="text-sm text-muted" title="当前范围没有待核 cite">
-            暂无待核
-          </span>
-        )}
       </div>
     </section>
   );

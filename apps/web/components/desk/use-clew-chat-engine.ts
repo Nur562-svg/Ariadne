@@ -408,9 +408,6 @@ export function useClewChatEngine(
       (clew.progressAtoms?.length ?? 0) > 0
         ? { label: "去学习环 →", href: hrefs.studyHref, returnTo }
         : { label: "暂无原子", plain: true },
-      (clew.progressItems?.length ?? 0) > 0
-        ? { label: "去核页 →", href: hrefs.reviewHref, returnTo }
-        : { label: "暂无待核", plain: true },
     );
     const ctx = pickSuggestContext(clew);
     setMessages((prev) => [

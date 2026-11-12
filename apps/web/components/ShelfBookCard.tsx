@@ -12,6 +12,7 @@ import LocalProgressStrip from "@/components/LocalProgressStrip";
 import ShelfBookContinuity, { ShelfBookFooterLinks } from "@/components/ShelfBookContinuity";
 import ShelfBookSignalBadges from "@/components/ShelfBookSignalBadges";
 import { withQsMode } from "@/lib/qs-mode";
+import type { ChapterByPage } from "@/lib/lesson-href";
 
 /**
  * T97 desk-library-shelf-split-01：书架单书卡——自 app/(desk)/page.tsx :262–465 books.map 体
@@ -28,9 +29,11 @@ export default function ShelfBookCard({
   parseCoverage,
   extractPage,
   density,
+  chapterByPage,
 }: {
   book: BookConfig;
   validPages: number[] | undefined;
+  chapterByPage?: ChapterByPage;
   pools: BookPools;
   quality: CiteQuality | null;
   parseCoverage: ShelfBookParseSignal;
@@ -89,6 +92,7 @@ export default function ShelfBookCard({
           <ShelfBookContinuity
             bookId={b.id}
             validPages={validPages}
+            chapterByPage={chapterByPage}
             pageAtomByPage={pools.pageAtomByPage}
             pagePendingByPage={pools.pagePendingByPage}
           />
@@ -134,7 +138,7 @@ export default function ShelfBookCard({
         scopeLabel="本书"
         studyHref={studyHref}
         reviewHref={reviewHref}
-        returnTo={{ href: "/", label: `书架《${b.title}》` }}
+        returnTo={{ href: "/library", label: `书架《${b.title}》` }}
         studyModeHrefs={{
           all: withQsMode(studyHref, "all"),
           unknown: withQsMode(studyHref, "unknown"),
@@ -160,6 +164,7 @@ export default function ShelfBookCard({
         <ShelfBookFooterLinks
           bookId={b.id}
           validPages={validPages}
+          chapterByPage={chapterByPage}
           title={b.title}
           atomCount={pools.atomCount}
           pendingCount={pools.pendingCount}

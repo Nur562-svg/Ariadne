@@ -1,7 +1,6 @@
 import Link from "next/link";
 import type { StudyPageScope } from "@/lib/study-page-scope";
 import ReturnNav from "@/components/desk/ReturnNav";
-import CrossScopeReturnLink from "@/components/desk/CrossScopeReturnLink";
 
 /**
  * T98 desk-study-page-split-01：/study 空态正文——自 app/(desk)/study/page.tsx StudyBody
@@ -19,14 +18,11 @@ export default function StudyPageEmpty({ scope }: { scope: StudyPageScope }) {
     orphanStudy,
     cardOutOfRange,
     scopeBook,
-    heyeItems,
     qs,
     cardHref,
-    reviewHref,
     deskHref,
     deskPageHint,
     scopeBookValidPages,
-    studyReturnTo,
     pageOwner,
     pageExam,
   } = scope;
@@ -99,24 +95,6 @@ export default function StudyPageEmpty({ scope }: { scope: StudyPageScope }) {
             >
               回本卡 →
             </Link>
-            {/* T42 B：Server 页不能挂 onClick——「核本卡」换 CrossScopeReturnLink 岛，
-                点前 saveReturn（returnTo=studyReturnTo，与页头 Strip/sticky 交叉同一份）；
-                className 对齐相邻「回本卡」次级 text-sm 链。
-                T51 I：空原子分支同门禁——heyeItems（= reviewHref 同族 card/page 池）
-                ===0 → 宿主三元降纯文「本卡暂无待核」，不走岛（纯文无 href 不写 return）。 */}
-            {heyeItems.length > 0 ? (
-              <CrossScopeReturnLink
-                href={reviewHref}
-                returnTo={studyReturnTo}
-                className="text-sm text-muted no-underline hover:text-cinnabar"
-              >
-                核本卡 →
-              </CrossScopeReturnLink>
-            ) : (
-              <span className="text-sm text-muted" title="本卡暂无待核 cite">
-                本卡暂无待核
-              </span>
-            )}
           </>
         ) : null}
         {/* T27 C：本页空 → 主 CTA 优先放宽（清 page 留 chapter/book，一颗实心）；
@@ -151,6 +129,7 @@ export default function StudyPageEmpty({ scope }: { scope: StudyPageScope }) {
           pageHint={deskPageHint}
           deskHref={deskHref}
           validPages={scopeBookValidPages}
+          chapterByPage={scope.chapterByPage}
           showReturn
         />
       </div>

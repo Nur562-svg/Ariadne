@@ -26,13 +26,9 @@ export default function StudyEmptyPool({
   ungradedHref,
   widenPageHref,
   cardHref,
-  pendingCount,
-  reviewHref,
   deskBackHref,
   deskBackLabel,
   ret,
-  rememberLeave,
-  leaveReturnTo,
   examinableWeak,
   darkCount,
   densityWeak,
@@ -133,36 +129,8 @@ export default function StudyEmptyPool({
             >
               回本卡 →
             </Link>
-            {/* T42 B：交叉进核点前写 leaveReturnTo（回本学习环），与 sticky CrossScope 同真。
-                T51 I：pendingCount（父传对侧真池，缺省 0）===0 降纯文「本卡暂无待核」；
-                >0 保持链 + leaveReturnTo。 */}
-            {pendingCount > 0 ? (
-              <Link
-                href={reviewHref}
-                onClick={leaveReturnTo ? rememberLeave : undefined}
-                className="text-sm text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-              >
-                核本卡 →
-              </Link>
-            ) : (
-              <span className="text-sm text-muted" title="本卡暂无待核 cite">
-                本卡暂无待核
-              </span>
-            )}
           </>
-        ) : pendingCount > 0 ? (
-          <Link
-            href={reviewHref}
-            onClick={leaveReturnTo ? rememberLeave : undefined}
-            className="text-sm text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-          >
-            去核页 →
-          </Link>
-        ) : (
-          <span className="text-sm text-muted" title="当前范围没有待核 cite">
-            暂无待核
-          </span>
-        )}
+        ) : null}
         <Link href={deskBackHref} className="text-sm text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar">
           {deskBackLabel}
         </Link>

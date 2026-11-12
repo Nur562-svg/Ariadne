@@ -14,11 +14,9 @@ import { saveReturn } from "@/lib/return-stack";
  */
 export default function CardHubReturnLinks({
   studyHref,
-  reviewHref,
   cardId,
   cardName,
   atomCount,
-  pendingCiteCount,
   deskBookId,
   returnTo,
 }: {
@@ -57,19 +55,6 @@ export default function CardHubReturnLinks({
         <span className="rounded-md border border-dashed border-line px-4 py-2 text-sm text-muted">
           本卡无知识原子，暂不可练
         </span>
-      )}
-      {pendingCiteCount === 0 ? (
-        <span className="rounded-md border border-dashed border-line px-4 py-2 text-sm text-muted">
-          本卡暂无待核 cite
-        </span>
-      ) : (
-        <Link
-          href={reviewHref}
-          onClick={remember ? rememberCardReturn : undefined}
-          className="rounded-md border border-line px-4 py-2 text-sm text-foreground no-underline transition-colors hover:border-cinnabar hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar motion-reduce:transition-none"
-        >
-          核本卡 cite{pendingCiteCount != null && pendingCiteCount > 0 ? ` · ${pendingCiteCount}` : ""}
-        </Link>
       )}
     </>
   );

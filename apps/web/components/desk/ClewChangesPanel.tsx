@@ -20,7 +20,6 @@ export function ChangesPanel({
   since,
   clew,
   studyHref,
-  reviewHref,
   rememberReturn,
 }: {
   since: number;
@@ -46,7 +45,6 @@ export function ChangesPanel({
    * rememberReturn。只门禁 CTA，不动 T43 筛选芯片 /「还有 N」截断 / 本轮标记模型。
    */
   const atomN = clew.progressAtoms?.length ?? 0;
-  const pendingN = clew.progressItems?.length ?? 0;
   for (const [key, g] of Object.entries(grades)) {
     if (typeof g?.t !== "number" || g.t < since) continue;
     // T33 B：`${cardId}/${atomId}` 取首段 cardId（fail-closed：无斜杠/空段 → 无链纯文行）。
@@ -107,13 +105,7 @@ export function ChangesPanel({
       }
       return links;
     }
-    const mode = a.mark === "checked" || a.mark === "doubt" ? a.mark : "open";
     return [
-      {
-        label: a.page != null ? "核该页 →" : "核该卡 →",
-        href: `/review?${cardQ}${a.page != null ? `&page=${a.page}` : ""}${bookQ}&mode=${mode}`,
-        remember: true,
-      },
       { label: "开卡 →", href: `/desk/card/${encodeURIComponent(a.cardId)}`, remember: true },
     ];
   }
@@ -201,7 +193,7 @@ export function ChangesPanel({
 
       {acts.length === 0 ? (
         <div className="mt-6 border-l-2 border-cinnabar/40 pl-4 text-sm leading-7 text-foreground/90">
-          本轮还没有本机标记——去学习环自评或核页对页后回到这里。
+          本轮还没有本机标记——去学习环自评后回到这里。
           <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs">
             {atomN > 0 ? (
               <Link
@@ -214,19 +206,6 @@ export function ChangesPanel({
             ) : (
               <span className="text-muted" title="当前范围没有可练原子">
                 暂无原子
-              </span>
-            )}
-            {pendingN > 0 ? (
-              <Link
-                href={reviewHref}
-                onClick={rememberReturn}
-                className="text-cinnabar no-underline hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-cinnabar"
-              >
-                去核页对页 →
-              </Link>
-            ) : (
-              <span className="text-muted" title="当前范围没有待核 cite">
-                暂无待核
               </span>
             )}
           </p>
@@ -256,19 +235,7 @@ export function ChangesPanel({
                   暂无原子
                 </span>
               )
-            ) : pendingN > 0 ? (
-              <Link
-                href={reviewHref}
-                onClick={rememberReturn}
-                className="text-cinnabar no-underline hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-cinnabar"
-              >
-                去核页对页 →
-              </Link>
-            ) : (
-              <span className="text-muted" title="当前范围没有待核 cite">
-                暂无待核
-              </span>
-            )}
+            ) : null}
           </p>
         </div>
       ) : (

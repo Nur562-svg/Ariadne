@@ -11,10 +11,11 @@ import {
   type LastOpened,
 } from "@/lib/last-opened";
 import { saveReturn } from "@/lib/return-stack";
+import { readingHrefForPrintedPage, type ChapterByPage } from "@/lib/lesson-href";
 import {
   IconDesk,
+  IconHome,
   IconLayers,
-  IconReview,
   IconShelf,
   IconStudy,
   IconUpload,
@@ -39,10 +40,10 @@ export type SidebarBook = {
 };
 
 const PRIMARY = [
-  { href: "/desk", label: "书桌", hint: "实体卡 · 章页", icon: IconDesk },
+  { href: "/", label: "首页", hint: "公告 · 教材", icon: IconHome },
+  { href: "/desk", label: "书桌", hint: "选书 · 选章", icon: IconDesk },
   { href: "/study", label: "学习", hint: "本机自评 · 不熟再练", icon: IconStudy },
-  { href: "/review", label: "复习", hint: "核页 · 本机对页", icon: IconReview },
-  { href: "/", label: "书架", hint: "书库", icon: IconShelf },
+  { href: "/library", label: "书架", hint: "书库", icon: IconShelf },
 ] as const;
 
 const SECONDARY = [
@@ -56,19 +57,22 @@ function isActive(pathname: string, href: string) {
 }
 
 /**
- * desk-v4 左栏（~248）：书桌 / 学习 / 复习 / 书架 主导航 + 次级入口 + 在读书目。
- * 朱砂只做当前行强调；「学习」是本机自评环（desk-study-01，全部｜未评｜不熟再练），
- * 「复习」是核页本机对页（desk-heye-01）——两者都不是 FSRS，禁止再写假 Due 角标 / 到期暗示。
+ * desk-v4 左栏（~248）：书桌 / 学习 / 书架 主导航 + 次级入口 + 在读书目。
+ * 朱砂只做当前行强调；「学习」是本机自评环（desk-study-01，全部｜未评｜不熟再练）。
+ * 核页不再作为入口。禁止再写假 Due 角标 / 到期暗示。
  * T21（desk-library-shelf-continuity）：在读书目不再死取 books[0]，
  * 客户端据 last-opened 选「在读」书（失效回落首本/空库），书名可点进书桌，并给学习/核次级链（?book=）。
  */
 export default function Sidebar({
   books,
   bookValidPages,
+  chapterByBook,
 }: {
   books?: SidebarBook[];
   /** T31 C：bookId → 已解析印刷页[]（服务端 loadBookValidPages 装配）——读侧幽灵页消毒。 */
   bookValidPages?: Record<string, number[]>;
+  /** bookId → 印刷页 → 已解析章。换书带页时，对得上的去课文。 */
+  chapterByBook?: Record<string, ChapterByPage>;
 }) {
   const pathname = usePathname();
   const [current, setCurrent] = useState<SidebarBook | undefined>(books?.[0]);
@@ -108,10 +112,17 @@ export default function Sidebar({
   function rememberDeskReturn() {
     if (!current) return;
     const bookQ = `book=${encodeURIComponent(current.id)}`;
+    const lesson =
+      currentEntry?.page != null
+        ? readingHrefForPrintedPage(current.id, currentEntry.page, chapterByBook?.[current.id])
+        : null;
     saveReturn({
-      href:
-        currentEntry?.page != null ? `/desk?${bookQ}&page=${currentEntry.page}` : `/desk?${bookQ}`,
-      label: currentEntry?.page != null ? `书桌 p.${currentEntry.page}` : `书桌《${current.title}》`,
+      href: lesson ?? (currentEntry?.page != null ? `/desk?${bookQ}&page=${currentEntry.page}` : `/desk?${bookQ}`),
+      label: lesson
+        ? `课文 p.${currentEntry?.page}`
+        : currentEntry?.page != null
+          ? `书桌 p.${currentEntry.page}`
+          : `书桌《${current.title}》`,
       at: Date.now(),
     });
   }
@@ -127,10 +138,6 @@ export default function Sidebar({
     currentEntry?.page != null
       ? (current?.pageAtomByPage?.[currentEntry.page] ?? 0)
       : (current?.atomCount ?? 0);
-  const reviewPool =
-    currentEntry?.page != null
-      ? (current?.pagePendingByPage?.[currentEntry.page] ?? 0)
-      : (current?.pendingCount ?? 0);
 
   return (
     <aside className="flex h-full min-h-0 w-[248px] shrink-0 flex-col border-r border-line bg-card">
@@ -251,28 +258,6 @@ export default function Sidebar({
                   {currentEntry?.page != null ? "本页暂无原子" : "暂无原子"}
                 </span>
               )}
-              {reviewPool > 0 ? (
-                <Link
-                  href={`/review?book=${encodeURIComponent(current.id)}${
-                    currentEntry?.page != null ? `&page=${currentEntry.page}` : ""
-                  }&mode=open`}
-                  onClick={rememberDeskReturn}
-                  className="inline-flex min-h-7 items-center rounded-md px-2.5 py-1 text-muted no-underline hover:bg-background hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-                >
-                  核页 →
-                </Link>
-              ) : (
-                <span
-                  className="inline-flex min-h-7 items-center rounded-md px-2.5 py-1 text-muted"
-                  title={
-                    currentEntry?.page != null
-                      ? "本印刷页暂无待核 cite"
-                      : "这本书还没有待核 cite"
-                  }
-                >
-                  {currentEntry?.page != null ? "本页暂无待核" : "暂无待核"}
-                </span>
-              )}
             </p>
             {/* T22 D：多书换书入口（薄 disclosure，非书单墙）；换书保留被换下书的停留页（读最近栈 deskHref/page）。 */}
             {books && books.length >= 2 ? (
@@ -285,10 +270,15 @@ export default function Sidebar({
                     .filter((b) => b.id !== current.id)
                     .map((b) => {
                       const entry = recent.find((e) => e.bookId === b.id);
-                      const href =
+                      const lesson =
                         entry?.page != null
+                          ? readingHrefForPrintedPage(b.id, entry.page, chapterByBook?.[b.id])
+                          : null;
+                      const href =
+                        lesson ??
+                        (entry?.page != null
                           ? `/desk?book=${encodeURIComponent(b.id)}&page=${entry.page}`
-                          : entry?.deskHref || `/desk?book=${encodeURIComponent(b.id)}`;
+                          : entry?.deskHref || `/desk?book=${encodeURIComponent(b.id)}`);
                       return (
                         <li key={b.id}>
                           <Link

@@ -26,7 +26,6 @@ export default function OverviewPanel({
   chapters,
   cards,
   pages,
-  pendingByCard,
   onOpenChapter,
   rememberReturn,
 }: {
@@ -75,7 +74,6 @@ export default function OverviewPanel({
           /* T48 F：章内原子总数 / 章内待核数（pendingByCard 对该章卡求和，与瓷砖/轨同表）——
              练/核章行各自按真池门禁，不再凭 cardCount>0 就装两条都能进。 */
           const chAtoms = chCards.reduce((n, k) => n + k.atoms.length, 0);
-          const chPending = chCards.reduce((n, k) => n + (pendingByCard?.[k.id] ?? 0), 0);
           /* T58 H：章级抽出页覆盖（scoreExtractPageCoverage 与 pnpm page-check 同真）——
              提升**一次计算**两处消费：T57 暗徽（F）+ 练本章 title 旁挂（H）。无卡/无页章
              null（未检不装暗假 0）。 */
@@ -164,19 +162,6 @@ export default function OverviewPanel({
                     ) : (
                       <span className="text-muted" title="本章实体卡均未萃取出知识原子">
                         本章暂无原子
-                      </span>
-                    )}
-                    {chPending > 0 ? (
-                      <Link
-                        href={`/review?book=${encodeURIComponent(book.id)}&chapter=${encodeURIComponent(c.id)}&mode=open`}
-                        onClick={rememberReturn}
-                        className="text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-                      >
-                        核本章 →
-                      </Link>
-                    ) : (
-                      <span className="text-muted" title="本章暂无待核 cite">
-                        本章暂无待核
                       </span>
                     )}
                   </span>

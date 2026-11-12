@@ -8,22 +8,9 @@ import {
   loadChapters,
 } from "@/lib/entities";
 import { collectCiteQueue } from "@/lib/heye";
-import { cardsCitingPage } from "@/lib/entities-query";
-import { firstPagedCitePage } from "@/lib/entity-card-detail-model";
-import {
-  mergeOcrHardBreaks,
-  defaultActiveField,
-  type SourcePage,
-  type CitingCardRow,
-  type FieldCiteLite,
-} from "@/lib/entity-card-source-model";
 import { EntityCardDetail } from "@/components/EntityCardDetail";
 import DeskSurfaceBridge from "@/components/desk/DeskSurfaceBridge";
-import {
-  CardSourceProvider,
-  CardSourceConnector,
-} from "@/components/EntityCardSourceLink";
-import EntityCardSourcePane from "@/components/EntityCardSourcePane";
+import { chapterByPrintedPage } from "@/lib/lesson-chapter";
 
 export const dynamic = "force-dynamic";
 
@@ -77,53 +64,6 @@ export default async function DeskCardPage({
     ? `/review?card=${encodeURIComponent(card.id)}&book=${encodeURIComponent(book.id)}&mode=open`
     : `/review?card=${encodeURIComponent(card.id)}&mode=open`;
 
-  const chapterPages = card.chapterId
-    ? loadChapterPages(card.chapterId).filter((p) => p.page != null)
-    : [];
-  const seenPages = new Set<number>();
-  const pages: SourcePage[] = [];
-  for (const p of chapterPages) {
-    const pageNum = p.page as number;
-    if (!seenPages.has(pageNum)) {
-      seenPages.add(pageNum);
-      pages.push({
-        page: pageNum,
-        physicalPage: p.physicalPage,
-        paras: mergeOcrHardBreaks(p.text),
-      });
-    }
-  }
-  pages.sort((a, b) => a.page - b.page);
-
-  const citingByPage: Record<number, CitingCardRow[]> = {};
-  if (book && pages.length > 0) {
-    for (const p of pages) {
-      const citingCards = cardsCitingPage(p.page, { bookId: book.id });
-      citingByPage[p.page] = citingCards
-        .filter((c) => c.chapterId === card.chapterId)
-        .map((c) => ({
-          cardId: c.cardId,
-          nameZh: c.nameZh,
-          hitCount: c.hits.length,
-        }));
-    }
-  }
-
-  const fieldCites: (FieldCiteLite | null)[] = card.fields.map((f) =>
-    f.cite ? { page: f.cite.page ?? null, quote: f.cite.quote } : null,
-  );
-  const pageNums = pages.map((p) => p.page);
-  const pageSet = new Set(pageNums);
-  const initialField = defaultActiveField(fieldCites, pageSet);
-  const firstCitePage = firstPagedCitePage(card);
-  const initialPage =
-    initialField != null && fieldCites[initialField]?.page != null
-      ? (fieldCites[initialField]!.page as number)
-      : firstCitePage != null && pageSet.has(firstCitePage)
-      ? firstCitePage
-      : (pages[0]?.page ?? 0);
-
-  const twoCol = !!book && pages.length > 0;
   const validPages = book ? loadBookValidPages()[book.id] : undefined;
   const openDeskReturnTo = {
     href: `/desk/card/${encodeURIComponent(card.id)}`,
@@ -166,6 +106,7 @@ export default async function DeskCardPage({
       /* T52 H/I：该书已解析印刷页表——三处「对页」+「在书桌打开本页」OCR 有效性门禁；
          无书语境不传（缺省不门禁，保持链）。 */
       bookValidPages={validPages}
+      chapterByPage={book ? chapterByPrintedPage(book.id) : undefined}
       /* T54 F/I：该书 page→OCR 原文（按书章逐章取，无跨书页码串扰）——卡详诚实条
          「OCR 未见 N」+ 字段/原子/页脚 per-cite 机检（server 侧 quoteInOcr 同真）。 */
       pageTextByPage={
@@ -180,48 +121,13 @@ export default async function DeskCardPage({
           : undefined
       }
       openDeskReturnTo={openDeskReturnTo}
-      foldHonesty={twoCol}
     />
   );
 
-  if (!twoCol) {
-    return (
-      <div className="mx-auto w-full max-w-3xl px-8 py-10">
-        {bridge}
-        {detail}
-      </div>
-    );
-  }
-
   return (
-    <CardSourceProvider
-      fieldCites={fieldCites}
-      pages={pageNums}
-      initialPage={initialPage}
-      initialField={initialField}
-    >
-      <div className="mx-auto w-full max-w-3xl min-[1248px]:grid min-[1248px]:max-w-[1200px] min-[1248px]:in-data-[clew=folded]:grid-cols-[520px_minmax(0,1fr)] min-[1248px]:in-data-[clew=open]:grid-cols-[44px_minmax(0,1fr)]">
-        <aside
-          aria-label="章页原文"
-          className="hidden min-[1248px]:sticky min-[1248px]:top-0 min-[1248px]:block min-[1248px]:h-[calc(100dvh-2.5rem)] min-[1248px]:self-start"
-        >
-          <EntityCardSourcePane
-            pages={pages}
-            citingByPage={citingByPage}
-            currentCardId={card.id}
-            currentCardName={card.name_zh}
-            bookId={book.id}
-            validPages={validPages}
-            chapterId={card.chapterId as string}
-            openDeskReturnTo={openDeskReturnTo}
-          />
-        </aside>
-        <div className="min-w-0 px-8 py-10 min-[1248px]:py-8 min-[1248px]:pl-7">
-          {bridge}
-          {detail}
-        </div>
-      </div>
-      <CardSourceConnector />
-    </CardSourceProvider>
+    <div className="mx-auto w-full max-w-3xl px-8 py-10">
+      {bridge}
+      {detail}
+    </div>
   );
 }

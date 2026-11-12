@@ -10,6 +10,7 @@ import {
   type LastOpened,
 } from "@/lib/last-opened";
 import { saveReturn } from "@/lib/return-stack";
+import { readingHrefForPrintedPage, type ChapterByPage } from "@/lib/lesson-href";
 import type { BookPools } from "@/lib/book-pools";
 
 /**
@@ -33,11 +34,14 @@ import type { BookPools } from "@/lib/book-pools";
 export default function LibraryContinuity({
   books,
   bookValidPages,
+  chapterByBook,
   poolsByBook,
 }: {
   books: { id: string; title: string }[];
   /** T31 C：bookId → 已解析印刷页[]（服务端装配）——读侧幽灵页消毒。 */
   bookValidPages?: Record<string, number[]>;
+  /** bookId → 印刷页 → 已解析章。停留页对得上时，继续上次打开课文。 */
+  chapterByBook?: Record<string, ChapterByPage>;
   /** T50 C：bookId → 书级练核池 ± 页级 map（服务端 collectBookPools 装配，与书架续开/
       footer 同族单一口径）；按 last.page 选页级否则书级，缺省/缺 key 当 0 · fail-closed。 */
   poolsByBook?: Record<string, BookPools>;
@@ -80,7 +84,11 @@ export default function LibraryContinuity({
   const book = last ? books.find((b) => b.id === last.bookId) : undefined;
   if (!last || !book) return null;
 
-  const href = last.deskHref || `/desk?book=${encodeURIComponent(book.id)}`;
+  const lessonHref =
+    last.page != null
+      ? readingHrefForPrintedPage(book.id, last.page, chapterByBook?.[book.id])
+      : null;
+  const href = lessonHref || last.deskHref || `/desk?book=${encodeURIComponent(book.id)}`;
   /** T47 E：续开与书架 CTA 同真 OCR——该书 0 已解析印刷页 → 续开主链降级点名「尚无 OCR」+ 次级 /ingest；
       仍可进桌看概览/卡（href 不变）；>0 保持朱红。 */
   const ocrPages = bookValidPages?.[book.id]?.length ?? 0;
@@ -93,10 +101,15 @@ export default function LibraryContinuity({
   const rememberContinueReturn = () => {
     saveReturn({
       href:
-        last.page != null
+        lessonHref ??
+        (last.page != null
           ? `/desk?book=${encodeURIComponent(book.id)}&page=${last.page}`
-          : href,
-      label: last.page != null ? `书桌 p.${last.page}` : `书桌《${book.title}》`,
+          : href),
+      label: lessonHref
+        ? `课文 p.${last.page}`
+        : last.page != null
+          ? `书桌 p.${last.page}`
+          : `书桌《${book.title}》`,
       at: Date.now(),
     });
   };
@@ -105,8 +118,6 @@ export default function LibraryContinuity({
   const pools = poolsByBook?.[book.id];
   const atomPool =
     last.page != null ? (pools?.pageAtomByPage?.[last.page] ?? 0) : (pools?.atomCount ?? 0);
-  const pendingPool =
-    last.page != null ? (pools?.pagePendingByPage?.[last.page] ?? 0) : (pools?.pendingCount ?? 0);
 
   return (
     <div className="mt-8 rounded-lg border border-line bg-card px-5 py-4">
@@ -156,24 +167,6 @@ export default function LibraryContinuity({
             }
           >
             {last.page != null ? "本页暂无原子" : "暂无原子"}
-          </span>
-        )}
-        {pendingPool > 0 ? (
-          <Link
-            href={`/review?book=${encodeURIComponent(book.id)}${
-              last.page != null ? `&page=${last.page}` : ""
-            }&mode=open`}
-            onClick={rememberContinueReturn}
-            className="text-sm text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-          >
-            核页 →
-          </Link>
-        ) : (
-          <span
-            className="text-sm text-muted"
-            title={last.page != null ? "本印刷页暂无待核 cite" : "这本书还没有待核 cite"}
-          >
-            {last.page != null ? "本页暂无待核" : "暂无待核"}
           </span>
         )}
       </div>

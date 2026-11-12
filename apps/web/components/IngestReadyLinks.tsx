@@ -23,7 +23,6 @@ export default function IngestReadyLinks({
   bookId,
   ocrPageCount,
   atomCount,
-  pendingCount,
   darkCount,
   shallowCount,
 }: {
@@ -111,19 +110,6 @@ export default function IngestReadyLinks({
           抽出密度偏稀 · 浅{shallowCount}
         </span>
       ) : null}
-      {(pendingCount ?? 0) > 0 ? (
-        <Link
-          href={`/review?book=${bookQ}&mode=open`}
-          onClick={rememberUploadReturn}
-          className="text-sm text-cinnabar no-underline hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-cinnabar"
-        >
-          核页 →
-        </Link>
-      ) : (
-        <span className="text-sm text-muted" title="这本书还没有待核 cite">
-          暂无待核
-        </span>
-      )}
     </span>
   );
 }

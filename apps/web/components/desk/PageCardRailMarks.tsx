@@ -57,8 +57,6 @@ export default function PageCardRailMarks({
   const cardQ = `card=${encodeURIComponent(cardId)}`;
   const studyHref = (mode: "all" | "unknown" | "ungraded") =>
     bookId ? `/study?${cardQ}&book=${encodeURIComponent(bookId)}&mode=${mode}` : null;
-  const reviewHref = (mode: "checked" | "doubt") =>
-    bookId ? `/review?${cardQ}&book=${encodeURIComponent(bookId)}&mode=${mode}` : null;
 
   /**
    * 分段计数：N>0 且有 href → 可点（同色数字 + hover 下划线，muted 不抢主链）；
@@ -108,9 +106,9 @@ export default function PageCardRailMarks({
       核{" "}
       {hasHeye ? (
         <>
-          {seg(checked, "已对", reviewHref("checked"), "ok")}
+          {seg(checked, "已对", null, "ok")}
           <span className="text-status-warn"> · </span>
-          {seg(doubt, "存疑", reviewHref("doubt"), "warn")}
+          {seg(doubt, "存疑", null, "warn")}
         </>
       ) : (
         "—"

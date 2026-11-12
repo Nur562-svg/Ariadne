@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { collectStudyAtoms, loadAllChapterPages, loadBooks } from "@/lib/entities";
-import { collectCiteQueue } from "@/lib/heye";
-
+import { chapterByPrintedPage } from "@/lib/lesson-chapter";
+import { readingHrefForPrintedPage } from "@/lib/lesson-href";
 /**
  * citation 跳页的落点：展示该印刷页的 OCR 原文（main 栏阅读序），
  * 高亮 ?q= 传入的引文片段。Nuradil 也可按 physicalPage 在 PDF 里核对。
@@ -47,11 +47,15 @@ async function ViewerBody({
    * T52 G：已解析到真页（pg 存在 = 该页在 OCR 内）→「← 书桌」带 &page= 精确定位章页；
    * 推不出书或未解析页回落书级 / 书架（缺页琥珀分支不受影响，不假编页）。
    */
-  const deskHref = deskBook
-    ? pg
-      ? `/desk?book=${encodeURIComponent(deskBook.id)}&page=${pageNo}`
-      : `/desk?book=${encodeURIComponent(deskBook.id)}`
-    : "/desk";
+  const lessonHref =
+    deskBook && pg ? readingHrefForPrintedPage(deskBook.id, pageNo, chapterByPrintedPage(deskBook.id)) : null;
+  const deskHref =
+    lessonHref ??
+    (deskBook
+      ? pg
+        ? `/desk?book=${encodeURIComponent(deskBook.id)}&page=${pageNo}`
+        : `/desk?book=${encodeURIComponent(deskBook.id)}`
+      : "/desk");
   /**
    * T52 G：次级「练本页 / 核本页」——页级真池（collectStudyAtoms / collectCiteQueue 带
    * book+page，与书桌本页 Strip 同池）；N=0 纯文不进空环，>0 muted 链 + 默认档
@@ -59,13 +63,11 @@ async function ViewerBody({
    */
   const pageAtomCount =
     deskBook && pg ? collectStudyAtoms({ bookId: deskBook.id, page: pageNo }).length : 0;
-  const pagePendingCount =
-    deskBook && pg ? collectCiteQueue({ bookId: deskBook.id, page: pageNo }).length : 0;
 
   const backLinks = (
     <nav className="flex items-baseline gap-5 text-sm" aria-label="返回">
       <Link href={deskHref} className="text-cinnabar no-underline hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-cinnabar">
-        ← 书桌
+        {lessonHref ? "← 课文" : "← 书桌"}
       </Link>
       <Link href="/entities" className="text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar">
         ← 全部实体卡
@@ -128,16 +130,6 @@ async function ViewerBody({
             </Link>
           ) : (
             <span title="这一印刷页没有卡引用它，无可练原子">本页暂无原子</span>
-          )}
-          {pagePendingCount > 0 ? (
-            <Link
-              href={`/review?book=${encodeURIComponent(deskBook.id)}&page=${pageNo}&mode=open`}
-              className="text-cinnabar no-underline hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-cinnabar"
-            >
-              核本页 →
-            </Link>
-          ) : (
-            <span title="这一印刷页没有「有页码但未抽查」的引用">本页暂无待核</span>
           )}
         </p>
       ) : null}

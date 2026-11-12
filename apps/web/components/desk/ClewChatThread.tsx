@@ -31,7 +31,6 @@ export function ClewChatThread({
   bookHref,
   pageHref,
   studyHref,
-  reviewHref,
   rememberReturn,
   onSend,
   onRetry,
@@ -63,7 +62,6 @@ export function ClewChatThread({
    * progress* 缺 key / 缺省当 0（fail-closed），===0 不装能进空环；不造假正数。
    */
   const atomN = clew.progressAtoms?.length ?? 0;
-  const pendingN = clew.progressItems?.length ?? 0;
 
   return (
     <div ref={threadRef} className="flex-1 space-y-3 overflow-y-auto px-4 py-4">
@@ -100,18 +98,6 @@ export function ClewChatThread({
                 ) : (
                   <span title="当前范围没有可练原子">暂无原子</span>
                 )}
-                <span>→</span>
-                {pendingN > 0 ? (
-                  <Link
-                    href={reviewHref}
-                    onClick={rememberReturn}
-                    className="text-cinnabar no-underline hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-cinnabar"
-                  >
-                    核页对页
-                  </Link>
-                ) : (
-                  <span title="当前范围没有待核 cite">暂无待核</span>
-                )}
               </p>
               <p className="mt-1 text-[11px] leading-5 text-muted">
                 另导入其他教材：
@@ -134,7 +120,7 @@ export function ClewChatThread({
               <p className="mt-2 flex flex-wrap items-center gap-x-1 gap-y-1 text-xs text-muted">
                 <Link href="/ingest" className="text-cinnabar no-underline hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-cinnabar">导入教材</Link>
                 <span>→</span>
-                <Link href="/" className="text-cinnabar no-underline hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-cinnabar">书架打开</Link>
+                <Link href="/library" className="text-cinnabar no-underline hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-cinnabar">书架打开</Link>
                 <span>→</span>
                 <Link href={bookHref} className="text-cinnabar no-underline hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-cinnabar">书桌读实体卡/章页</Link>
               </p>

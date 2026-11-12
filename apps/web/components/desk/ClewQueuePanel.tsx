@@ -24,7 +24,6 @@ import { withQsMode } from "@/lib/qs-mode";
  */
 export function QueuePanel({
   clew,
-  reviewHref,
   studyHref,
   rememberReturn,
 }: {
@@ -48,7 +47,6 @@ export function QueuePanel({
    * 分段 seg N>0/N=0（T36/T40）只回归；非 Due、非 FSRS。
    */
   const atomN = clew.progressAtoms?.length ?? 0;
-  const pendingN = clew.progressItems?.length ?? 0;
   const pool = clew.progressAtoms ? poolGrades(clew.progressAtoms, grades) : null;
   const marks = clew.progressItems ? countPoolMarks(clew.progressItems, heye) : null;
   const globalKnown = Object.values(grades).filter((g) => g.k === 1).length;
@@ -65,7 +63,7 @@ export function QueuePanel({
         {label} {n}
       </>
     );
-    if (n > 0) {
+    if (n > 0 && href) {
       return (
         <Link
           href={href}
@@ -84,12 +82,6 @@ export function QueuePanel({
     unknown: withQsMode(studyHref, "unknown"),
     ungraded: withQsMode(studyHref, "ungraded"),
   };
-  const heyeModes = {
-    open: withQsMode(reviewHref, "open"),
-    checked: withQsMode(reviewHref, "checked"),
-    doubt: withQsMode(reviewHref, "doubt"),
-  };
-
   return (
     <div className="flex-1 overflow-y-auto px-4 py-4">
       <p className="text-sm leading-7 text-foreground/90">
@@ -108,11 +100,11 @@ export function QueuePanel({
             ) : null}
             {marks ? (
               <>
-                核 {seg(marks.open, "待核", heyeModes.open, "")}
+                核 {seg(marks.open, "待核", "", "")}
                 <span className="text-status-ok"> · </span>
-                {seg(marks.checked, "已对", heyeModes.checked, "text-status-ok")}
+                {seg(marks.checked, "已对", "", "text-status-ok")}
                 <span className="text-status-warn"> · </span>
-                {seg(marks.doubt, "存疑", heyeModes.doubt, "text-status-warn")}
+                {seg(marks.doubt, "存疑", "", "text-status-warn")}
               </>
             ) : null}
             {marks && pool ? <span className="mx-2 text-line">|</span> : null}
@@ -146,22 +138,6 @@ export function QueuePanel({
         本面板不存自己的队列；打开工作台看实时池数与本机标记。
       </p>
       <div className="mt-5 flex flex-wrap items-center gap-4">
-        {pendingN > 0 ? (
-          <Link
-            href={reviewHref}
-            onClick={rememberReturn}
-            className="rounded-md bg-cinnabar px-5 py-2.5 text-sm text-white no-underline focus-visible:outline-2 focus-visible:outline-cinnabar focus-visible:outline-offset-2"
-          >
-            打开核页工作台 →
-          </Link>
-        ) : (
-          <span
-            className="text-sm text-muted"
-            title={hasPool ? "当前范围没有待核 cite" : "未定位章，无章/页范围池可开"}
-          >
-            {hasPool ? "暂无待核" : "未定位章 · 暂无范围池"}
-          </span>
-        )}
         {atomN > 0 ? (
           <Link
             href={studyHref}

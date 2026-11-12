@@ -23,7 +23,6 @@ export default function RegisterMaterialButton({
   title,
   ocrPageCount,
   atomCount,
-  pendingCount,
   qualityWarn,
 }: {
   materialId: string;
@@ -226,19 +225,6 @@ export default function RegisterMaterialButton({
           ) : (
             <span className="text-xs text-muted" title="这本书还没有萃取出的知识原子">
               暂无原子
-            </span>
-          )}
-          {(pendingCount ?? 0) > 0 ? (
-            <Link
-              href={`/review?book=${encodeURIComponent(done)}&mode=open`}
-              onClick={rememberUploadReturn}
-              className="text-xs text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-            >
-              核页 →
-            </Link>
-          ) : (
-            <span className="text-xs text-muted" title="这本书还没有待核 cite">
-              暂无待核
             </span>
           )}
         </span>

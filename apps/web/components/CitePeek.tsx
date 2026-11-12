@@ -5,7 +5,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { Cite } from "@/lib/entities";
 import { CiteChip } from "@/components/CiteChip";
 import { saveReturn } from "@/lib/return-stack";
-import { deskPageHref as buildDeskPageHref } from "@/lib/ocr-page";
+import { pageOpenHref, readingHrefForPrintedPage, type ChapterByPage } from "@/lib/lesson-href";
 
 /** Popover width (w-72 = 18rem). Used for horizontal clamp. */
 const POPOVER_W = 288;
@@ -25,12 +25,10 @@ export default function CitePeek({
   cite,
   q,
   deskBookId,
-  cardId,
   bookValidPages,
+  chapterByPage,
   ocrMiss,
   pageAtomCount,
-  pendingPageCount,
-  pendingCiteCount,
 }: {
   cite?: Cite;
   q?: string;
@@ -44,6 +42,7 @@ export default function CitePeek({
    * 浮层布局一概不动（正文/trap forever OUT）。
    */
   bookValidPages?: number[];
+  chapterByPage?: ChapterByPage;
   /**
    * T54 H/I：该 cite 的机检「OCR 未见」（宿主 server 侧 quoteInOcr 实算，缺省不点名）——
    * 只透传给内部 CiteChip 做后缀/title 提示；不改任何 Link 门禁（鬼页仍吃 T53 pageInOcr）。
@@ -200,25 +199,17 @@ export default function CitePeek({
    * 且不含）→ null，nav 降纯文「本页无 OCR」；未装配 / 页∈OCR 行为与前同。
    * 核本页 / 练本页 / 核本卡 href 与 T49 空池门禁一概不动。
    */
+  const lessonHref = readingHrefForPrintedPage(deskBookId, cite.page, chapterByPage);
   const deskPageLink =
     known && deskBookId
-      ? buildDeskPageHref(deskBookId, cite.page as number, bookValidPages)
+      ? pageOpenHref(deskBookId, cite.page as number, chapterByPage, bookValidPages)
       : null;
-  /** T35 A：核本页显式 mode=open（只改导航 href；quote/trap/定位不动）——落可见待核池，不被 sticky 空档回补。 */
-  const reviewPageHref = known
-    ? `/review?${deskBookId ? `book=${encodeURIComponent(deskBookId)}&` : ""}page=${cite.page}&mode=open`
-    : undefined;
   /** T28 D：练本页深链（cite.page 与 deskBookId 都在才有）——显式 mode=all，
    *  与书桌练本页同款：落页队列可见，不被 sticky restore 成档空。 */
   const studyPageHref =
     known && deskBookId
       ? `/study?book=${encodeURIComponent(deskBookId)}&page=${cite.page}&mode=all`
       : undefined;
-  /** T30 C：核本卡带书语境（有 deskBookId 时 /review?book=&card=）——从卡面/摘录进核不丢书。
-   *  T35 A：显式 mode=open（同上，只改 href）。 */
-  const reviewCardHref = cardId
-    ? `/review?${deskBookId ? `book=${encodeURIComponent(deskBookId)}&` : ""}card=${encodeURIComponent(cardId)}&mode=open`
-    : undefined;
 
   /**
    * T38 D：练/核深链（核本页 / 练本页 / 核本卡）点前写 return 短链——完成态「回到刚才」
@@ -231,15 +222,17 @@ export default function CitePeek({
     if (!deskBookId || !cite) return;
     const bookQ = `book=${encodeURIComponent(deskBookId)}`;
     saveReturn({
-      href: cite.page != null ? `/desk?${bookQ}&page=${cite.page}` : `/desk?${bookQ}`,
-      label: cite.page != null ? `书桌 p.${cite.page}` : "书桌",
+      href:
+        lessonHref ??
+        (cite.page != null ? `/desk?${bookQ}&page=${cite.page}` : `/desk?${bookQ}`),
+      label: lessonHref ? `课文 p.${cite.page}` : cite.page != null ? `书桌 p.${cite.page}` : "书桌",
       at: Date.now(),
     });
   }
 
   return (
     <span ref={rootRef} className="relative inline-flex items-center gap-1">
-      <CiteChip cite={cite} q={q} deskBookId={deskBookId} bookValidPages={bookValidPages} ocrMiss={ocrMiss} />
+      <CiteChip cite={cite} q={q} deskBookId={deskBookId} bookValidPages={bookValidPages} chapterByPage={chapterByPage} ocrMiss={ocrMiss} />
       <button
         ref={toggleRef}
         onClick={() => (open ? close() : setOpen(true))}
@@ -304,21 +297,6 @@ export default function CitePeek({
                   本页无 OCR
                 </span>
               ) : null}
-              {reviewPageHref ? (
-                pendingPageCount != null && pendingPageCount === 0 ? (
-                  <span className="text-muted" title="本印刷页暂无待核 cite">
-                    本页暂无待核
-                  </span>
-                ) : (
-                  <Link
-                    href={reviewPageHref}
-                    onClick={rememberPeekReturn}
-                    className="text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-                  >
-                    核本页 →
-                  </Link>
-                )
-              ) : null}
               {studyPageHref ? (
                 pageAtomCount != null && pageAtomCount === 0 ? (
                   <span className="text-muted" title="本印刷页暂无可练原子">
@@ -331,21 +309,6 @@ export default function CitePeek({
                     className="text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
                   >
                     练本页 →
-                  </Link>
-                )
-              ) : null}
-              {reviewCardHref ? (
-                pendingCiteCount != null && pendingCiteCount === 0 ? (
-                  <span className="text-muted" title="本卡暂无待核 cite">
-                    本卡暂无待核
-                  </span>
-                ) : (
-                  <Link
-                    href={reviewCardHref}
-                    onClick={rememberPeekReturn}
-                    className="text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-                  >
-                    核本卡 →
                   </Link>
                 )
               ) : null}

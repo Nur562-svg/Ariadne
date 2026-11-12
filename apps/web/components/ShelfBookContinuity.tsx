@@ -8,6 +8,7 @@ import {
   subscribeLastOpened,
 } from "@/lib/last-opened";
 import { saveReturn } from "@/lib/return-stack";
+import { readingHrefForPrintedPage, type ChapterByPage } from "@/lib/lesson-href";
 
 /**
  * 书架每书「续开 p.N」客户岛（T25 D）：
@@ -53,12 +54,14 @@ function useHealedRecentBookPage(bookId: string, validPages?: number[]): number 
 export default function ShelfBookContinuity({
   bookId,
   validPages,
+  chapterByPage,
   pageAtomByPage,
-  pagePendingByPage,
 }: {
   bookId: string;
   /** T31 C：该书已解析印刷页[]（服务端装配）——续开读侧幽灵页消毒。 */
   validPages?: number[];
+  /** 印刷页落在已解析章里时，续开去课文该页。缺这张表则仍去旧章页。 */
+  chapterByPage?: ChapterByPage;
   /** T50 A：页 → 该页可练原子数（collectStudyAtoms({bookId,page}) 同池族，服务端装配）；
       按 healed page 查，缺省/缺 key 当 0 · fail-closed——0 即「本页暂无原子」纯文。 */
   pageAtomByPage?: Record<number, number>;
@@ -70,12 +73,16 @@ export default function ShelfBookContinuity({
 
   /** T50 A：页级空池门禁（fail-closed：map 未传/缺 key 都当 0，不进空页池）。 */
   const pageAtoms = pageAtomByPage?.[page] ?? 0;
-  const pagePending = pagePendingByPage?.[page] ?? 0;
 
-  /** T37 E：页级练/核出发写 return——回该书续开页（有阅读页→书桌 p.N）。 */
-  const deskPageHref = `/desk?book=${encodeURIComponent(bookId)}&page=${page}`;
+  /** 续开：这一页已解析则打开课文；对不上仍去旧章页。 */
+  const lessonHref = readingHrefForPrintedPage(bookId, page, chapterByPage);
+  const deskPageHref = lessonHref ?? `/desk?book=${encodeURIComponent(bookId)}&page=${page}`;
   const rememberPageReturn = () => {
-    saveReturn({ href: deskPageHref, label: `书桌 p.${page}`, at: Date.now() });
+    saveReturn({
+      href: deskPageHref,
+      label: lessonHref ? `课文 p.${page}` : `书桌 p.${page}`,
+      at: Date.now(),
+    });
   };
 
   return (
@@ -103,19 +110,6 @@ export default function ShelfBookContinuity({
           本页暂无原子
         </span>
       )}
-      {pagePending > 0 ? (
-        <Link
-          href={`/review?book=${encodeURIComponent(bookId)}&page=${page}&mode=open`}
-          onClick={rememberPageReturn}
-          className="text-sm text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-        >
-          核本页 →
-        </Link>
-      ) : (
-        <span className="text-sm text-muted" title="本印刷页暂无待核 cite">
-          本页暂无待核
-        </span>
-      )}
     </span>
   );
 }
@@ -139,14 +133,14 @@ export default function ShelfBookContinuity({
 export function ShelfBookFooterLinks({
   bookId,
   validPages,
+  chapterByPage,
   title,
   atomCount,
-  pendingCount,
   pageAtomByPage,
-  pagePendingByPage,
 }: {
   bookId: string;
   validPages?: number[];
+  chapterByPage?: ChapterByPage;
   /** T37 E：书名（书级 return label 用）；缺省 label 落「书桌」，不编书名。 */
   title?: string;
   /** T50 B：书级可练原子数（collectStudyAtoms({bookId}).length 同池族；缺省当 0）。 */
@@ -161,20 +155,18 @@ export function ShelfBookFooterLinks({
   const page = useHealedRecentBookPage(bookId, validPages);
   /** T50 B：有合法续开页用页级池，无页用书级池；缺省/缺 key 当 0 · fail-closed。 */
   const atomPool = page != null ? (pageAtomByPage?.[page] ?? 0) : (atomCount ?? 0);
-  const pendingPool = page != null ? (pagePendingByPage?.[page] ?? 0) : (pendingCount ?? 0);
   const studyHref = `/study?book=${encodeURIComponent(bookId)}${
     page != null ? `&page=${page}` : ""
   }&mode=all`;
-  const reviewHref = `/review?book=${encodeURIComponent(bookId)}${
-    page != null ? `&page=${page}` : ""
-  }&mode=open`;
+  const lessonHref = page != null ? readingHrefForPrintedPage(bookId, page, chapterByPage) : null;
   function rememberFooterReturn() {
     saveReturn({
       href:
-        page != null
+        lessonHref ??
+        (page != null
           ? `/desk?book=${encodeURIComponent(bookId)}&page=${page}`
-          : `/desk?book=${encodeURIComponent(bookId)}`,
-      label: page != null ? `书桌 p.${page}` : title ? `书桌《${title}》` : "书桌",
+          : `/desk?book=${encodeURIComponent(bookId)}`),
+      label: lessonHref ? `课文 p.${page}` : page != null ? `书桌 p.${page}` : title ? `书桌《${title}》` : "书桌",
       at: Date.now(),
     });
   }
@@ -194,22 +186,6 @@ export function ShelfBookFooterLinks({
           title={page != null ? "本印刷页暂无可练原子" : "这本书还没有萃取出的知识原子"}
         >
           {page != null ? "本页暂无原子" : "暂无原子"}
-        </span>
-      )}
-      {pendingPool > 0 ? (
-        <Link
-          href={reviewHref}
-          onClick={rememberFooterReturn}
-          className="text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-        >
-          核页{page != null ? ` p.${page}` : ""} →
-        </Link>
-      ) : (
-        <span
-          className="text-muted"
-          title={page != null ? "本印刷页暂无待核 cite" : "这本书还没有待核 cite"}
-        >
-          {page != null ? "本页暂无待核" : "暂无待核"}
         </span>
       )}
     </>

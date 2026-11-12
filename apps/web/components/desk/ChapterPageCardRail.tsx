@@ -17,7 +17,6 @@ export default function ChapterPageCardRail({
   bookId,
   studyPageHref,
   pageAtomCount,
-  reviewPageHref,
   pendingPageCount,
   pendingByCard,
   readerValidPages,
@@ -65,19 +64,6 @@ export default function ChapterPageCardRail({
               <span className="text-xs text-muted">本页暂无可练原子</span>
             )
           ) : null}
-          {reviewPageHref ? (
-            pendingPageCount != null && pendingPageCount > 0 ? (
-              <Link
-                href={reviewPageHref}
-                onClick={rememberDeskReturn}
-                className="text-xs text-cinnabar no-underline hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-cinnabar"
-              >
-                核本页（{pendingPageCount}）→
-              </Link>
-            ) : (
-              <span className="text-xs text-muted">本页暂无待核 cite</span>
-            )
-          ) : null}
         </span>
       </div>
       {citingCards.length === 0 ? (
@@ -115,25 +101,6 @@ export default function ChapterPageCardRail({
                     >
                       练
                     </Link>
-                  ) : null}
-                  {bookId ? (
-                    (pendingByCard?.[c.cardId] ?? 0) > 0 ? (
-                      <Link
-                        href={`/review?card=${encodeURIComponent(c.cardId)}&book=${encodeURIComponent(bookId)}&mode=open`}
-                        onClick={rememberDeskReturn}
-                        className="ml-2 text-xs text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-                        title={`核《${c.nameZh}》的 cite`}
-                      >
-                        核
-                      </Link>
-                    ) : (
-                      <span
-                        className="ml-2 text-xs text-muted"
-                        title={`《${c.nameZh}》暂无待核 cite`}
-                      >
-                        暂无待核
-                      </span>
-                    )
                   ) : null}
                   {/* T24 B：本机练/核薄计数（只读 study/heye 桶；无掌握% / 色环 / Due）。
                       T34 E：分段计数可点进该卡对应档（bookId + 点前写 return，同轨「练/核」口径）。 */}

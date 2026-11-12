@@ -56,9 +56,7 @@ export default function LocalProgressStrip({
   compact,
   scopeLabel,
   studyHref,
-  reviewHref,
   studyModeHrefs,
-  heyeModeHrefs,
   returnTo,
   foldDisclaimer,
   foldExtra,
@@ -138,7 +136,6 @@ export default function LocalProgressStrip({
    * 视觉铬件、分段 seg、第二套计数一概不加。
    */
   const studyPoolEmpty = atoms != null && atoms.length === 0;
-  const reviewPoolEmpty = items != null && items.length === 0;
 
   const studyPart = (
     <>
@@ -159,13 +156,13 @@ export default function LocalProgressStrip({
       核{" "}
       {marks ? (
         <>
-          {seg(marks.open, "待核", heyeModeHrefs?.open, "")}
+          {seg(marks.open, "待核", undefined, "")}
           <span className="text-status-ok"> · </span>
         </>
       ) : null}
-      {seg(marks ? marks.checked : globalChecked, "已对", marks ? heyeModeHrefs?.checked : undefined, "text-status-ok")}
+      {seg(marks ? marks.checked : globalChecked, "已对", undefined, "text-status-ok")}
       <span className="text-status-warn"> · </span>
-      {seg(marks ? marks.doubt : globalDoubt, "存疑", marks ? heyeModeHrefs?.doubt : undefined, "text-status-warn")}
+      {seg(marks ? marks.doubt : globalDoubt, "存疑", undefined, "text-status-warn")}
     </>
   );
 
@@ -193,21 +190,6 @@ export default function LocalProgressStrip({
             className="ml-2 text-cinnabar no-underline hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-cinnabar"
           >
             练此范围 →
-          </Link>
-        )
-      ) : null}
-      {reviewHref ? (
-        reviewPoolEmpty ? (
-          <span className="ml-1" title="当前范围没有待核 cite">
-            暂无待核
-          </span>
-        ) : (
-          <Link
-            href={reviewHref}
-            onClick={returnTo ? rememberReturn : undefined}
-            className="ml-1 text-cinnabar no-underline hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-cinnabar"
-          >
-            核此范围 →
           </Link>
         )
       ) : null}

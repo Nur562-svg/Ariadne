@@ -17,7 +17,6 @@ export default function EntitySearch({
   kindLabel,
   activeKind,
   deskBookIds,
-  pendingByCard,
 }: {
   cards: EntityCard[];
   kindLabel: Record<string, string>;
@@ -216,21 +215,6 @@ export default function EntitySearch({
                     </Link>
                   ) : (
                     <span className="text-muted">暂无原子</span>
-                  )}
-                  {(pendingByCard?.[c.id] ?? 0) > 0 ? (
-                    <Link
-                      href={`/review?card=${encodeURIComponent(c.id)}&book=${encodeURIComponent(
-                        deskBookIds[c.id],
-                      )}&mode=open`}
-                      onClick={rememberListReturn}
-                      className="text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
-                    >
-                      核 →
-                    </Link>
-                  ) : (
-                    <span className="text-muted" title="本卡暂无待核 cite">
-                      暂无待核
-                    </span>
                   )}
                 </p>
               ) : null}
