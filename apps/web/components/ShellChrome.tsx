@@ -21,7 +21,7 @@ export default function ShellChrome({ children }: { children: React.ReactNode })
             <Link href="/desk" className="text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar">
               ← 书桌
             </Link>
-            <Link href="/" className="text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar">
+            <Link href="/library" className="text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar">
               ← 书架
             </Link>
           </nav>
