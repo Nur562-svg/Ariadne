@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Cite } from "@/lib/entities";
 import { pageInOcr } from "@/lib/ocr-page";
+import { readingHrefForPrintedPage, type ChapterByPage } from "@/lib/lesson-href";
 
 /**
  * citation 徽章：
@@ -18,6 +19,8 @@ export function CiteChip({
   deskBookId,
   bookValidPages,
   ocrMiss,
+  pageHref,
+  chapterByPage,
 }: {
   cite?: Cite;
   q?: string;
@@ -34,6 +37,14 @@ export function CiteChip({
    * 也不是 seed verified（两个概念分列互不写入）。
    */
   ocrMiss?: boolean;
+  /**
+   * 课文页专用。字符串：打开这一章的该印刷页。
+   * null：页码对不上这一章，琥珀纯文，不链到别的页。
+   * 缺省：仍走书桌 / viewer。
+   */
+  pageHref?: string | null;
+  /** 印刷页对上已解析章时，芯片打开课文该页，不再打开旧章页。 */
+  chapterByPage?: ChapterByPage;
 }) {
   if (!cite) return null;
   const known = cite.page != null;
@@ -44,9 +55,12 @@ export function CiteChip({
     : "cite-unverified text-status-warn border-amber-300";
   const ghostInDesk =
     known && deskBookId != null && !pageInOcr(bookValidPages, cite.page as number);
-  const href = deskBookId
-    ? `/desk?book=${encodeURIComponent(deskBookId)}&page=${cite.page}`
-    : `/viewer/${cite.page}${q ? `?q=${encodeURIComponent(q)}` : ""}`;
+  const lessonHref = readingHrefForPrintedPage(deskBookId, cite.page, chapterByPage);
+  const href =
+    lessonHref ??
+    (deskBookId
+      ? `/desk?book=${encodeURIComponent(deskBookId)}&page=${cite.page}`
+      : `/viewer/${cite.page}${q ? `?q=${encodeURIComponent(q)}` : ""}`);
   const title = !known
     ? "未验证：未找到确切页码，禁止伪造"
     : ghostInDesk
@@ -68,6 +82,31 @@ export function CiteChip({
       >
         {label}
       </span>
+    );
+  }
+  if (pageHref === null) {
+    return (
+      <span
+        title={`p.${cite.page} 不在这一章已解析的页里`}
+        className="mono inline-flex items-center rounded border border-amber-300 px-1.5 py-0.5 text-xs text-status-warn"
+      >
+        {baseLabel}
+      </span>
+    );
+  }
+  if (typeof pageHref === "string") {
+    return (
+      <Link
+        href={pageHref}
+        title={
+          cite.verified
+            ? `打开这一章的印刷页 p.${cite.page}`
+            : `打开这一章的印刷页 p.${cite.page}（待抽查验证）`
+        }
+        className={`mono inline-flex items-center rounded border px-1.5 py-0.5 text-xs no-underline transition-colors ${cls}`}
+      >
+        {label}
+      </Link>
     );
   }
   // T53 B：书桌鬼页同族纯文 chip（琥珀 = 稀疏/存疑族；无 hover 变色、无 Link）。

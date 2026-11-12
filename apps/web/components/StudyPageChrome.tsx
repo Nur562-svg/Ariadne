@@ -277,6 +277,7 @@ export default function StudyPageChrome({ scope }: { scope: StudyPageScope }) {
               deskHref={deskHref}
               cardHref={cardHref}
               validPages={scopeBookValidPages}
+              chapterByPage={scope.chapterByPage}
               showReturn={false}
             />
             {/* T33 A：交叉弱链的 sticky 延伸——长队列滚离页头后仍能去同范围核；

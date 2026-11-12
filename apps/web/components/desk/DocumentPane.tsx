@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import type { BookConfig, ChapterConfig, EntityCard, PageCitingCard, PageDoc } from "@/lib/entities";
 import type { SectionId } from "@/components/desk/SectionToc";
 import type { BookSwitcherBook } from "@/components/desk/BookSwitcher";
+import type { ChapterByPage } from "@/lib/lesson-href";
 import { filterCards, firstPageOf, type Mode } from "@/components/desk/document-pane-helpers";
 import {
   healOpenedIfDirty,
@@ -42,6 +43,7 @@ export default function DocumentPane({
   pendingByPage,
   heyePool,
   bookValidPages,
+  chapterByBook,
 }: {
   book: BookConfig;
   /** 全部已注册书（T23 换书用）；书名旁 ≥2 本时显示「换书 ▾」。 */
@@ -63,6 +65,7 @@ export default function DocumentPane({
   heyePool?: { key: string; cardId: string; page: number }[];
   /** T31 C：bookId → 已解析印刷页[]（服务端装配）——BookSwitcher 换书读侧幽灵页消毒。 */
   bookValidPages?: Record<string, number[]>;
+  chapterByBook?: Record<string, ChapterByPage>;
 }) {
   const { setClew } = useDeskContext();
 
@@ -220,6 +223,7 @@ export default function DocumentPane({
       cards={cards}
       pages={pages}
       bookValidPages={bookValidPages}
+      chapterByBook={chapterByBook}
       invalidPage={invalidPage}
       initialPage={initialPage}
       chapterId={chapterId}
@@ -258,6 +262,7 @@ export default function DocumentPane({
         pendingByCard={pendingByCard}
         pendingByPage={pendingByPage}
         bookValidPages={bookValidPages}
+        chapterByPage={chapterByBook?.[book.id]}
         pageTextByBook={pageTextByBook}
         chapterCitedPages={chapterCitedPages}
         chapterAtomCountByPage={chapterAtomCountByPage}

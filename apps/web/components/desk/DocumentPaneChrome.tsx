@@ -9,6 +9,7 @@ import BookSwitcher, { type BookSwitcherBook } from "@/components/desk/BookSwitc
 import LocalProgressStrip from "@/components/LocalProgressStrip";
 import { withQsMode } from "@/lib/qs-mode";
 import type { Mode } from "@/components/desk/document-pane-helpers";
+import type { ChapterByPage } from "@/lib/lesson-href";
 
 /**
  * T96 机械抽出：原 DocumentPane.tsx 书头 chrome 段（书名/换书 · 练核深链 ·
@@ -24,6 +25,7 @@ export default function DocumentPaneChrome({
   cards,
   pages,
   bookValidPages,
+  chapterByBook,
   invalidPage,
   initialPage,
   chapterId,
@@ -54,6 +56,7 @@ export default function DocumentPaneChrome({
   pages: PageDoc[];
   /** T31 C：bookId → 已解析印刷页[]（BookSwitcher 换书读侧幽灵页消毒）。 */
   bookValidPages?: Record<string, number[]>;
+  chapterByBook?: Record<string, ChapterByPage>;
   invalidPage: boolean;
   initialPage?: number | null;
   chapterId: string;
@@ -86,6 +89,7 @@ export default function DocumentPaneChrome({
               books={books}
               currentBookId={book.id}
               bookValidPages={bookValidPages}
+              chapterByBook={chapterByBook}
             />
           ) : null}
         </div>

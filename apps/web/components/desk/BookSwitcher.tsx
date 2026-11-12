@@ -8,6 +8,7 @@ import {
   subscribeLastOpened,
   type LastOpened,
 } from "@/lib/last-opened";
+import { readingHrefForPrintedPage, type ChapterByPage } from "@/lib/lesson-href";
 
 export type BookSwitcherBook = { id: string; title: string };
 
@@ -21,11 +22,13 @@ export default function BookSwitcher({
   books,
   currentBookId,
   bookValidPages,
+  chapterByBook,
 }: {
   books: BookSwitcherBook[];
   currentBookId: string;
   /** T31 C：bookId → 已解析印刷页[]（服务端装配）——换书读侧幽灵页消毒。 */
   bookValidPages?: Record<string, number[]>;
+  chapterByBook?: Record<string, ChapterByPage>;
 }) {
   const [recent, setRecent] = useState<LastOpened[]>([]);
 
@@ -54,10 +57,15 @@ export default function BookSwitcher({
         {others.map((b) => {
           const entry = recent.find((e) => e.bookId === b.id);
           const ocrPages = bookValidPages?.[b.id]?.length ?? 0;
-          const href =
+          const lesson =
             entry?.page != null
+              ? readingHrefForPrintedPage(b.id, entry.page, chapterByBook?.[b.id])
+              : null;
+          const href =
+            lesson ??
+            (entry?.page != null
               ? `/desk?book=${encodeURIComponent(b.id)}&page=${entry.page}`
-              : entry?.deskHref || `/desk?book=${encodeURIComponent(b.id)}`;
+              : entry?.deskHref || `/desk?book=${encodeURIComponent(b.id)}`);
           return (
             <li key={b.id}>
               <Link

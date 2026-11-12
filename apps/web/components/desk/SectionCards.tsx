@@ -4,6 +4,7 @@ import type { EntityCard } from "@/lib/entities";
 import { SECTIONS, type SectionId } from "@/components/desk/SectionToc";
 import { KIND_ZH, groupByKind } from "@/components/desk/document-pane-helpers";
 import { CardCard } from "@/components/desk/DocumentCardTile";
+import type { ChapterByPage } from "@/lib/lesson-href";
 
 /**
  * T73 机械抽出：原 DocumentPane.tsx 内 SectionCards（卡片区）整段迁此——
@@ -19,6 +20,7 @@ export default function SectionCards({
   pendingByCard,
   pendingByPage,
   bookValidPages,
+  chapterByPage,
   pageTextByPage,
 }: {
   section: SectionId;
@@ -33,6 +35,7 @@ export default function SectionCards({
   pendingByPage?: Record<number, number>;
   /** T53 D/I：该书已解析印刷页[]——瓷砖「对页」/摘浮层鬼页门禁（共享 helper）。 */
   bookValidPages?: number[];
+  chapterByPage?: ChapterByPage;
   /** T54 H/I：该书 page→OCR 原文——瓷砖主 cite 机检点名（透传 CardCard）。 */
   pageTextByPage?: Record<number, string>;
 }) {
@@ -61,6 +64,7 @@ export default function SectionCards({
                     pendingCiteCount={pendingByCard?.[c.id] ?? 0}
                     pendingByPage={pendingByPage}
                     bookValidPages={bookValidPages}
+                    chapterByPage={chapterByPage}
                     pageTextByPage={pageTextByPage}
                   />
                 </li>
@@ -86,6 +90,7 @@ export default function SectionCards({
               pendingCiteCount={pendingByCard?.[c.id] ?? 0}
               pendingByPage={pendingByPage}
               bookValidPages={bookValidPages}
+              chapterByPage={chapterByPage}
               pageTextByPage={pageTextByPage}
             />
           </li>

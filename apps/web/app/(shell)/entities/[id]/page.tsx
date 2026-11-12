@@ -9,6 +9,7 @@ import {
 } from "@/lib/entities";
 import { collectCiteQueue } from "@/lib/heye";
 import { EntityCardDetail } from "@/components/EntityCardDetail";
+import { chapterByPrintedPage } from "@/lib/lesson-chapter";
 
 // review-fix-integrity F：卡是本机可变数据（重抽取即变），与 /entities、desk 数据页同策略
 // force-dynamic——去掉会过期的 generateStaticParams（构建期冻结卡面/待核计数）。
@@ -110,6 +111,7 @@ async function EntityDetail({
         /* T52 H/I：该书已解析印刷页表——三处「对页」+「在书桌打开本页」OCR 有效性门禁；
            未注册章的卡保持无书语境不传（缺省不门禁，保持链）。 */
         bookValidPages={book ? loadBookValidPages()[book.id] : undefined}
+        chapterByPage={book ? chapterByPrintedPage(book.id) : undefined}
         /* T54 F/I：该书 page→OCR 原文——卡详「OCR 未见」机检（与 desk 卡页同装配）。 */
         pageTextByPage={
           book

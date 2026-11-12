@@ -15,6 +15,7 @@ import OverviewPanel from "@/components/desk/OverviewPanel";
 import QuizPanel from "@/components/desk/DocumentQuizPanel";
 import SectionCards from "@/components/desk/SectionCards";
 import { firstPageOf, type Mode } from "@/components/desk/document-pane-helpers";
+import type { ChapterByPage } from "@/lib/lesson-href";
 
 /**
  * T96 机械抽出：原 DocumentPane.tsx 内容区段（overview→OverviewPanel · quiz→QuizPanel ·
@@ -38,6 +39,7 @@ export default function DocumentPaneBody({
   pendingByCard,
   pendingByPage,
   bookValidPages,
+  chapterByPage,
   pageTextByBook,
   chapterCitedPages,
   chapterAtomCountByPage,
@@ -68,6 +70,7 @@ export default function DocumentPaneBody({
   pendingByCard: Record<string, number>;
   pendingByPage?: Record<number, number>;
   bookValidPages?: Record<string, number[]>;
+  chapterByPage?: ChapterByPage;
   pageTextByBook: Record<number, string>;
   chapterCitedPages?: Set<number>;
   chapterAtomCountByPage?: Map<number, number>;
@@ -153,6 +156,7 @@ export default function DocumentPaneBody({
               pendingByCard={pendingByCard}
               pendingByPage={pendingByPage}
               bookValidPages={bookValidPages?.[book.id]}
+              chapterByPage={chapterByPage}
               pageTextByPage={pageTextByBook}
             />
           </div>
@@ -187,6 +191,7 @@ export default function DocumentPaneBody({
           pendingByCard={pendingByCard}
           pendingByPage={pendingByPage}
           bookValidPages={bookValidPages?.[book.id]}
+          chapterByPage={chapterByPage}
           pageTextByPage={pageTextByBook}
         />
       )}

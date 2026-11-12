@@ -9,6 +9,8 @@ import {
 import { collectCiteQueue } from "@/lib/heye";
 import { scopeExaminableCoverage, loadPageExaminable } from "@/lib/examinable-coverage-server";
 import type { StudyMode } from "@/lib/study";
+import { chapterByPrintedPage } from "@/lib/lesson-chapter";
+import { readingHrefForPrintedPage } from "@/lib/lesson-href";
 
 /**
  * T98 desk-study-page-split-01：/study 学习页服务端装配——自 app/(desk)/study/page.tsx
@@ -129,11 +131,14 @@ export function buildStudyPageScope(
           scopedCard.atoms.find((a) => a.cite?.page != null)?.cite?.page ??
           null)
         : null);
-  /** LastOpenedTouch 精确页：有页才写带 page 的 deskHref。 */
+  const chapterByPage = scopeBook ? chapterByPrintedPage(scopeBook.id) : undefined;
+  const lessonForHint = readingHrefForPrintedPage(scopeBook?.id, deskPageHint, chapterByPage);
+  /** LastOpenedTouch 精确页：对得上已解析章则记下课文；否则仍记旧章页。 */
   const deskPageHrefForTouch =
-    deskPageHint != null && scopeBook
+    lessonForHint ??
+    (deskPageHint != null && scopeBook
       ? `/desk?book=${encodeURIComponent(scopeBook.id)}&page=${deskPageHint}`
-      : undefined;
+      : undefined);
 
   /**
    * qs helper（T27 C）：默认保留 card/book/chapter/mode/page；
@@ -196,11 +201,13 @@ export function buildStudyPageScope(
     : pageNum != null
       ? `本页 p.${pageNum}`
       : (effChapter?.title ?? activeBook?.title ?? "全部已注册书目");
-  const deskHref = scopeBook
-    ? `/desk?book=${encodeURIComponent(scopeBook.id)}${
-        deskPageHint != null ? `&page=${deskPageHint}` : ""
-      }`
-    : "/desk";
+  const deskHref =
+    lessonForHint ??
+    (scopeBook
+      ? `/desk?book=${encodeURIComponent(scopeBook.id)}${
+          deskPageHint != null ? `&page=${deskPageHint}` : ""
+        }`
+      : "/desk");
   /**
    * 单卡 → 核本卡（兼书）；书/全范围 → 核页深链。T26 C 带章；T27 D：有效页带 page
    * （本页练完核本页，不落到丢页的章/全书）；无书有页（手写 URL）→ 仅 ?page=。
@@ -360,6 +367,7 @@ export function buildStudyPageScope(
     stickyKeys,
     scopeLabel,
     deskHref,
+    chapterByPage,
     reviewHref,
     cardHref,
     scopeBookValidPages,

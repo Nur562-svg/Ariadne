@@ -3,8 +3,10 @@
  * LLM 实体卡抽取（可重跑流水线；本次交付的 ch01.entities.json 由同 schema 人工复核产出）。
  *
  * 直连（勿 OpenRouter）：
- *   GLM:      GLM_API_KEY=...  （默认 https://open.bigmodel.cn/api/paas/v4，模型 glm-4.6）
  *   DeepSeek: DEEPSEEK_API_KEY=...（https://api.deepseek.com，模型 deepseek-chat）
+ *   GLM:      GLM_API_KEY=...  （默认 https://open.bigmodel.cn/api/paas/v4，模型 glm-4.6）
+ *   MiniMax:  MINIMAX_API_KEY=...（默认 https://api.minimax.io/v1，模型 MiniMax-M3.1-Flash）
+ *   抽取顺序：先 DeepSeek，再 GLM。只有单独设置了 MiniMax、且没有另两家密钥时才用 MiniMax。
  *
  * 用法：
  *   pnpm extract -- ch01            # 重抽某章（写 data/cards/<id>.entities.json）
@@ -78,7 +80,7 @@ if (parseCov != null && parseCov.weak) {
   );
 }
 
-// ---- provider：直连 GLM 或 DeepSeek ----
+// ---- provider：先 DeepSeek，再 GLM。仅当只有 MiniMax 时才用它。 ----
 const provider = process.env.DEEPSEEK_API_KEY
   ? {
       baseURL: "https://api.deepseek.com",
@@ -91,10 +93,16 @@ const provider = process.env.DEEPSEEK_API_KEY
         apiKey: process.env.GLM_API_KEY,
         model: process.env.GLM_MODEL || "glm-4.6",
       }
-    : null;
+    : process.env.MINIMAX_API_KEY
+      ? {
+          baseURL: process.env.MINIMAX_BASE_URL || "https://api.minimax.io/v1",
+          apiKey: process.env.MINIMAX_API_KEY,
+          model: process.env.MINIMAX_MODEL || "MiniMax-M3.1-Flash",
+        }
+      : null;
 
 if (!provider) {
-  console.error("缺少 GLM_API_KEY 或 DEEPSEEK_API_KEY（直连，不经 OpenRouter）");
+  console.error("缺少 DEEPSEEK_API_KEY、GLM_API_KEY 或 MINIMAX_API_KEY（直连，不经 OpenRouter）");
   process.exit(1);
 }
 const client = createOpenAICompatible({ name: "ariadne", baseURL: provider.baseURL, apiKey: provider.apiKey });

@@ -5,7 +5,8 @@ import LocalProgressStrip from "@/components/LocalProgressStrip";
 import CardHubReturnLinks from "@/components/CardHubReturnLinks";
 import DeskOpenReturnLink from "@/components/DeskOpenReturnLink";
 import { withQsMode } from "@/lib/qs-mode";
-import { deskPageHref as buildDeskPageHref, pageInOcr } from "@/lib/ocr-page";
+import { pageInOcr } from "@/lib/ocr-page";
+import { pageOpenHref, readingHrefForPrintedPage, type ChapterByPage } from "@/lib/lesson-href";
 import { citeOcrMiss } from "@/lib/cite-ocr-quality";
 import CardDraftBar from "@/components/CardDraftBar";
 import {
@@ -41,6 +42,7 @@ export function EntityCardDetail({
   confusionAtomCounts,
   heyePoolKeys,
   bookValidPages,
+  chapterByPage,
   pageTextByPage,
   openDeskReturnTo,
   returnTo,
@@ -73,6 +75,8 @@ export function EntityCardDetail({
    * 只做有效性，不给「对页」加 return（soft OUT）。
    */
   bookValidPages?: number[];
+  /** 印刷页对上已解析章时，「对页」和「打开本页」去课文。 */
+  chapterByPage?: ChapterByPage;
   /**
    * T54 F/I：该书 page → OCR 原文（服务端 loadChapterPages 装配；缺省 undefined = 未检，
    * 不显示「OCR 未见」也不抬假阳）。本组件在 server 侧用它机检：诚实条「OCR 未见 N」
@@ -130,7 +134,8 @@ export function EntityCardDetail({
    */
   const ocrHas = (p: number) => pageInOcr(bookValidPages, p);
   const deskPageKnown = firstPage != null && ocrHas(firstPage);
-  const deskPageHref = buildDeskPageHref(deskBookId, firstPage, bookValidPages);
+  const deskPageHref = pageOpenHref(deskBookId, firstPage, chapterByPage, bookValidPages);
+  const lessonPage = readingHrefForPrintedPage(deskBookId, firstPage, chapterByPage);
 
   return (
     <>
@@ -172,7 +177,7 @@ export function EntityCardDetail({
         ) : null}
         {deskPageHref ? (
           <DeskOpenReturnLink href={deskPageHref} returnTo={openDeskReturnTo}>
-            在书桌打开本页 →
+            {lessonPage ? "打开课文这一页 →" : "在书桌打开本页 →"}
           </DeskOpenReturnLink>
         ) : null}
         {/* T52 H：首个有页 cite 落在未解析 OCR 页（bookValidPages 已装配且不含）→
@@ -243,6 +248,7 @@ export function EntityCardDetail({
         confusionAtomCounts={confusionAtomCounts}
         ocrMissOf={ocrMissOf}
         ocrHas={ocrHas}
+        chapterByPage={chapterByPage}
       />
 
       <footer className="mt-10 border-t border-line pt-4 text-sm text-muted">
@@ -252,6 +258,7 @@ export function EntityCardDetail({
             <CitePeek
               cite={c}
               deskBookId={deskBookId}
+              chapterByPage={chapterByPage}
               cardId={card.id}
               pendingCiteCount={pendingCiteCount}
               ocrMiss={ocrMissOf(c)}
@@ -261,7 +268,10 @@ export function EntityCardDetail({
             {c.page != null && deskBookId ? (
               ocrHas(c.page) ? (
                 <Link
-                  href={`/desk?book=${encodeURIComponent(deskBookId)}&page=${c.page}`}
+                  href={
+                    readingHrefForPrintedPage(deskBookId, c.page, chapterByPage) ??
+                    `/desk?book=${encodeURIComponent(deskBookId)}&page=${c.page}`
+                  }
                   className="text-xs text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
                 >
                   对页 →

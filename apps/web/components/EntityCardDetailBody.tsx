@@ -14,6 +14,7 @@ import CardVsStudyLink from "@/components/CardVsStudyLink";
 import { AtomDraftLine, FieldDraftLine } from "@/components/AtomDraftEditor";
 import { atomIncomplete } from "@/lib/atom-draft";
 import { FieldRowSelect, FieldSelectLabel } from "@/components/EntityCardSourceLink";
+import { readingHrefForPrintedPage, type ChapterByPage } from "@/lib/lesson-href";
 
 export function EntityCardDetailBody({
   card,
@@ -23,6 +24,7 @@ export function EntityCardDetailBody({
   confusionAtomCounts,
   ocrMissOf,
   ocrHas,
+  chapterByPage,
 }: {
   card: EntityCard;
   /** 书桌语境书 id（/desk/card/[id] 与 shell /entities 反查书都传）：CiteChip 有页时深链
@@ -39,6 +41,7 @@ export function EntityCardDetailBody({
   confusionAtomCounts?: Record<string, number>;
   ocrMissOf: (c?: Cite) => boolean;
   ocrHas: (p: number) => boolean;
+  chapterByPage?: ChapterByPage;
 }) {
   const normName = (s: string) => s.trim().toLowerCase();
 
@@ -68,6 +71,7 @@ export function EntityCardDetailBody({
                     cite={f.cite}
                     q={f.value.slice(0, 24)}
                     deskBookId={deskBookId}
+                    chapterByPage={chapterByPage}
                     cardId={card.id}
                     pendingCiteCount={pendingCiteCount}
                     ocrMiss={ocrMissOf(f.cite)}
@@ -78,7 +82,10 @@ export function EntityCardDetailBody({
                   {f.cite?.page != null && deskBookId ? (
                     ocrHas(f.cite.page) ? (
                       <Link
-                        href={`/desk?book=${encodeURIComponent(deskBookId)}&page=${f.cite.page}`}
+                        href={
+                          readingHrefForPrintedPage(deskBookId, f.cite.page, chapterByPage) ??
+                          `/desk?book=${encodeURIComponent(deskBookId)}&page=${f.cite.page}`
+                        }
                         className="text-xs text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
                       >
                         对页 →
@@ -182,6 +189,7 @@ export function EntityCardDetailBody({
                     cite={a.cite}
                     q={a.answer.slice(0, 24)}
                     deskBookId={deskBookId}
+                    chapterByPage={chapterByPage}
                     cardId={card.id}
                     pendingCiteCount={pendingCiteCount}
                     ocrMiss={ocrMissOf(a.cite)}
@@ -192,7 +200,10 @@ export function EntityCardDetailBody({
                   {a.cite.page != null && deskBookId ? (
                     ocrHas(a.cite.page) ? (
                       <Link
-                        href={`/desk?book=${encodeURIComponent(deskBookId)}&page=${a.cite.page}`}
+                        href={
+                          readingHrefForPrintedPage(deskBookId, a.cite.page, chapterByPage) ??
+                          `/desk?book=${encodeURIComponent(deskBookId)}&page=${a.cite.page}`
+                        }
                         className="text-xs text-muted no-underline hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar"
                       >
                         对页 →

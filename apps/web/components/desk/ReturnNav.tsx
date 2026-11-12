@@ -4,6 +4,7 @@ import Link from "next/link";
 import { loadLastOpened } from "@/lib/last-opened";
 import { loadReturnOnce } from "@/lib/return-stack";
 import { useClientOnce } from "@/lib/use-client-once";
+import { readingHrefForPrintedPage, type ChapterByPage } from "@/lib/lesson-href";
 
 /**
  * 学习环回程短链（T23 A/B，客户端薄岛）：
@@ -19,6 +20,7 @@ export default function ReturnNav({
   deskHref,
   cardHref,
   validPages,
+  chapterByPage,
   showReturn = true,
 }: {
   /** 当前范围书 id（缺省则只能回 /desk，不带 book/page）。 */
@@ -34,6 +36,8 @@ export default function ReturnNav({
    * 不采用（无表时同样只信 pageHint，不盲信 localStorage）。pageHint（服务端可信）仍优先。
    */
   validPages?: number[];
+  /** 印刷页对上已解析章时，回程去课文该页。 */
+  chapterByPage?: ChapterByPage;
   /** 是否渲染「回到刚才」（sticky 工具带设 false，完成/空态设 true）。 */
   showReturn?: boolean;
 }) {
@@ -50,8 +54,10 @@ export default function ReturnNav({
   const page = pageHint ?? adoptedPage;
   const ret = useClientOnce(() => (showReturn ? loadReturnOnce() : null), null);
 
+  const lessonHref = readingHrefForPrintedPage(bookId, page, chapterByPage);
   const deskPageHref =
-    page != null && bookId ? `/desk?book=${encodeURIComponent(bookId)}&page=${page}` : undefined;
+    lessonHref ??
+    (page != null && bookId ? `/desk?book=${encodeURIComponent(bookId)}&page=${page}` : undefined);
 
   return (
     <>
@@ -69,7 +75,7 @@ export default function ReturnNav({
           deskPageHref ? "text-cinnabar" : "text-muted hover:text-cinnabar"
         }`}
       >
-        {deskPageHref ? "回书桌本页 →" : "回书桌 →"}
+        {lessonHref ? "回课文这一页 →" : deskPageHref ? "回书桌本页 →" : "回书桌 →"}
       </Link>
       {showReturn && ret ? (
         <Link
